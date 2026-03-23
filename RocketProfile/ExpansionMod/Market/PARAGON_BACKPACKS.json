@@ -1,0 +1,149 @@
+{
+  "m_Version": 12,
+  "DisplayName": "CF Backpacks",
+  "Icon": "Deliver",
+  "Color": "FBFCFEFF",
+  "InitStockPercent": 75,
+  "IsExchange": 0,
+  "Items": [
+    {
+      "ClassName": "Paragon_RaidBag_Black",
+      "MaxPriceThreshold": 95000,
+      "MinPriceThreshold": 95000,
+      "SellPricePercent": -1,
+      "MaxStockThreshold": 1,
+      "MinStockThreshold": 1,
+      "QuantityPercent": -1,
+      "SpawnAttachments": [],
+      "Variants": [
+        "Paragon_RaidBag_Blue",
+        "Paragon_RaidBag_Desert",
+        "Paragon_RaidBag_Dreen",
+        "Paragon_RaidBag_WL"
+      ]
+    },
+    {
+      "ClassName": "Paragon_GunBag_Black",
+      "MaxPriceThreshold": 70000,
+      "MinPriceThreshold": 70000,
+      "SellPricePercent": -1,
+      "MaxStockThreshold": 1,
+      "MinStockThreshold": 1,
+      "QuantityPercent": -1,
+      "SpawnAttachments": [],
+      "Variants": [
+        "Paragon_GunBag_Blue",
+        "Paragon_GunBag_Desert",
+        "Paragon_GunBag_Green"
+      ]
+    },
+    {
+      "ClassName": "Paragon_US_Military_Black",
+      "MaxPriceThreshold": 19500,
+      "MinPriceThreshold": 19500,
+      "SellPricePercent": -1,
+      "MaxStockThreshold": 1,
+      "MinStockThreshold": 1,
+      "QuantityPercent": -1,
+      "SpawnAttachments": [],
+      "Variants": [
+        "Paragon_US_Military_Blue",
+        "Paragon_US_Military_Desert",
+        "Paragon_US_Military_Green"
+      ]
+    },
+    {
+      "ClassName": "Paragon_Rubicon_Black",
+      "MaxPriceThreshold": 10000,
+      "MinPriceThreshold": 10000,
+      "SellPricePercent": -1,
+      "MaxStockThreshold": 1,
+      "MinStockThreshold": 1,
+      "QuantityPercent": -1,
+      "SpawnAttachments": [],
+      "Variants": [
+        "Paragon_Rubicon_Blue",
+        "Paragon_Rubicon_Desert",
+        "Paragon_Rubicon_Green"
+      ]
+    },
+    {
+      "ClassName": "Paragon_Duffle_Black",
+      "MaxPriceThreshold": 12500,
+      "MinPriceThreshold": 12500,
+      "SellPricePercent": -1,
+      "MaxStockThreshold": 1,
+      "MinStockThreshold": 1,
+      "QuantityPercent": -1,
+      "SpawnAttachments": [],
+      "Variants": [
+        "Paragon_Duffle_Blue",
+        "Paragon_Duffle_Desert",
+        "Paragon_Duffle_Green"
+      ]
+    },
+    {
+      "ClassName": "Paragon_Deployment_Bag_Black",
+      "MaxPriceThreshold": 25000,
+      "MinPriceThreshold": 25000,
+      "SellPricePercent": -1,
+      "MaxStockThreshold": 1,
+      "MinStockThreshold": 1,
+      "QuantityPercent": -1,
+      "SpawnAttachments": [],
+      "Variants": [
+        "Paragon_Deployment_Bag_WL",
+        "Paragon_Deployment_Bag_Desert",
+        "Paragon_Deployment_Bag_Desert_Camo",
+        "Paragon_Deployment_Bag_Green"
+      ]
+    },
+    {
+      "ClassName": "Paragon_Tactical_Bag_Black",
+      "MaxPriceThreshold": 45000,
+      "MinPriceThreshold": 45000,
+      "SellPricePercent": -1,
+      "MaxStockThreshold": 1,
+      "MinStockThreshold": 1,
+      "QuantityPercent": -1,
+      "SpawnAttachments": [],
+      "Variants": [
+        "Paragon_Tactical_Bag_Red",
+        "Paragon_Tactical_Bag_Tan",
+        "Paragon_Tactical_Bag_Blue",
+        "Paragon_Tactical_Bag_Green"
+      ]
+    },
+    {
+      "ClassName": "Paragon_Compact_Black",
+      "MaxPriceThreshold": 8000,
+      "MinPriceThreshold": 8000,
+      "SellPricePercent": -1,
+      "MaxStockThreshold": 1,
+      "MinStockThreshold": 1,
+      "QuantityPercent": -1,
+      "SpawnAttachments": [],
+      "Variants": [
+        "Paragon_Compact_Blue",
+        "Paragon_Compact_Desert",
+        "Paragon_Compact_Green",
+        "Paragon_Compact_Grey"
+      ]
+    },
+    {
+      "ClassName": "Paragon_Rush_24_Bag_Black",
+      "MaxPriceThreshold": 10000,
+      "MinPriceThreshold": 10000,
+      "SellPricePercent": -1,
+      "MaxStockThreshold": 1,
+      "MinStockThreshold": 1,
+      "QuantityPercent": -1,
+      "SpawnAttachments": [],
+      "Variants": [
+        "Paragon_Rush_24_Bag_Blue",
+        "Paragon_Rush_24_Bag_Desert",
+        "Paragon_Rush_24_Bag_Green"
+      ]
+    }
+  ]
+}

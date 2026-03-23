@@ -1,0 +1,63 @@
+18:41:11.951 [AI Patrol 00009] Loaded 1 persistent Grabin (East) bots at <10783.517578, 196.738846, 10986.241211>
+18:41:11.952 [AI Patrol 00009] Global patrol count: 1
+18:41:11.952 [AI Patrol 00009] Global Expansion AI count: 1 alive, 0 deceased
+18:41:11.952 [AI Patrol 00009] Survivor category patrol count: 1
+18:41:11.953 [AI Patrol 00010] Spawning 1 Topolin North-West (East) bots at <1155.781128, 186.096252, 7771.263184>
+18:41:11.968 [AI Patrol 00010] Global patrol count: 2
+18:41:11.968 [AI Patrol 00010] Global Expansion AI count: 2 alive, 0 deceased
+18:41:11.968 [AI Patrol 00010] Survivor category patrol count: 2
+18:43:54.441 [VehicleEnter] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) entered vehicle Jeep_GladiatorF9_Black (id=BA0C61503C49AF46CD27018353A81765 pos=<8151.36, 207.12, 10850.8>) as driver
+18:43:56.813 [VehicleEngine] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) started vehicle Jeep_GladiatorF9_Black (id=BA0C61503C49AF46CD27018353A81765 pos=<8151.36, 207.12, 10850.8>)
+18:44:53.438 [VehicleEngine] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) stopped vehicle Jeep_GladiatorF9_Black (id=BA0C61503C49AF46CD27018353A81765 pos=<8207.69, 222.06, 10684.1>)
+18:44:57.568 [VehicleLeave] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) left vehicle Jeep_GladiatorF9_Black (id=BA0C61503C49AF46CD27018353A81765 pos=<8207.69, 222.06, 10684.1>)
+18:45:38.306 [VehicleEnter] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) entered vehicle Jeep_GladiatorF9_Black (id=BA0C61503C49AF46CD27018353A81765 pos=<8207.69, 222.06, 10684.1>) as driver
+18:45:40.438 [VehicleEngine] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) started vehicle Jeep_GladiatorF9_Black (id=BA0C61503C49AF46CD27018353A81765 pos=<8207.69, 222.06, 10684.1>)
+18:45:52.063 [VehicleEngine] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) stopped vehicle Jeep_GladiatorF9_Black (id=BA0C61503C49AF46CD27018353A81765 pos=<8192.27, 218.31, 10720.3>)
+18:45:55.076 [VehicleLeave] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) left vehicle Jeep_GladiatorF9_Black (id=BA0C61503C49AF46CD27018353A81765 pos=<8192.27, 218.31, 10720.3>)
+18:46:44.570 [VehicleEnter] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) entered vehicle Jeep_GladiatorF9_Black (id=BA0C61503C49AF46CD27018353A81765 pos=<8192.27, 218.31, 10720.3>) as driver
+18:46:46.788 [VehicleEngine] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) started vehicle Jeep_GladiatorF9_Black (id=BA0C61503C49AF46CD27018353A81765 pos=<8192.27, 218.31, 10720.3>)
+18:47:15.040 [VehicleLeave] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) left vehicle Jeep_GladiatorF9_Black (id=BA0C61503C49AF46CD27018353A81765 pos=<8158.13, 213.01, 10783.9>)
+18:49:42.771 [VehicleEnter] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) entered vehicle Jeep_GladiatorF9_Black (id=BA0C61503C49AF46CD27018353A81765 pos=<8158.13, 213.01, 10783.9>) as driver
+18:50:27.138 [VehicleEngine] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) stopped vehicle Jeep_GladiatorF9_Black (id=BA0C61503C49AF46CD27018353A81765 pos=<8145.57, 205.27, 10893.2>)
+18:50:31.743 [VehicleLeave] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) left vehicle Jeep_GladiatorF9_Black (id=BA0C61503C49AF46CD27018353A81765 pos=<8145.57, 205.27, 10893.2>)
+18:55:05.605 [VehicleEnter] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) entered vehicle Jeep_GladiatorF9_Black (id=BA0C61503C49AF46CD27018353A81765 pos=<8145.57, 205.27, 10893.2>) as driver
+18:55:08.213 [VehicleEngine] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) started vehicle Jeep_GladiatorF9_Black (id=BA0C61503C49AF46CD27018353A81765 pos=<8145.57, 205.27, 10893.2>)
+18:59:22.063 [VehicleEngine] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) stopped vehicle Jeep_GladiatorF9_Black (id=BA0C61503C49AF46CD27018353A81765 pos=<7819.68, 339.42, 10094.7>)
+18:59:24.937 [VehicleLeave] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) left vehicle Jeep_GladiatorF9_Black (id=BA0C61503C49AF46CD27018353A81765 pos=<7819.68, 339.42, 10094.7>)
+19:02:29.396 [VehicleEnter] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) entered vehicle Jeep_GladiatorF9_Black (id=BA0C61503C49AF46CD27018353A81765 pos=<7819.68, 339.42, 10094.7>) as driver
+19:02:31.588 [VehicleEngine] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) started vehicle Jeep_GladiatorF9_Black (id=BA0C61503C49AF46CD27018353A81765 pos=<7819.68, 339.42, 10094.7>)
+19:03:32.688 [VehicleEngine] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) stopped vehicle Jeep_GladiatorF9_Black (id=BA0C61503C49AF46CD27018353A81765 pos=<7902.06, 319.27, 9752.02>)
+19:03:36.238 [VehicleEngine] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) started vehicle Jeep_GladiatorF9_Black (id=BA0C61503C49AF46CD27018353A81765 pos=<7902.06, 319.27, 9752.02>)
+19:03:55.963 [VehicleEngine] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) stopped vehicle Jeep_GladiatorF9_Black (id=BA0C61503C49AF46CD27018353A81765 pos=<7902.29, 319.19, 9747.16>)
+19:04:02.606 [VehicleLeave] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) left vehicle Jeep_GladiatorF9_Black (id=BA0C61503C49AF46CD27018353A81765 pos=<7902.29, 319.19, 9747.16>)
+19:14:12.567 [VehicleEnter] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) entered vehicle Jeep_GladiatorF9_Black (id=BA0C61503C49AF46CD27018353A81765 pos=<7902.29, 319.19, 9747.16>) as driver
+19:14:14.665 [VehicleEngine] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) started vehicle Jeep_GladiatorF9_Black (id=BA0C61503C49AF46CD27018353A81765 pos=<7902.29, 319.19, 9747.16>)
+19:19:14.387 [AI Object Patrol 00011] Spawning 3 West bots at <8606.713867, 291.030304, 6741.005859>
+19:19:14.410 [AI Object Patrol 00011] Global patrol count: 3
+19:19:14.410 [AI Object Patrol 00011] Global Expansion AI count: 3 alive, 0 deceased
+19:19:14.411 [AI Object Patrol 00011] MilitaryStatic category patrol count: 1
+19:19:28.353 [AI Object Patrol 00017] Spawning 3 East bots at <8678.610352, 320.396515, 6406.380371>
+19:19:28.369 [AI Object Patrol 00017] Global patrol count: 4
+19:19:28.370 [AI Object Patrol 00017] Global Expansion AI count: 6 alive, 0 deceased
+19:19:28.370 [AI Object Patrol 00017] HelicopterWreck category patrol count: 1
+19:20:25.520 [AI Object Patrol 00004] Spawning 3 West bots at <7773.501465, 235.646790, 5769.656250>
+19:20:25.545 [AI Object Patrol 00004] Global patrol count: 5
+19:20:25.545 [AI Object Patrol 00004] Global Expansion AI count: 9 alive, 0 deceased
+19:20:25.545 [AI Object Patrol 00004] ContaminatedArea category patrol count: 1
+19:20:30.314 [AI Object Patrol 00002] Spawning 2 West bots at <7533.699707, 233.451141, 6230.886230>
+19:20:30.340 [AI Object Patrol 00002] Global patrol count: 6
+19:20:30.341 [AI Object Patrol 00002] Global Expansion AI count: 12 alive, 0 deceased
+19:20:30.341 [AI Object Patrol 00002] ContaminatedArea category patrol count: 2
+19:20:59.638 [VehicleEngine] Player "NULL" (id=NULL) stopped vehicle Jeep_GladiatorF9_Black (id=BA0C61503C49AF46CD27018353A81765 pos=<8703.18, 317.92, 6386.92>)
+19:20:59.677 [VehicleLeave] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) left vehicle Jeep_GladiatorF9_Black (id=BA0C61503C49AF46CD27018353A81765 pos=<8703.18, 317.92, 6386.92>)
+19:21:11.134 [Killfeed] AI Frida (East) got killed by Survivor with StG 44 from a distance of 5 m.
+19:21:28.041 [Killfeed] AI Judy (East) got killed by Survivor with StG 44 from a distance of 11 m.
+19:21:50.148 [Killfeed] AI Linda (East) got killed by Survivor with StG 44 from a distance of 7 m.
+19:21:54.177 [AI Object Patrol 00017] East bots were wiped out (spawn position <8678.610352, 320.396515, 6406.380371>, 3/3 deceased)
+19:21:54.177 [AI Object Patrol 00017] Global patrol count: 5
+19:21:54.177 [AI Object Patrol 00017] Global Expansion AI count: 10 alive, 3 deceased
+19:21:54.178 [AI Object Patrol 00017] HelicopterWreck category patrol count: 0
+19:24:18.538 [VehicleEnter] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) entered vehicle Jeep_GladiatorF9_Black (id=BA0C61503C49AF46CD27018353A81765 pos=<8703.18, 317.92, 6386.92>) as driver
+19:24:20.813 [VehicleEngine] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) started vehicle Jeep_GladiatorF9_Black (id=BA0C61503C49AF46CD27018353A81765 pos=<8703.18, 317.92, 6386.92>)
+19:29:13.438 [VehicleEngine] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) stopped vehicle Jeep_GladiatorF9_Black (id=BA0C61503C49AF46CD27018353A81765 pos=<9271.49, 199.57, 10841.9>)
+19:29:16.208 [VehicleLeave] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) left vehicle Jeep_GladiatorF9_Black (id=BA0C61503C49AF46CD27018353A81765 pos=<9271.49, 199.57, 10841.9>)

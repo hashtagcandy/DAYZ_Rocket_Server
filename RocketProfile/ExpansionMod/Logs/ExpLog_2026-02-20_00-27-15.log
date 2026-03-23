@@ -1,0 +1,51 @@
+00:28:42.478 [AI Patrol 00012] Spawning 1 Radacz North (Raiders) bots at <4033.966064, 205.017136, 8265.712891>
+00:28:42.576 [AI Patrol 00012] Global patrol count: 1
+00:28:42.577 [AI Patrol 00012] Global Expansion AI count: 1 alive, 0 deceased
+00:28:42.577 [AI Patrol 00012] Survivor category patrol count: 1
+00:28:42.577 [AI Patrol 00011] Spawning 1 Radacz (East) bots at <3984.163330, 214.965485, 7781.235352>
+00:28:42.589 [AI Patrol 00011] Global patrol count: 2
+00:28:42.590 [AI Patrol 00011] Global Expansion AI count: 2 alive, 0 deceased
+00:28:42.590 [AI Patrol 00011] Survivor category patrol count: 2
+00:28:42.590 [AI Patrol 00010] Spawning 1 Kolembrody East (Civilian) bots at <8604.712891, 179.006699, 12051.362305>
+00:28:42.607 [AI Patrol 00010] Global patrol count: 3
+00:28:42.607 [AI Patrol 00010] Global Expansion AI count: 3 alive, 0 deceased
+00:28:42.608 [AI Patrol 00010] Survivor category patrol count: 3
+00:28:42.608 [AI Patrol 00009] Spawning 1 Grabin (Infected) bots at <10573.258789, 177.050003, 11189.707031>
+00:28:42.622 [AI Patrol 00009] Global patrol count: 4
+00:28:42.622 [AI Patrol 00009] Global Expansion AI count: 4 alive, 0 deceased
+00:28:42.622 [AI Patrol 00009] Survivor category patrol count: 4
+00:29:29.930 [Safezone] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4= pos=<1291.63, 185.12, 7679.98>) entered the safezone
+00:31:10.049 [Market] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) has bought paragon_gunbag_black x1 (e45668f0) from the trader "paragon (Hassan [Paragon Trader])" in market zone "ServerMarker_Trader_Topolin" (pos=<1288.000000, 183.000000, 7684.000000>) for a price of 10000.
+00:31:32.315 [Market] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) has bought nbcbootsyellow x1 (e456a2c0) from the trader "Clothing (Denis [#STR_EXPANSION_MARKET_TRADER_CLOTHING])" in market zone "ServerMarker_Trader_Topolin" (pos=<1288.000000, 183.000000, 7684.000000>) for a price of 7902.
+00:31:34.173 [Market] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) has bought nbcjacketyellow x1 (e4569730) from the trader "Clothing (Denis [#STR_EXPANSION_MARKET_TRADER_CLOTHING])" in market zone "ServerMarker_Trader_Topolin" (pos=<1288.000000, 183.000000, 7684.000000>) for a price of 7902.
+00:31:34.735 [Killfeed] AI Seth (Radacz North) got killed by AI Denis (Radacz) with Hatchet.
+00:31:36.145 [Market] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) has bought nbcpantsyellow x1 (e4568010) from the trader "Clothing (Denis [#STR_EXPANSION_MARKET_TRADER_CLOTHING])" in market zone "ServerMarker_Trader_Topolin" (pos=<1288.000000, 183.000000, 7684.000000>) for a price of 7901.
+00:31:37.904 [AI Patrol 00012] Radacz North (Raiders) bots were wiped out (spawn position <4033.966064, 205.017136, 8265.712891>, 1/1 deceased)
+00:31:37.904 [AI Patrol 00012] Global patrol count: 3
+00:31:37.904 [AI Patrol 00012] Global Expansion AI count: 3 alive, 1 deceased
+00:31:37.904 [AI Patrol 00012] Survivor category patrol count: 3
+00:31:52.518 [Market] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) has bought nbcglovesyellow x1 (d4a83530) from the trader "Clothing_Accessories (Maria [#STR_EXPANSION_MARKET_TRADER_CLOTHING_ACCESSORIES])" in market zone "ServerMarker_Trader_Topolin" (pos=<1288.000000, 183.000000, 7684.000000>) for a price of 7902.
+00:31:54.471 [Market] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) has bought nbchoodyellow x1 (d4a857e0) from the trader "Clothing_Accessories (Maria [#STR_EXPANSION_MARKET_TRADER_CLOTHING_ACCESSORIES])" in market zone "ServerMarker_Trader_Topolin" (pos=<1288.000000, 183.000000, 7684.000000>) for a price of 7901.
+00:32:01.278 [Market] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) has bought airbornemask x1 (d4a81280, GasMask_Filter<d4a89d40>) from the trader "Clothing_Accessories (Maria [#STR_EXPANSION_MARKET_TRADER_CLOTHING_ACCESSORIES])" in market zone "ServerMarker_Trader_Topolin" (pos=<1288.000000, 183.000000, 7684.000000>) for a price of 820.
+00:32:35.793 [Market] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) has bought paragon_m240 x1 (d23ca500) from the trader "paragon (Hassan [Paragon Trader])" in market zone "ServerMarker_Trader_Topolin" (pos=<1288.000000, 183.000000, 7684.000000>) for a price of 600000.
+00:32:49.505 [Market] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) has bought paragon_shortdotoptic_black_6_8 x1 (a204e560) from the trader "paragon (Hassan [Paragon Trader])" in market zone "ServerMarker_Trader_Topolin" (pos=<1288.000000, 183.000000, 7684.000000>) for a price of 120000.
+00:33:02.140 [Market] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) has bought paragon_combat_sup_tan x1 (ec649610) from the trader "paragon (Hassan [Paragon Trader])" in market zone "ServerMarker_Trader_Topolin" (pos=<1288.000000, 183.000000, 7684.000000>) for a price of 120000.
+00:33:14.714 [Market] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) has bought paragon_mag_m240_250rnd x1 (ec651540, ammo_308win x250) from the trader "paragon (Hassan [Paragon Trader])" in market zone "ServerMarker_Trader_Topolin" (pos=<1288.000000, 183.000000, 7684.000000>) for a price of 610227.
+00:33:53.228 [Market] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) has bought gasmask_filter x1 (ec6571c0) from the trader "Medicals (Judy [#STR_EXPANSION_MARKET_TRADER_MEDICALS])" in market zone "ServerMarker_Trader_Topolin" (pos=<1288.000000, 183.000000, 7684.000000>) for a price of 360.
+00:33:53.548 [Market] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) has bought gasmask_filter x1 (ec655aa0) from the trader "Medicals (Judy [#STR_EXPANSION_MARKET_TRADER_MEDICALS])" in market zone "ServerMarker_Trader_Topolin" (pos=<1288.000000, 183.000000, 7684.000000>) for a price of 360.
+00:33:53.968 [Market] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) has bought gasmask_filter x1 (ec6588e0) from the trader "Medicals (Judy [#STR_EXPANSION_MARKET_TRADER_MEDICALS])" in market zone "ServerMarker_Trader_Topolin" (pos=<1288.000000, 183.000000, 7684.000000>) for a price of 360.
+00:33:54.430 [Market] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) has bought gasmask_filter x1 (ec659470) from the trader "Medicals (Judy [#STR_EXPANSION_MARKET_TRADER_MEDICALS])" in market zone "ServerMarker_Trader_Topolin" (pos=<1288.000000, 183.000000, 7684.000000>) for a price of 360.
+00:35:48.318 [Safezone] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4= pos=<4150.15, 238.63, 10293.4>) left the safezone
+00:42:19.772 [VehicleEnter] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) entered vehicle Mh-6 Little Bird (id=32FE497F514BAFDD9342C398C46B13AF pos=<3970.33, 238.24, 10197.2>) as passenger
+00:42:33.566 [VehicleLeave] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) left vehicle Mh-6 Little Bird (id=32FE497F514BAFDD9342C398C46B13AF pos=<3970.33, 238.24, 10197.2>)
+00:42:43.901 [VehicleEnter] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) entered vehicle Mh-6 Little Bird (id=32FE497F514BAFDD9342C398C46B13AF pos=<3970.33, 238.24, 10197.2>) as pilot
+00:42:55.926 [VehicleEngine] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) started vehicle Mh-6 Little Bird (id=32FE497F514BAFDD9342C398C46B13AF pos=<3970.33, 238.24, 10197.2>)
+00:43:48.126 [AI Object Patrol 00006] Spawning 3 West bots at <4274.424316, 238.160004, 10489.097656>
+00:43:48.152 [AI Object Patrol 00006] Global patrol count: 4
+00:43:48.153 [AI Object Patrol 00006] Global Expansion AI count: 4 alive, 1 deceased
+00:43:48.153 [AI Object Patrol 00006] ContaminatedArea category patrol count: 1
+00:43:58.126 [AI Object Patrol 00007] Spawning 3 West bots at <3832.858154, 241.542908, 10278.991211>
+00:43:58.146 [AI Object Patrol 00007] Global patrol count: 5
+00:43:58.146 [AI Object Patrol 00007] Global Expansion AI count: 7 alive, 1 deceased
+00:43:58.146 [AI Object Patrol 00007] ContaminatedArea category patrol count: 2
+00:44:00.514 [VehicleEngine] Player "NULL" (id=NULL) stopped vehicle Mh-6 Little Bird (id=32FE497F514BAFDD9342C398C46B13AF pos=<3545.89, 237.44, 9665.55>)

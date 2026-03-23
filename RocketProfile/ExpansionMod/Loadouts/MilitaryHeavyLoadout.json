@@ -1,0 +1,85 @@
+{
+    "m_Version": 12,
+    "DisplayName": "Military Heavy",
+    "Icon": "Skull",
+    "Color": "4BB4FFFF",
+    "IsExchange": 0,
+    "Head": [
+        "HeavyHelmet_Black",
+        "ECH_Helmet"
+    ],
+    "Mask": [],
+    "Body": [
+        "GhillieSuit_Woodland",
+        "CombatJacket_Black"
+    ],
+    "Pants": [
+        "CombatPants_Black"
+    ],
+    "Back": [
+        "LargeTent"
+    ],
+    "Vest": [
+        "PlateCarrierVest"
+    ],
+    "Gloves": [
+        "TacticalGloves_Black"
+    ],
+    "Feet": [
+        "CombatBoots_Black"
+    ],
+    "Primary": [
+        "GCGN_M249",
+        "SNAFU_RPK16_Black",
+        "SNAFU_RPK16_Green",
+        "SNAFU_RPK16_Tan",
+        "TTC_BAR",
+        "TTC_AK12_Drum_90rnd"
+    ],
+    "Secondary": [
+        "M79"
+    ],
+    "Pistol": [
+        "TTC_P320",
+        "SN_Glock19"
+    ],
+    "NVG": [
+        "NightVisionGoggles"
+    ],
+    "Headgear": [],
+    "Eyewear": [
+        "TacticalGoggles"
+    ],
+    "PrimaryAttachments": [
+        "SNAFU_Bipod",
+        "SNAFU_PKPBIPOD",
+        "AD_SpecterDR",
+        "AD_NFATACR",
+        "SNAFU_Tango6T_Black"
+    ],
+    "PistolAttachments": [],
+    "Magazines": [
+        "GCGN_M249_Mag",
+        "GCGN_M249_Mag",
+        "GCGN_M249_Mag"
+    ],
+    "Grenades": [
+        "M67Grenade",
+        "FlashGrenade"
+    ],
+    "Food": [
+        "CannedFood1",
+        "CannedFood2"
+    ],
+    "Drink": [
+        "Canteen"
+    ],
+    "Navigation": [
+        "GPS"
+    ],
+    "Medical": [
+        "BandageDressing",
+        "Morphine",
+        "Epinephrine"
+    ]
+}

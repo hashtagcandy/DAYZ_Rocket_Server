@@ -1,0 +1,20 @@
+{
+    "m_Version": 6,
+    "EnableTerritories": 1,
+    "UseWholeMapForInviteList": 0,
+    "TerritorySize": 250.0,
+    "TerritoryPerimeterSize": 150.0,
+    "MaxMembersInTerritory": 10,
+    "MaxTerritoryPerPlayer": 1,
+    "TerritoryMaintenanceCost": 0,
+    "TerritoryMaintenanceInterval": 3600,
+    "EnableTerritoryInvites": 0,
+    "TerritoryInviteAcceptRadius": 150.0,
+    "AuthenticateCodeLockIfTerritoryMember": 0,
+    "InviteCooldown": 0,
+    "OnlyInviteGroupMember": 0,
+    "MaxCodeLocksOnBBPerTerritory": -1,
+    "MaxCodeLocksOnItemsPerTerritory": -1,
+    "AllowRaidDuringSchedule": 1,
+    "RaidRequiresExplosives": 1
+}

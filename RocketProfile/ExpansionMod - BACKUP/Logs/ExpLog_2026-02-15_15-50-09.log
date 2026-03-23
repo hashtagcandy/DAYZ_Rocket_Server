@@ -1,0 +1,44 @@
+15:52:24.474 [Safezone] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4= pos=<1301.52, 249.91, 7872.96>) entered the safezone
+15:52:24.651 [AI Patrol 00018] Loaded 1 persistent Topolin (Guards) bots at <3120.804199, 233.898438, 6849.995117>
+15:52:24.652 [AI Patrol 00018] Global patrol count: 1
+15:52:24.652 [AI Patrol 00018] Global Expansion AI count: 1 alive, 0 deceased
+15:52:24.652 [AI Patrol 00018] Survivor category patrol count: 1
+15:52:24.719 [AI Patrol 00017] Loaded 1 persistent Radacz (Infected) bots at <6032.294922, 218.019348, 8151.627930>
+15:52:24.719 [AI Patrol 00017] Global patrol count: 2
+15:52:24.719 [AI Patrol 00017] Global Expansion AI count: 2 alive, 0 deceased
+15:52:24.720 [AI Patrol 00017] Survivor category patrol count: 2
+15:52:24.720 [AI Patrol 00014] Spawning 1 Grabin (Shamans) bots at <10484.527344, 184.542847, 11028.996094>
+15:52:24.738 [AI Patrol 00014] Global patrol count: 3
+15:52:24.738 [AI Patrol 00014] Global Expansion AI count: 3 alive, 0 deceased
+15:52:24.738 [AI Patrol 00014] Survivor category patrol count: 3
+15:52:24.796 [AI Patrol 00016] Loaded 1 persistent Gliniska (West) bots at <5047.559082, 192.147110, 9999.838867>
+15:52:24.797 [AI Patrol 00016] Global patrol count: 4
+15:52:24.797 [AI Patrol 00016] Global Expansion AI count: 4 alive, 0 deceased
+15:52:24.798 [AI Patrol 00016] Survivor category patrol count: 4
+15:52:24.850 [AI Patrol 00015] Loaded 1 persistent Gliniska North-East (Shamans) bots at <5056.761719, 183.470093, 9768.586914>
+15:52:24.850 [AI Patrol 00015] Global patrol count: 5
+15:52:24.850 [AI Patrol 00015] Global Expansion AI count: 5 alive, 0 deceased
+15:52:24.850 [AI Patrol 00015] Survivor category patrol count: 5
+15:54:31.990 [Market] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) has bought snafu_pkp_black_gun x1 (c2ed8ec0) from the trader "Weapons (Baty [#STR_EXPANSION_MARKET_TRADER_WEAPONS])" in market zone "ServerMarker_Trader_Topolin" (pos=<1288.000000, 183.000000, 7684.000000>) for a price of 15001.
+15:55:04.596 [Market] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) has bought snafu_npkpbipod x1 (cd149460) from the trader "Weapons (Baty [#STR_EXPANSION_MARKET_TRADER_WEAPONS])" in market zone "ServerMarker_Trader_Topolin" (pos=<1288.000000, 183.000000, 7684.000000>) for a price of 400.
+15:55:06.373 [Market] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) has bought snafu_pkp_250rnd_mag x1 (cd14d9c0, ammo_762x54 x250) from the trader "Weapons (Baty [#STR_EXPANSION_MARKET_TRADER_WEAPONS])" in market zone "ServerMarker_Trader_Topolin" (pos=<1288.000000, 183.000000, 7684.000000>) for a price of 40098.
+15:55:11.615 [Market] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) has bought snafu_normalized_suppressor_black x1 (cd137350) from the trader "Weapons (Baty [#STR_EXPANSION_MARKET_TRADER_WEAPONS])" in market zone "ServerMarker_Trader_Topolin" (pos=<1288.000000, 183.000000, 7684.000000>) for a price of 400.
+15:56:01.385 [Market] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) has bought ad_dhf5_b13 x1 (b4d253e0) from the trader "advancescope (Mirek [#STR_EXPANSION_MARKET_TRADER_ADVANCESCOPE])" in market zone "ServerMarker_Trader_Topolin" (pos=<1288.000000, 183.000000, 7684.000000>) for a price of 900.
+15:56:20.600 [VehicleEnter] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) entered vehicle UAZ 469 (id=C6A7B926D646F54A10CA77B043335B70 pos=<1305.15, 185.66, 7733.65>) as driver
+15:56:22.523 [VehicleEngine] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) started vehicle UAZ 469 (id=C6A7B926D646F54A10CA77B043335B70 pos=<1305.15, 185.66, 7733.65>)
+15:57:06.895 [Safezone] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4= pos=<1496.44, 231.13, 8314.87>) left the safezone
+15:57:11.571 [VehicleLeave] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) left vehicle UAZ 469 (id=C6A7B926D646F54A10CA77B043335B70 pos=<1499.39, 230.43, 8319.11>)
+15:58:06.737 [VehicleEnter] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) entered vehicle UAZ 469 (id=C6A7B926D646F54A10CA77B043335B70 pos=<1499.39, 230.43, 8319.11>) as driver
+15:58:24.166 [Killfeed] AI Cyril (Gliniska North-East) got killed by AI Boris (Radacz) with Engraved Kolt 1911 from a distance of 4 m.
+15:58:26.743 [AI Patrol 00015] Gliniska North-East (Shamans) bots were wiped out (spawn position <5056.761719, 183.470093, 9768.586914>, 1/1 deceased)
+15:58:26.743 [AI Patrol 00015] Global patrol count: 4
+15:58:26.744 [AI Patrol 00015] Global Expansion AI count: 4 alive, 1 deceased
+15:58:26.744 [AI Patrol 00015] Survivor category patrol count: 4
+15:58:27.627 [Safezone] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4= pos=<1426.1, 223.5, 8144.99>) entered the safezone
+15:59:05.673 [VehicleEngine] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) stopped vehicle UAZ 469 (id=C6A7B926D646F54A10CA77B043335B70 pos=<1251.2, 184.49, 7723.18>)
+15:59:09.642 [VehicleLeave] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) left vehicle UAZ 469 (id=C6A7B926D646F54A10CA77B043335B70 pos=<1251.2, 184.49, 7723.18>)
+16:02:01.748 [Killfeed] AI Boris (Radacz) got killed by AI Frida (Gliniska) with Sickle.
+16:02:06.323 [AI Patrol 00017] Radacz (Infected) bots were wiped out (spawn position <6032.294922, 218.019348, 8151.627930>, 1/1 deceased)
+16:02:06.323 [AI Patrol 00017] Global patrol count: 3
+16:02:06.323 [AI Patrol 00017] Global Expansion AI count: 3 alive, 2 deceased
+16:02:06.323 [AI Patrol 00017] Survivor category patrol count: 3

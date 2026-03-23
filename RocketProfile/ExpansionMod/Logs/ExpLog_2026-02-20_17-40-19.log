@@ -1,0 +1,72 @@
+17:42:05.488 [AI Patrol 00017] Loaded 1 persistent Grabin (Mercenaries) bots at <10775.621094, 176.045776, 11066.618164>
+17:42:05.488 [AI Patrol 00017] Global patrol count: 1
+17:42:05.489 [AI Patrol 00017] Global Expansion AI count: 1 alive, 0 deceased
+17:42:05.489 [AI Patrol 00017] Survivor category patrol count: 1
+17:42:05.531 [AI Patrol 00019] Loaded 1 persistent Gliniska (West) bots at <4819.446777, 204.641846, 10122.791016>
+17:42:05.531 [AI Patrol 00019] Global patrol count: 2
+17:42:05.531 [AI Patrol 00019] Global Expansion AI count: 2 alive, 0 deceased
+17:42:05.531 [AI Patrol 00019] Survivor category patrol count: 2
+17:42:05.532 [AI Patrol 00016] Spawning 1 Sitnik South-East (Lunatics) bots at <11745.474609, 200.531631, 9440.917969>
+17:42:05.552 [AI Patrol 00016] Global patrol count: 3
+17:42:05.553 [AI Patrol 00016] Global Expansion AI count: 3 alive, 0 deceased
+17:42:05.553 [AI Patrol 00016] Survivor category patrol count: 3
+17:42:05.553 [AI Patrol 00015] Spawning 1 Sitnik South-West (Civilian) bots at <11621.383789, 184.529999, 9315.645508>
+17:42:05.566 [AI Patrol 00015] Global patrol count: 4
+17:42:05.566 [AI Patrol 00015] Global Expansion AI count: 4 alive, 0 deceased
+17:42:05.567 [AI Patrol 00015] Survivor category patrol count: 4
+17:42:05.585 [AI Patrol 00018] Loaded 1 persistent Brena (Lunatics) bots at <5674.125000, 259.173004, 7857.576660>
+17:42:05.586 [AI Patrol 00018] Global patrol count: 5
+17:42:05.586 [AI Patrol 00018] Global Expansion AI count: 5 alive, 0 deceased
+17:42:05.586 [AI Patrol 00018] Survivor category patrol count: 5
+17:43:27.924 [VehicleEnter] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) entered vehicle Suzuki GSX-R750 - Red (id=AF6079490B460EBDD2F8D0850086F489 pos=<1659.47, 377.33, 3441.41>) as driver
+17:43:29.236 [VehicleEngine] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) started vehicle Suzuki GSX-R750 - Red (id=AF6079490B460EBDD2F8D0850086F489 pos=<1659.47, 377.33, 3441.41>)
+17:44:47.486 [VehicleEngine] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) stopped vehicle Suzuki GSX-R750 - Red (id=AF6079490B460EBDD2F8D0850086F489 pos=<1309.76, 252.62, 4879.49>)
+17:44:49.954 [VehicleLeave] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) left vehicle Suzuki GSX-R750 - Red (id=AF6079490B460EBDD2F8D0850086F489 pos=<1309.76, 252.62, 4879.49>)
+17:47:06.603 [VehicleEnter] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) entered vehicle Suzuki GSX-R750 - Red (id=AF6079490B460EBDD2F8D0850086F489 pos=<1309.76, 252.62, 4879.49>) as driver
+17:47:10.411 [VehicleEngine] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) started vehicle Suzuki GSX-R750 - Red (id=AF6079490B460EBDD2F8D0850086F489 pos=<1309.76, 252.62, 4879.49>)
+17:47:14.011 [VehicleEngine] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) stopped vehicle Suzuki GSX-R750 - Red (id=AF6079490B460EBDD2F8D0850086F489 pos=<1309.76, 252.62, 4879.49>)
+17:47:41.364 [Killfeed] AI Helga (Sitnik South-East) got killed by AI Maria (Sitnik South-West) with P1 from a distance of 3 m.
+17:47:42.407 [AI Patrol 00016] Sitnik South-East (Lunatics) bots were wiped out (spawn position <11745.474609, 200.531631, 9440.917969>, 1/1 deceased)
+17:47:42.407 [AI Patrol 00016] Global patrol count: 4
+17:47:42.407 [AI Patrol 00016] Global Expansion AI count: 4 alive, 1 deceased
+17:47:42.408 [AI Patrol 00016] Survivor category patrol count: 4
+17:47:50.303 [VehicleLeave] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) left vehicle Suzuki GSX-R750 - Red (id=AF6079490B460EBDD2F8D0850086F489 pos=<1309.76, 252.62, 4879.49>)
+17:51:12.733 [VehicleEnter] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) entered vehicle Suzuki GSX-R750 - Red (id=AF6079490B460EBDD2F8D0850086F489 pos=<1309.76, 252.62, 4879.49>) as driver
+17:51:14.261 [VehicleEngine] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) started vehicle Suzuki GSX-R750 - Red (id=AF6079490B460EBDD2F8D0850086F489 pos=<1309.76, 252.62, 4879.49>)
+17:51:33.611 [VehicleEngine] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) stopped vehicle Suzuki GSX-R750 - Red (id=AF6079490B460EBDD2F8D0850086F489 pos=<1298.27, 248.52, 4948.48>)
+17:51:36.635 [VehicleLeave] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) left vehicle Suzuki GSX-R750 - Red (id=AF6079490B460EBDD2F8D0850086F489 pos=<1298.24, 248.52, 4948.55>)
+17:53:12.701 [VehicleEnter] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) entered vehicle Suzuki GSX-R750 - Red (id=AF6079490B460EBDD2F8D0850086F489 pos=<1298.23, 248.52, 4948.59>) as driver
+17:53:14.336 [VehicleEngine] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) started vehicle Suzuki GSX-R750 - Red (id=AF6079490B460EBDD2F8D0850086F489 pos=<1298.21, 248.51, 4948.62>)
+17:57:41.692 [Safezone] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4= pos=<1425.13, 176.62, 7588.02>) entered the safezone
+17:58:01.462 [VehicleEngine] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) stopped vehicle Suzuki GSX-R750 - Red (id=AF6079490B460EBDD2F8D0850086F489 pos=<1276.7, 182.87, 7698.68>)
+17:58:05.176 [VehicleLeave] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) left vehicle Suzuki GSX-R750 - Red (id=AF6079490B460EBDD2F8D0850086F489 pos=<1276.73, 182.87, 7698.7>)
+17:58:27.747 [ATM] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) has withdrawn 10000 from his ATM account.
+17:58:49.744 [Market] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) has sold ammo_308wintracer x1 (4d8f99d0) at the trader "Weapons (Baty [#STR_EXPANSION_MARKET_TRADER_WEAPONS])" in market zone "ServerMarker_Trader_Topolin" (pos=<1288.000000, 183.000000, 7684.000000>) and got 445.
+17:58:50.684 [Market] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) has sold ammo_308wintracer x1 (4d8f99d0) at the trader "Weapons (Baty [#STR_EXPANSION_MARKET_TRADER_WEAPONS])" in market zone "ServerMarker_Trader_Topolin" (pos=<1288.000000, 183.000000, 7684.000000>) and got 445.
+17:58:52.932 [Market] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) has sold ammo_308wintracer x1 (4d8f99d0) at the trader "Weapons (Baty [#STR_EXPANSION_MARKET_TRADER_WEAPONS])" in market zone "ServerMarker_Trader_Topolin" (pos=<1288.000000, 183.000000, 7684.000000>) and got 445.
+17:58:53.872 [Market] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) has sold ammo_45acp x1 (4d900d70) at the trader "Weapons (Baty [#STR_EXPANSION_MARKET_TRADER_WEAPONS])" in market zone "ServerMarker_Trader_Topolin" (pos=<1288.000000, 183.000000, 7684.000000>) and got 37.
+17:58:54.068 [Market] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) has sold ammo_45acp x1 (4d900d70) at the trader "Weapons (Baty [#STR_EXPANSION_MARKET_TRADER_WEAPONS])" in market zone "ServerMarker_Trader_Topolin" (pos=<1288.000000, 183.000000, 7684.000000>) and got 37.
+17:58:54.264 [Market] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) has sold ammo_45acp x1 (4d900d70) at the trader "Weapons (Baty [#STR_EXPANSION_MARKET_TRADER_WEAPONS])" in market zone "ServerMarker_Trader_Topolin" (pos=<1288.000000, 183.000000, 7684.000000>) and got 37.
+17:59:01.299 [Market] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) has sold mag_cz550_10rnd x1 (ef017460, ammo_308win x9) at the trader "Attachments (Seth [#STR_EXPANSION_MARKET_TRADER_ATTACHMENTS])" in market zone "ServerMarker_Trader_Topolin" (pos=<1288.000000, 183.000000, 7684.000000>) and got 3719.
+17:59:21.443 [Market] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) has sold gpsreceiver x1 (ecf798b0, Battery9V<eeb59980>) at the trader "Components (Indar [#STR_EXPANSION_MARKET_TRADER_COMPONENTS])" in market zone "ServerMarker_Trader_Topolin" (pos=<1288.000000, 183.000000, 7684.000000>) and got 678.
+17:59:24.934 [Market] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) has sold shovel x1 (4d8f1aa0) at the trader "Components (Indar [#STR_EXPANSION_MARKET_TRADER_COMPONENTS])" in market zone "ServerMarker_Trader_Topolin" (pos=<1288.000000, 183.000000, 7684.000000>) and got 2390.
+17:59:47.263 [Market] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) has bought expansiongps x1 (6d388000, Battery9V<6d388b90>) from the trader "Components (Indar [#STR_EXPANSION_MARKET_TRADER_COMPONENTS])" in market zone "ServerMarker_Trader_Topolin" (pos=<1288.000000, 183.000000, 7684.000000>) for a price of 1105.
+18:00:11.878 [VehicleEnter] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) entered vehicle Suzuki GSX-R750 - Red (id=AF6079490B460EBDD2F8D0850086F489 pos=<1276.74, 182.87, 7698.71>) as driver
+18:00:29.272 [VehicleLeave] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) left vehicle Suzuki GSX-R750 - Red (id=AF6079490B460EBDD2F8D0850086F489 pos=<1276.92, 182.87, 7698.72>)
+18:05:54.526 [Market] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) has bought fireworkslauncher x1 (307f38a0) from the trader "Components (Indar [#STR_EXPANSION_MARKET_TRADER_COMPONENTS])" in market zone "ServerMarker_Trader_Topolin" (pos=<1288.000000, 183.000000, 7684.000000>) for a price of 495.
+18:05:57.649 [Market] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) has bought petrollighter x1 (6d3a0920) from the trader "Components (Indar [#STR_EXPANSION_MARKET_TRADER_COMPONENTS])" in market zone "ServerMarker_Trader_Topolin" (pos=<1288.000000, 183.000000, 7684.000000>) for a price of 270.
+18:07:40.069 [VehicleEnter] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) entered vehicle Ada 4x4 (id=AD5F198D4D42C907849088B0D5D75F3B pos=<1259.72, 183.21, 7709.7>) as driver
+18:07:45.046 [VehicleLeave] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) left vehicle Ada 4x4 (id=AD5F198D4D42C907849088B0D5D75F3B pos=<1259.72, 183.21, 7709.7>)
+18:07:59.808 [VehicleEnter] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) entered vehicle Ada 4x4 (id=AD5F198D4D42C907849088B0D5D75F3B pos=<1259.72, 183.21, 7709.7>) as driver
+18:08:02.579 [VehicleEngine] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) started vehicle Ada 4x4 (id=AD5F198D4D42C907849088B0D5D75F3B pos=<1259.72, 183.21, 7709.7>)
+18:08:07.170 [VehicleEngine] Player "NULL" (id=NULL) stopped vehicle Ada 4x4 (id=AD5F198D4D42C907849088B0D5D75F3B pos=<1259.72, 183.21, 7709.7>)
+18:08:07.301 [VehicleLeave] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) left vehicle Ada 4x4 (id=AD5F198D4D42C907849088B0D5D75F3B pos=<1259.72, 183.21, 7709.7>)
+18:09:34.201 [VehicleEnter] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) entered vehicle Ada 4x4 (id=AD5F198D4D42C907849088B0D5D75F3B pos=<1259.72, 183.21, 7709.7>) as driver
+18:09:36.462 [VehicleEngine] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) started vehicle Ada 4x4 (id=AD5F198D4D42C907849088B0D5D75F3B pos=<1259.72, 183.21, 7709.7>)
+18:09:54.069 [VehicleEngine] Player "NULL" (id=NULL) stopped vehicle Ada 4x4 (id=AD5F198D4D42C907849088B0D5D75F3B pos=<1259.72, 183.21, 7709.7>)
+18:09:54.217 [VehicleLeave] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) left vehicle Ada 4x4 (id=AD5F198D4D42C907849088B0D5D75F3B pos=<1259.72, 183.21, 7709.7>)
+18:10:34.138 [VehicleEnter] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) entered vehicle Ada 4x4 (id=AD5F198D4D42C907849088B0D5D75F3B pos=<1259.72, 183.21, 7709.7>) as driver
+18:10:39.011 [VehicleEngine] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) started vehicle Ada 4x4 (id=AD5F198D4D42C907849088B0D5D75F3B pos=<1259.72, 183.21, 7709.7>)
+18:10:46.511 [VehicleEngine] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) stopped vehicle Ada 4x4 (id=AD5F198D4D42C907849088B0D5D75F3B pos=<1262.06, 183.31, 7712.62>)
+18:10:49.240 [VehicleLeave] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) left vehicle Ada 4x4 (id=AD5F198D4D42C907849088B0D5D75F3B pos=<1262.06, 183.31, 7712.62>)
+18:11:22.455 [AI Patrol 00016] Despawning 0 Sitnik South-East (Lunatics) bots (spawn position <11745.474609, 200.531631, 9440.917969>, 1/1 deceased)

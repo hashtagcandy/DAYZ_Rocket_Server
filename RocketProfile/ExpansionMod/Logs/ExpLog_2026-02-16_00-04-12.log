@@ -1,0 +1,90 @@
+00:06:08.842 [Safezone] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4= pos=<1268.34, 183.17, 7708.51>) entered the safezone
+00:06:08.997 [AI Patrol 00009] Loaded 1 persistent Sitnik South-West (East) bots at <11349.816406, 173.210938, 10001.250977>
+00:06:08.998 [AI Patrol 00009] Global patrol count: 1
+00:06:08.998 [AI Patrol 00009] Global Expansion AI count: 1 alive, 0 deceased
+00:06:08.998 [AI Patrol 00009] Survivor category patrol count: 1
+00:06:08.999 [AI Patrol 00010] Spawning 1 Sitnik South-East (Shamans) bots at <11745.474609, 200.531631, 9440.917969>
+00:06:09.016 [AI Patrol 00010] Global patrol count: 2
+00:06:09.016 [AI Patrol 00010] Global Expansion AI count: 2 alive, 0 deceased
+00:06:09.017 [AI Patrol 00010] Survivor category patrol count: 2
+00:06:09.050 [AI Patrol 00012] Loaded 1 persistent Gliniska North-East (Mercenaries) bots at <5080.983398, 202.481689, 10590.124023>
+00:06:09.050 [AI Patrol 00012] Global patrol count: 3
+00:06:09.050 [AI Patrol 00012] Global Expansion AI count: 3 alive, 0 deceased
+00:06:09.051 [AI Patrol 00012] Survivor category patrol count: 3
+00:06:09.088 [AI Patrol 00011] Loaded 1 persistent Kolembrody South-West (Shamans) bots at <11758.230469, 173.206161, 10768.833008>
+00:06:09.088 [AI Patrol 00011] Global patrol count: 4
+00:06:09.088 [AI Patrol 00011] Global Expansion AI count: 4 alive, 0 deceased
+00:06:09.089 [AI Patrol 00011] Survivor category patrol count: 4
+00:06:09.140 [AI Patrol 00015] Loaded 1 persistent Topolin West (Civilian) bots at <5514.395020, 307.654449, 8695.693359>
+00:06:09.140 [AI Patrol 00015] Global patrol count: 5
+00:06:09.140 [AI Patrol 00015] Global Expansion AI count: 5 alive, 0 deceased
+00:06:09.141 [AI Patrol 00015] Survivor category patrol count: 5
+00:06:09.202 [AI Patrol 00013] Loaded 1 persistent Gliniska (West) bots at <3121.042236, 233.896042, 6842.754395>
+00:06:09.203 [AI Patrol 00013] Global patrol count: 6
+00:06:09.203 [AI Patrol 00013] Global Expansion AI count: 6 alive, 0 deceased
+00:06:09.203 [AI Patrol 00013] Survivor category patrol count: 6
+00:06:09.254 [AI Patrol 00014] Loaded 1 persistent Gliniska North (Mercenaries) bots at <5322.813965, 175.942001, 9872.983398>
+00:06:09.255 [AI Patrol 00014] Global patrol count: 7
+00:06:09.255 [AI Patrol 00014] Global Expansion AI count: 7 alive, 0 deceased
+00:06:09.255 [AI Patrol 00014] Survivor category patrol count: 7
+00:08:12.720 [VehicleDeleted] CivilianSedan (id=41D96AE75F4F9BDEFE9F7D8F69384D32 pos=<1454.47, 194.72, 7873.23>)
+00:08:12.721 [VehicleDeleted] Hatchback_02 (id=2E97EC1DE94CA813BC3EA99F5582BC4A pos=<1829.34, 228.77, 7034.71>)
+00:08:12.722 [VehicleDeleted] ToyotaRunner_Black (id=B2749EC40144DC54A02CD086F0C944A5 pos=<1277.43, 183.19, 7715>)
+00:08:12.722 [VehicleDeleted] Truck_01_Covered_Blue (id=1E6726F5924E54C9A59EF184D6BD9276 pos=<1274.97, 182.75, 7666.59>)
+00:08:12.723 [VehicleDeleted] OffroadHatchback_Blue (id=851955B2F8437EE8F438829893EE81E7 pos=<3693.99, 239.19, 6355.78>)
+00:08:12.723 [VehicleDeleted] OffroadHatchback_Blue (id=28934638634C175E2D66189121DD95E5 pos=<3246.02, 404.91, 5023.69>)
+00:08:12.724 [VehicleDeleted] Sedan_02_Grey (id=DD618E02E14EB2B01186608EC402E5A5 pos=<4594.96, 308.61, 6487.2>)
+00:08:12.724 [VehicleDeleted] Offroad_02 (id=FE190052AE4060CCF6942E8BA09B1982 pos=<5863.76, 285.28, 6692.1>)
+00:08:12.724 [VehicleDeleted] Hatchback_02_Black (id=451EBBFF294E2EC00A3322A1CDE85B53 pos=<902.28, 243.03, 5483.3>)
+00:08:12.725 [VehicleDeleted] Truck_01_Covered_Orange (id=3A77CFD8E64AC2424218B19A627D24A4 pos=<6179.05, 194.18, 9982.88>)
+00:08:12.725 [VehicleDeleted] Truck_01_Covered_Blue (id=59EF0213B54622782E2CBE80FC7A200A pos=<9050.77, 314.51, 5392.03>)
+00:08:12.726 [VehicleDeleted] Truck_01_Covered_Blue (id=EFEECD8F934AABC896E0FEBCB37033FA pos=<10999.6, 345.18, 1954.42>)
+00:08:12.726 [VehicleDeleted] Truck_01_Covered_Orange (id=A71E71E5C44E38F02CAADDAC1D7750AA pos=<11498.1, 212.35, 430.68>)
+00:08:12.726 [VehicleDeleted] Truck_01_Covered (id=A282AAC50542670A46A2BB969C3824D0 pos=<4849.71, 347.53, 851.93>)
+00:08:12.727 [VehicleDeleted] Truck_01_Covered (id=DCFDD29FDA4D9EE2D1FA0D9EEF56DC0B pos=<10641.1, 237.37, 6918.78>)
+00:08:12.727 [VehicleDeleted] Sedan_02 (id=1F5C6AE4B744A2705E2B26BFF5FC17E0 pos=<4943.41, 523.36, 2095.41>)
+00:08:12.728 [VehicleDeleted] Sedan_02_Red (id=13E9BA7FF44F4282F5582090C7D23159 pos=<11018.5, 346.86, 2138.34>)
+00:08:12.728 [VehicleDeleted] Sedan_02_Grey (id=6580FA31CF4CAFB70FA320B4E0FBECBC pos=<7684.97, 240.05, 5304.53>)
+00:08:12.729 [VehicleDeleted] Sedan_02_Red (id=3321B60E3E49A7CCAD98A4B79557FEB8 pos=<10253.1, 242.48, 2127.04>)
+00:08:12.729 [VehicleDeleted] Sedan_02_Grey (id=280C49A7A344D8620FD05087C950C4C7 pos=<7335.57, 226.74, 6370.08>)
+00:08:12.730 [VehicleDeleted] Sedan_02_Red (id=E9346855344AB1B9A2C043AA6AD2BD1D pos=<9814.98, 210.31, 8458.68>)
+00:08:12.730 [VehicleDeleted] Sedan_02 (id=0D272B0F724313D335D8769BBA26D350 pos=<10311.2, 278.3, 6803.98>)
+00:08:12.730 [VehicleDeleted] OffroadHatchback_Blue (id=18DBBB75BC4341B470740BAA5A70806B pos=<3263.92, 261.65, 12382.7>)
+00:08:12.731 [VehicleDeleted] OffroadHatchback (id=784F1E9775498EAC7956F1B920D97C8C pos=<10493.8, 270.38, 3129.34>)
+00:08:12.731 [VehicleDeleted] OffroadHatchback (id=5D1E37963842BC45228E139F872C3E01 pos=<12155.6, 213.77, 8593.76>)
+00:08:12.731 [VehicleDeleted] OffroadHatchback_White (id=FF63E0E66240830E626AAC99C98F1528 pos=<12093.1, 317.15, 950.48>)
+00:08:12.732 [VehicleDeleted] OffroadHatchback_Blue (id=D60607EAB44709F33D392BA0A324DA11 pos=<10207.6, 242.42, 2202.06>)
+00:08:12.732 [VehicleDeleted] OffroadHatchback_White (id=DCFA59B7CD45A1A958DE47A92F8B678A pos=<11741.8, 173.88, 10900.1>)
+00:08:12.733 [VehicleDeleted] Offroad_02 (id=B80069E92744573C5299FBBB8852D3DA pos=<7821.05, 339.3, 10090.2>)
+00:08:12.733 [VehicleDeleted] Offroad_02 (id=C1A563C74646BCD5D78C9EB197CF48E9 pos=<6217.09, 198.04, 9309.22>)
+00:08:12.734 [VehicleDeleted] Hatchback_02_Blue (id=7DA0D7DEC440272BD866BDA196A3A2F0 pos=<6520.49, 184.34, 11313>)
+00:08:12.734 [VehicleDeleted] Hatchback_02_Black (id=524972D18A48B20EA5FE8FA5964F2506 pos=<6304.63, 178.71, 10518.2>)
+00:08:12.734 [VehicleDeleted] Hatchback_02_Blue (id=231B8C25D14E9F172CBE2AB7D1ED0107 pos=<3639.3, 251.26, 11802.9>)
+00:08:12.735 [VehicleDeleted] Hatchback_02 (id=68C81B99A74C59E6DCCE5F93C91E3B68 pos=<5186.93, 176.99, 9624.04>)
+00:08:12.735 [VehicleDeleted] Hatchback_02_Black (id=A06E71605C44ADA9DA5FB58CADAB6F69 pos=<10614.5, 179.03, 11092.1>)
+00:08:12.736 [VehicleDeleted] CivilianSedan_Wine (id=005F9209ED466DCDF79DD5853D76BA42 pos=<11064.3, 346.25, 4239.74>)
+00:08:12.736 [VehicleDeleted] CivilianSedan_Black (id=AEF0AD48704F0EF08AD5B199EF18AB9C pos=<10657.1, 175.74, 11214.1>)
+00:08:12.736 [VehicleDeleted] CivilianSedan (id=6478318B594062359E7CFBB07183CDE0 pos=<11489, 329.76, 4625.75>)
+00:08:12.737 [VehicleDeleted] CivilianSedan_Black (id=FCB981632C4D249FA43671B0E9D95307 pos=<11562.4, 212.52, 429.8>)
+00:08:12.737 [VehicleDeleted] CivilianSedan_Black (id=31DC93CB024E10D26ED0968C34E636F3 pos=<5941.01, 397.15, 4073.81>)
+00:08:12.738 [VehicleDeleted] CivilianSedan (id=6C0B2D3A204A189B932B609749D21862 pos=<6569.04, 184.13, 11229>)
+00:08:12.738 [VehicleDeleted] CivilianSedan_Wine (id=5AF03330A3414816E60F459C557DC9A5 pos=<1524.14, 271.62, 9755.59>)
+00:08:12.739 [VehicleDeleted] Truck_01_Covered (id=AD9AB431FD4BF6B7A0C1658B06EB471F pos=<1964.88, 252.52, 9526.16>)
+00:08:12.739 [VehicleDeleted] Hatchback_02 (id=D9AED938EB4BEEB9A6E660A42121E39E pos=<1379.59, 273.09, 9684.48>)
+00:08:12.740 [VehicleDeleted] vg7_scorpion_scorcher (id=4791FCB1FE43C3F4E957218E1EB9A7EC pos=<3034.01, 234.24, 6811.68>)
+00:08:12.740 [VehicleDeleted] Boat_01_Orange (id=A88D70CB7A42A2D4CCFEC48C6AC5ACC4 pos=<1210.49, 169.76, 7597.14>)
+00:08:12.741 [VehicleDeleted] Boat_01_Orange (id=18D23FEF3949CE2F738C8C92559FAAD5 pos=<3248.05, 169.79, 8945.88>)
+00:08:12.741 [VehicleDeleted] Boat_01_Black (id=7DC8B4816A404FEE8B6124B8D83F3924 pos=<5505.56, 169.77, 9891.53>)
+00:08:12.741 [VehicleDeleted] Boat_01_Blue (id=AD256910AB407276D625BAB1BC5A9E24 pos=<11240.3, 169.65, 11245.3>)
+00:08:12.742 [VehicleDeleted] Boat_01_Orange (id=A1315D6D5E414AE360A53F99B2A81409 pos=<11792.3, 169.87, 10939.9>)
+00:08:48.978 [Market] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) has bought paragon_raidbag_black x1 (915ce6e0) from the trader "Clothing (Denis [#STR_EXPANSION_MARKET_TRADER_CLOTHING])" in market zone "ServerMarker_Trader_Topolin" (pos=<1288.000000, 183.000000, 7684.000000>) for a price of 10000.
+00:08:58.940 [Market] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) has bought paragon_armored_h_black x1 (915bffa0) from the trader "Clothing (Denis [#STR_EXPANSION_MARKET_TRADER_CLOTHING])" in market zone "ServerMarker_Trader_Topolin" (pos=<1288.000000, 183.000000, 7684.000000>) for a price of 10000.
+00:09:02.445 [Market] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) has bought paragon_karambit_black x1 (915c0b30) from the trader "Clothing (Denis [#STR_EXPANSION_MARKET_TRADER_CLOTHING])" in market zone "ServerMarker_Trader_Topolin" (pos=<1288.000000, 183.000000, 7684.000000>) for a price of 10000.
+00:09:04.110 [Market] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) has bought paragon_tacboots_black x1 (915be880) from the trader "Clothing (Denis [#STR_EXPANSION_MARKET_TRADER_CLOTHING])" in market zone "ServerMarker_Trader_Topolin" (pos=<1288.000000, 183.000000, 7684.000000>) for a price of 1111.
+00:09:06.364 [Market] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) has bought paragon_tacticalgloves_black x1 (915c16c0) from the trader "Clothing (Denis [#STR_EXPANSION_MARKET_TRADER_CLOTHING])" in market zone "ServerMarker_Trader_Topolin" (pos=<1288.000000, 183.000000, 7684.000000>) for a price of 1111.
+00:09:09.202 [Market] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) has bought paragon_dgoggles_black x1 (915c5c20) from the trader "Clothing (Denis [#STR_EXPANSION_MARKET_TRADER_CLOTHING])" in market zone "ServerMarker_Trader_Topolin" (pos=<1288.000000, 183.000000, 7684.000000>) for a price of 111.
+00:09:11.574 [Market] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) has bought paragon_balaclava_black x1 (915d88c0) from the trader "Clothing (Denis [#STR_EXPANSION_MARKET_TRADER_CLOTHING])" in market zone "ServerMarker_Trader_Topolin" (pos=<1288.000000, 183.000000, 7684.000000>) for a price of 1000.
+00:09:15.842 [Market] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) has bought paragon_tacpants_black x1 (915d9fe0) from the trader "Clothing (Denis [#STR_EXPANSION_MARKET_TRADER_CLOTHING])" in market zone "ServerMarker_Trader_Topolin" (pos=<1288.000000, 183.000000, 7684.000000>) for a price of 1111.
+00:09:18.178 [Market] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) has bought paragon_tacjacket_black x1 (915c5090) from the trader "Clothing (Denis [#STR_EXPANSION_MARKET_TRADER_CLOTHING])" in market zone "ServerMarker_Trader_Topolin" (pos=<1288.000000, 183.000000, 7684.000000>) for a price of 10000.
+00:09:29.578 [Market] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) has bought paragon_nvg_blue_b x1 (762bd370) from the trader "Clothing (Denis [#STR_EXPANSION_MARKET_TRADER_CLOTHING])" in market zone "ServerMarker_Trader_Topolin" (pos=<1288.000000, 183.000000, 7684.000000>) for a price of 10000.
+00:09:31.731 [Market] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) has bought paragon_visor_black x1 (915c67b0) from the trader "Clothing (Denis [#STR_EXPANSION_MARKET_TRADER_CLOTHING])" in market zone "ServerMarker_Trader_Topolin" (pos=<1288.000000, 183.000000, 7684.000000>) for a price of 2000.

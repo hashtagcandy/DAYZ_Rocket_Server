@@ -1,0 +1,39 @@
+20:26:22.117 [AI Patrol 00014] Spawning 1 Brena (Raiders) bots at <6648.474121, 185.126511, 11373.090820>
+20:26:22.231 [AI Patrol 00014] Global patrol count: 1
+20:26:22.231 [AI Patrol 00014] Global Expansion AI count: 1 alive, 0 deceased
+20:26:22.232 [AI Patrol 00014] Survivor category patrol count: 1
+20:26:22.255 [AI Patrol 00012] Loaded 1 persistent Sitnik North-West (East) bots at <11227.073242, 186.189804, 9511.906250>
+20:26:22.255 [AI Patrol 00012] Global patrol count: 2
+20:26:22.255 [AI Patrol 00012] Global Expansion AI count: 2 alive, 0 deceased
+20:26:22.256 [AI Patrol 00012] Survivor category patrol count: 2
+20:26:22.289 [AI Patrol 00011] Loaded 1 persistent Sobotka (Shamans) bots at <6225.407715, 192.512894, 10199.921875>
+20:26:22.289 [AI Patrol 00011] Global patrol count: 3
+20:26:22.289 [AI Patrol 00011] Global Expansion AI count: 3 alive, 0 deceased
+20:26:22.290 [AI Patrol 00011] Survivor category patrol count: 3
+20:28:22.686 [AI Patrol 00013] Spawning 1 Kolembrody East (Guards) bots at <8604.712891, 179.006699, 12051.362305>
+20:28:22.704 [AI Patrol 00013] Global patrol count: 4
+20:28:22.705 [AI Patrol 00013] Global Expansion AI count: 4 alive, 0 deceased
+20:28:22.705 [AI Patrol 00013] Survivor category patrol count: 4
+20:42:24.648 [Killfeed] AI Niki (Kolembrody East) fell to their death.
+20:42:28.654 [AI Patrol 00013] Kolembrody East (Guards) bots were wiped out (spawn position <8604.712891, 179.006699, 12051.362305>, 1/1 deceased)
+20:42:28.654 [AI Patrol 00013] Global patrol count: 3
+20:42:28.655 [AI Patrol 00013] Global Expansion AI count: 3 alive, 1 deceased
+20:42:28.655 [AI Patrol 00013] Survivor category patrol count: 3
+20:46:10.393 [Killfeed] AI Gabi (Sobotka) got killed by AI Francis (Brena) with P1 from a distance of 4 m.
+20:46:13.815 [AI Patrol 00011] Sobotka (Shamans) bots were wiped out (spawn position <6225.407715, 192.512894, 10199.921875>, 1/1 deceased)
+20:46:13.815 [AI Patrol 00011] Global patrol count: 2
+20:46:13.815 [AI Patrol 00011] Global Expansion AI count: 2 alive, 2 deceased
+20:46:13.815 [AI Patrol 00011] Survivor category patrol count: 2
+21:03:59.886 [VehicleAttachments] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) detached Gunter 2 Wheel (type=Hatchback_02_Wheel) from vehicle Gunter 2 (id=76DFDCEC8C4D23CB23557DA62C01E2FA pos=<9572.71, 242.62, 10340.7>)
+21:10:46.522 [AI Object Patrol 00024] Spawning 2 West bots at <8167.910156, 232.090240, 10597.965820>
+21:10:46.538 [AI Object Patrol 00024] Global patrol count: 3
+21:10:46.538 [AI Object Patrol 00024] Global Expansion AI count: 3 alive, 2 deceased
+21:10:46.538 [AI Object Patrol 00024] MilitaryStatic category patrol count: 1
+21:12:18.750 [AI Patrol 00013] Spawning 1 Kolembrody East (Lunatics) bots at <8604.712891, 179.006699, 12051.362305>
+21:12:18.774 [AI Patrol 00013] Global patrol count: 4
+21:12:18.775 [AI Patrol 00013] Global Expansion AI count: 5 alive, 1 deceased
+21:12:18.775 [AI Patrol 00013] Survivor category patrol count: 3
+21:15:53.911 [AI Patrol 00011] Spawning 1 Sobotka (Shamans) bots at <6194.955078, 186.818054, 10201.043945>
+21:15:53.926 [AI Patrol 00011] Global patrol count: 5
+21:15:53.927 [AI Patrol 00011] Global Expansion AI count: 6 alive, 0 deceased
+21:15:53.927 [AI Patrol 00011] Survivor category patrol count: 4

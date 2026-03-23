@@ -1,0 +1,135 @@
+22:53:55.659 [AI Patrol 00017] Loaded 1 persistent Topolin West (Lunatics) bots at <4576.635742, 265.487366, 7692.002441>
+22:53:55.660 [AI Patrol 00017] Global patrol count: 1
+22:53:55.660 [AI Patrol 00017] Global Expansion AI count: 1 alive, 0 deceased
+22:53:55.660 [AI Patrol 00017] Survivor category patrol count: 1
+22:53:55.702 [AI Patrol 00014] Loaded 1 persistent Sobotka (Shamans) bots at <6295.337891, 193.613281, 10120.041016>
+22:53:55.702 [AI Patrol 00014] Global patrol count: 2
+22:53:55.702 [AI Patrol 00014] Global Expansion AI count: 2 alive, 0 deceased
+22:53:55.702 [AI Patrol 00014] Survivor category patrol count: 2
+22:53:55.764 [AI Patrol 00015] Loaded 1 persistent Sitnik South-West (East) bots at <6365.500977, 180.763168, 10456.359375>
+22:53:55.764 [AI Patrol 00015] Global patrol count: 3
+22:53:55.764 [AI Patrol 00015] Global Expansion AI count: 3 alive, 0 deceased
+22:53:55.765 [AI Patrol 00015] Survivor category patrol count: 3
+22:53:55.838 [AI Patrol 00016] Loaded 1 persistent Radacz North (Shamans) bots at <5351.788086, 411.985321, 3625.583984>
+22:53:55.838 [AI Patrol 00016] Global patrol count: 4
+22:53:55.839 [AI Patrol 00016] Global Expansion AI count: 4 alive, 0 deceased
+22:53:55.839 [AI Patrol 00016] Survivor category patrol count: 4
+22:59:37.296 [VehicleEnter] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) entered vehicle Harley Davidson FayBoy - Black (id=3C82E062AA45CD9939AAE8A1829DC998 pos=<11524.1, 180.94, 9444.48>) as driver
+22:59:38.877 [VehicleEngine] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) started vehicle Harley Davidson FayBoy - Black (id=3C82E062AA45CD9939AAE8A1829DC998 pos=<11524.1, 180.94, 9444.48>)
+23:01:36.652 [VehicleEngine] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) stopped vehicle Harley Davidson FayBoy - Black (id=3C82E062AA45CD9939AAE8A1829DC998 pos=<11235, 175.26, 9944.18>)
+23:01:39.975 [VehicleLeave] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) left vehicle Harley Davidson FayBoy - Black (id=3C82E062AA45CD9939AAE8A1829DC998 pos=<11234.8, 175.25, 9944.18>)
+23:05:05.261 [VehicleEnter] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) entered vehicle Harley Davidson FayBoy - Black (id=3C82E062AA45CD9939AAE8A1829DC998 pos=<11234.8, 175.25, 9944.18>) as driver
+23:05:06.782 [VehicleEngine] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) started vehicle Harley Davidson FayBoy - Black (id=3C82E062AA45CD9939AAE8A1829DC998 pos=<11234.8, 175.24, 9944.18>)
+23:06:19.977 [VehicleEngine] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) stopped vehicle Harley Davidson FayBoy - Black (id=3C82E062AA45CD9939AAE8A1829DC998 pos=<10557.9, 179.2, 11123.3>)
+23:06:22.593 [VehicleLeave] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) left vehicle Harley Davidson FayBoy - Black (id=3C82E062AA45CD9939AAE8A1829DC998 pos=<10557.9, 179.2, 11123.3>)
+23:07:34.824 [Killfeed] AI Quinn (Sitnik South-West) got killed by AI Taiki (Topolin West) with CR-527 from a distance of 7 m.
+23:07:39.409 [AI Patrol 00015] Sitnik South-West (East) bots were wiped out (spawn position <6365.500977, 180.763168, 10456.359375>, 1/1 deceased)
+23:07:39.409 [AI Patrol 00015] Global patrol count: 3
+23:07:39.409 [AI Patrol 00015] Global Expansion AI count: 3 alive, 1 deceased
+23:07:39.409 [AI Patrol 00015] Survivor category patrol count: 3
+23:07:58.592 [VehicleEnter] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) entered vehicle Harley Davidson FayBoy - Black (id=3C82E062AA45CD9939AAE8A1829DC998 pos=<10557.9, 179.2, 11123.3>) as driver
+23:08:00.828 [VehicleEngine] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) started vehicle Harley Davidson FayBoy - Black (id=3C82E062AA45CD9939AAE8A1829DC998 pos=<10557.9, 179.2, 11123.3>)
+23:09:11.611 [AI Object Patrol 00020] Spawning 2 East bots at <8188.938477, 204.127304, 11081.217773>
+23:09:11.624 [AI Object Patrol 00020] Global patrol count: 4
+23:09:11.624 [AI Object Patrol 00020] Global Expansion AI count: 4 alive, 1 deceased
+23:09:11.625 [AI Object Patrol 00020] MilitaryStatic category patrol count: 1
+23:12:54.798 [AI Object Patrol 00006] Spawning 2 West bots at <4317.461426, 238.210602, 10420.700195>
+23:12:54.822 [AI Object Patrol 00006] Global patrol count: 5
+23:12:54.822 [AI Object Patrol 00006] Global Expansion AI count: 6 alive, 1 deceased
+23:12:54.823 [AI Object Patrol 00006] ContaminatedArea category patrol count: 1
+23:13:46.029 [AI Object Patrol 00009] Spawning 4 West bots at <5579.700195, 307.964172, 8727.838867>
+23:13:46.045 [AI Object Patrol 00009] Global patrol count: 6
+23:13:46.045 [AI Object Patrol 00009] Global Expansion AI count: 8 alive, 1 deceased
+23:13:46.045 [AI Object Patrol 00009] MilitaryStatic category patrol count: 2
+23:16:56.260 [Safezone] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4= pos=<1421.34, 176.63, 7589.88>) entered the safezone
+23:17:15.277 [VehicleEngine] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) stopped vehicle Harley Davidson FayBoy - Black (id=3C82E062AA45CD9939AAE8A1829DC998 pos=<1259.91, 182.92, 7709.72>)
+23:17:17.721 [VehicleLeave] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) left vehicle Harley Davidson FayBoy - Black (id=3C82E062AA45CD9939AAE8A1829DC998 pos=<1259.91, 182.93, 7709.72>)
+23:18:37.500 [Market] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) has sold paragon_diamond_pink x1 (1d93e980) at the trader "paragon (Hassan [Paragon Trader])" in market zone "ServerMarker_Trader_Topolin" (pos=<1288.000000, 183.000000, 7684.000000>) and got 70000.
+23:19:16.418 [Killfeed] AI Rolf (West) got killed by AI Cyril (Sobotka) with USG-45 from a distance of 4 m.
+23:19:27.812 [Killfeed] AI Naomi (West) got killed by AI Cyril (Sobotka) with USG-45 from a distance of 2 m.
+23:19:43.644 [Killfeed] AI Keiko (West) got killed by AI Cyril (Sobotka) with Combat Knife.
+23:20:17.286 [Market] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) has sold ttc_m1garand x1 (664485d0) at the trader "Weapons (Baty [#STR_EXPANSION_MARKET_TRADER_WEAPONS])" in market zone "ServerMarker_Trader_Topolin" (pos=<1288.000000, 183.000000, 7684.000000>) and got 11250.
+23:20:19.435 [Market] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) has sold ttc_m1garand x1 (194cc500) at the trader "Weapons (Baty [#STR_EXPANSION_MARKET_TRADER_WEAPONS])" in market zone "ServerMarker_Trader_Topolin" (pos=<1288.000000, 183.000000, 7684.000000>) and got 15000.
+23:20:22.094 [Market] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) has sold deagle x1 (3be03c90) at the trader "Weapons (Baty [#STR_EXPANSION_MARKET_TRADER_WEAPONS])" in market zone "ServerMarker_Trader_Topolin" (pos=<1288.000000, 183.000000, 7684.000000>) and got 168.
+23:20:44.730 [Market] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) has sold ttc_leeenfield x1 (6644ba10) at the trader "Weapons (Baty [#STR_EXPANSION_MARKET_TRADER_WEAPONS])" in market zone "ServerMarker_Trader_Topolin" (pos=<1288.000000, 183.000000, 7684.000000>) and got 7500.
+23:20:46.604 [Market] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) has sold ttc_m1garand x1 (66442a60) at the trader "Weapons (Baty [#STR_EXPANSION_MARKET_TRADER_WEAPONS])" in market zone "ServerMarker_Trader_Topolin" (pos=<1288.000000, 183.000000, 7684.000000>) and got 7500.
+23:21:27.444 [Market] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) has bought mk18_gun x1 (66437380) from the trader "Weapons (Baty [#STR_EXPANSION_MARKET_TRADER_WEAPONS])" in market zone "ServerMarker_Trader_Topolin" (pos=<1288.000000, 183.000000, 7684.000000>) for a price of 15001.
+23:21:55.259 [Market] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) has bought snafumpx_grip x1 (7feab7a0) from the trader "Weapons (Baty [#STR_EXPANSION_MARKET_TRADER_WEAPONS])" in market zone "ServerMarker_Trader_Topolin" (pos=<1288.000000, 183.000000, 7684.000000>) for a price of 400.
+23:22:13.316 [Market] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) has bought snafu_trijicon_docter x1 (150322f0) from the trader "Weapons (Baty [#STR_EXPANSION_MARKET_TRADER_WEAPONS])" in market zone "ServerMarker_Trader_Topolin" (pos=<1288.000000, 183.000000, 7684.000000>) for a price of 400.
+23:22:20.312 [Market] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) has bought snafu_mpx_suppressor_black x1 (80941f40) from the trader "Weapons (Baty [#STR_EXPANSION_MARKET_TRADER_WEAPONS])" in market zone "ServerMarker_Trader_Topolin" (pos=<1288.000000, 183.000000, 7684.000000>) for a price of 400.
+23:22:24.294 [Market] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) has bought gcgn_hk416_mag x1 (80942ad0, ammo_556x45 x60) from the trader "Weapons (Baty [#STR_EXPANSION_MARKET_TRADER_WEAPONS])" in market zone "ServerMarker_Trader_Topolin" (pos=<1288.000000, 183.000000, 7684.000000>) for a price of 18701.
+23:23:09.676 [Market] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) has bought snafu_fgcr_grip x1 (8092cff0) from the trader "Weapons (Baty [#STR_EXPANSION_MARKET_TRADER_WEAPONS])" in market zone "ServerMarker_Trader_Topolin" (pos=<1288.000000, 183.000000, 7684.000000>) for a price of 400.
+23:24:30.788 [Market] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) has bought ttc_bugbuster x1 (1b48fdc0) from the trader "Weapons (Baty [#STR_EXPANSION_MARKET_TRADER_WEAPONS])" in market zone "ServerMarker_Trader_Topolin" (pos=<1288.000000, 183.000000, 7684.000000>) for a price of 400.
+23:26:38.778 [AI Object Patrol 00020] Despawning 2 East bots (spawn position <8188.938477, 204.127304, 11081.217773>, 0/2 deceased)
+23:26:38.778 [AI Object Patrol 00020] Global patrol count: 5
+23:26:38.778 [AI Object Patrol 00020] Global Expansion AI count: 6 alive, 4 deceased
+23:26:38.779 [AI Object Patrol 00020] MilitaryStatic category patrol count: 1
+23:28:45.071 [Market] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) has sold ttc_mrad x1 (3bdffb40) at the trader "Weapons (Baty [#STR_EXPANSION_MARKET_TRADER_WEAPONS])" in market zone "ServerMarker_Trader_Topolin" (pos=<1288.000000, 183.000000, 7684.000000>) and got 15000.
+23:29:04.150 [AI Object Patrol 00006] Despawning 2 West bots (spawn position <4317.461426, 238.210602, 10420.700195>, 0/2 deceased)
+23:29:04.150 [AI Object Patrol 00006] Global patrol count: 4
+23:29:04.150 [AI Object Patrol 00006] Global Expansion AI count: 4 alive, 4 deceased
+23:29:04.151 [AI Object Patrol 00006] ContaminatedArea category patrol count: 0
+23:29:19.150 [AI Object Patrol 00009] Despawning 1 West bots (spawn position <5579.700195, 307.964172, 8727.838867>, 3/4 deceased)
+23:29:19.150 [AI Object Patrol 00009] Global patrol count: 3
+23:29:19.150 [AI Object Patrol 00009] Global Expansion AI count: 3 alive, 1 deceased
+23:29:19.150 [AI Object Patrol 00009] MilitaryStatic category patrol count: 0
+23:30:59.134 [Market] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) has sold mag_ump_25rnd x1 (55108160) at the trader "Attachments (Seth [#STR_EXPANSION_MARKET_TRADER_ATTACHMENTS])" in market zone "ServerMarker_Trader_Topolin" (pos=<1288.000000, 183.000000, 7684.000000>) and got 1840.
+23:31:00.412 [Market] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) has sold mag_ak101_30rnd x1 (5510e970, ammo_556x45 x13) at the trader "Attachments (Seth [#STR_EXPANSION_MARKET_TRADER_ATTACHMENTS])" in market zone "ServerMarker_Trader_Topolin" (pos=<1288.000000, 183.000000, 7684.000000>) and got 5175.
+23:31:01.714 [Market] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) has sold mag_ak101_30rnd x1 (5510d250, ammo_556x45 x7) at the trader "Attachments (Seth [#STR_EXPANSION_MARKET_TRADER_ATTACHMENTS])" in market zone "ServerMarker_Trader_Topolin" (pos=<1288.000000, 183.000000, 7684.000000>) and got 2740.
+23:31:03.492 [Market] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) has sold mag_stanag_30rnd x1 (5510c6c0, ammo_556x45 x4) at the trader "Attachments (Seth [#STR_EXPANSION_MARKET_TRADER_ATTACHMENTS])" in market zone "ServerMarker_Trader_Topolin" (pos=<1288.000000, 183.000000, 7684.000000>) and got 3915.
+23:31:05.107 [Market] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) has sold mag_cz527_5rnd x1 (551168a0) at the trader "Attachments (Seth [#STR_EXPANSION_MARKET_TRADER_ATTACHMENTS])" in market zone "ServerMarker_Trader_Topolin" (pos=<1288.000000, 183.000000, 7684.000000>) and got 342.
+23:32:50.465 [Market] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) has bought gcgn_hk416_mag x1 (83bfea80, ammo_556x45 x60) from the trader "Weapons (Baty [#STR_EXPANSION_MARKET_TRADER_WEAPONS])" in market zone "ServerMarker_Trader_Topolin" (pos=<1288.000000, 183.000000, 7684.000000>) for a price of 18737.
+23:33:27.645 [Market] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) has sold paragon_asr12 x1 (1dbb0710) at the trader "paragon (Hassan [Paragon Trader])" in market zone "ServerMarker_Trader_Topolin" (pos=<1288.000000, 183.000000, 7684.000000>) and got 30000.
+23:33:51.099 [Market] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) has sold snafumpx_grip x1 (7feab7a0) at the trader "Weapons (Baty [#STR_EXPANSION_MARKET_TRADER_WEAPONS])" in market zone "ServerMarker_Trader_Topolin" (pos=<1288.000000, 183.000000, 7684.000000>) and got 400.
+23:33:57.992 [Market] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) has sold snafukivaari_black_gun x1 (1dbb1420) at the trader "Weapons (Baty [#STR_EXPANSION_MARKET_TRADER_WEAPONS])" in market zone "ServerMarker_Trader_Topolin" (pos=<1288.000000, 183.000000, 7684.000000>) and got 15001.
+23:34:51.539 [VehicleEnter] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) entered vehicle Harley Davidson FayBoy - Black (id=3C82E062AA45CD9939AAE8A1829DC998 pos=<1259.92, 182.93, 7709.72>) as driver
+23:34:57.734 [VehicleLeave] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) left vehicle Harley Davidson FayBoy - Black (id=3C82E062AA45CD9939AAE8A1829DC998 pos=<1259.92, 182.93, 7709.72>)
+23:35:15.238 [VehicleEnter] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) entered vehicle Harley Davidson FayBoy - Black (id=3C82E062AA45CD9939AAE8A1829DC998 pos=<1259.92, 182.93, 7709.72>) as driver
+23:35:22.877 [VehicleEngine] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) started vehicle Harley Davidson FayBoy - Black (id=3C82E062AA45CD9939AAE8A1829DC998 pos=<1259.96, 182.92, 7709.71>)
+23:35:36.352 [VehicleEngine] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) stopped vehicle Harley Davidson FayBoy - Black (id=3C82E062AA45CD9939AAE8A1829DC998 pos=<1238.81, 182.91, 7713.19>)
+23:35:39.015 [VehicleLeave] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) left vehicle Harley Davidson FayBoy - Black (id=3C82E062AA45CD9939AAE8A1829DC998 pos=<1238.76, 182.91, 7713.16>)
+23:36:59.845 [Market] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) has bought nbcbootsyellow x1 (84c76700) from the trader "Clothing (Denis [#STR_EXPANSION_MARKET_TRADER_CLOTHING])" in market zone "ServerMarker_Trader_Topolin" (pos=<1288.000000, 183.000000, 7684.000000>) for a price of 7901.
+23:37:02.154 [Market] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) has bought nbcjacketyellow x1 (84c789b0) from the trader "Clothing (Denis [#STR_EXPANSION_MARKET_TRADER_CLOTHING])" in market zone "ServerMarker_Trader_Topolin" (pos=<1288.000000, 183.000000, 7684.000000>) for a price of 7901.
+23:37:14.503 [AI Patrol 00015] Spawning 1 Sitnik South-West (Infected) bots at <11194.930664, 181.772476, 9054.277344>
+23:37:14.528 [AI Patrol 00015] Global patrol count: 4
+23:37:14.529 [AI Patrol 00015] Global Expansion AI count: 4 alive, 0 deceased
+23:37:14.529 [AI Patrol 00015] Survivor category patrol count: 4
+23:37:17.572 [Market] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) has bought gp5gasmask x1 (84c842b0, GasMask_Filter<84c82b90>) from the trader "Clothing_Accessories (Maria [#STR_EXPANSION_MARKET_TRADER_CLOTHING_ACCESSORIES])" in market zone "ServerMarker_Trader_Topolin" (pos=<1288.000000, 183.000000, 7684.000000>) for a price of 7466.
+23:37:53.725 [Market] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) has bought gasmask_filter x1 (51d58c40) from the trader "Medicals (Judy [#STR_EXPANSION_MARKET_TRADER_MEDICALS])" in market zone "ServerMarker_Trader_Topolin" (pos=<1288.000000, 183.000000, 7684.000000>) for a price of 360.
+23:37:54.553 [Market] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) has bought gasmask_filter x1 (51d5a360) from the trader "Medicals (Judy [#STR_EXPANSION_MARKET_TRADER_MEDICALS])" in market zone "ServerMarker_Trader_Topolin" (pos=<1288.000000, 183.000000, 7684.000000>) for a price of 360.
+23:37:55.219 [Market] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) has bought gasmask_filter x1 (51d597d0) from the trader "Medicals (Judy [#STR_EXPANSION_MARKET_TRADER_MEDICALS])" in market zone "ServerMarker_Trader_Topolin" (pos=<1288.000000, 183.000000, 7684.000000>) for a price of 360.
+23:38:25.887 [VehicleDeleted] ExpansionUAZ (id=EDEA6EBD084825907941319C02FCFE68 pos=<0, 0.8, 0.15>)
+23:38:25.902 [Market] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) has bought expansionuaz x1 (5d7925f0, HeadlightH7<f29bf6d0>, HeadlightH7<f29bf6d0>, ExpansionUAZDoorCargo2<f29c1980>, ExpansionUAZDoorCargo1<f29b9a50>, ExpansionUAZDoorCoDriver<f29b3dd0>, ExpansionUAZDoorDriver<f29ab310>, ExpansionUAZDoorHood<f29abea0>, SparkPlug<81590e0>, CarRadiator<81511b0>, CarBattery<8146fd0>, ExpansionUAZWheel<e95a3170>, ExpansionUAZWheel<e95a3170>, ExpansionUAZWheel<e95a3170>, ExpansionUAZWheel<e95a3170>) from the trader "Vehicle (Frida [#STR_EXPANSION_MARKET_TRADER_VEHICLES])" in market zone "ServerMarker_Trader_Topolin" (pos=<1288.000000, 183.000000, 7684.000000>) for a price of 67709.
+23:39:40.316 [Market] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) has bought nbcglovesyellow x1 (f4e10100) from the trader "Clothing_Accessories (Maria [#STR_EXPANSION_MARKET_TRADER_CLOTHING_ACCESSORIES])" in market zone "ServerMarker_Trader_Topolin" (pos=<1288.000000, 183.000000, 7684.000000>) for a price of 7901.
+23:42:23.852 [Market] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) has bought canistergasoline x1 (6f420720) from the trader "Vehicle_Parts (Naomi [#STR_EXPANSION_MARKET_TRADER_VEHICLE_PARTS])" in market zone "ServerMarker_Trader_Topolin" (pos=<1288.000000, 183.000000, 7684.000000>) for a price of 245.
+23:42:32.010 [Market] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) has bought carbattery x1 (efcd6f20) from the trader "Vehicle_Parts (Naomi [#STR_EXPANSION_MARKET_TRADER_VEHICLE_PARTS])" in market zone "ServerMarker_Trader_Topolin" (pos=<1288.000000, 183.000000, 7684.000000>) for a price of 485.
+23:43:00.765 [Market] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) has bought sparkplug x1 (efca7400) from the trader "Vehicle_Parts (Naomi [#STR_EXPANSION_MARKET_TRADER_VEHICLE_PARTS])" in market zone "ServerMarker_Trader_Topolin" (pos=<1288.000000, 183.000000, 7684.000000>) for a price of 610.
+23:43:15.871 [VehicleEnter] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) entered vehicle UAZ 469 (id=55331497E2428C0E4C2B0FB639E04620 pos=<1257.06, 183.12, 7708.1>) as driver
+23:43:20.644 [VehicleLeave] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) left vehicle UAZ 469 (id=55331497E2428C0E4C2B0FB639E04620 pos=<1257.06, 183.12, 7708.1>)
+23:45:08.212 [VehicleEnter] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) entered vehicle UAZ 469 (id=55331497E2428C0E4C2B0FB639E04620 pos=<1257.06, 183.12, 7708.1>) as driver
+23:45:48.097 [Safezone] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4= pos=<1256.7, 184.07, 7708.4>) entered the safezone
+23:45:53.530 [VehicleEnter] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) entered vehicle UAZ 469 (id=55331497E2428C0E4C2B0FB639E04620 pos=<1257.06, 183.12, 7708.1>) as driver
+23:45:55.852 [VehicleEngine] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) started vehicle UAZ 469 (id=55331497E2428C0E4C2B0FB639E04620 pos=<1257.06, 183.12, 7708.1>)
+23:46:40.018 [Safezone] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4= pos=<1420.61, 211.64, 8015.9>) left the safezone
+23:49:21.451 [AI Object Patrol 00008] Spawning 3 West bots at <3822.542725, 237.035568, 10382.139648>
+23:49:21.481 [AI Object Patrol 00008] Global patrol count: 5
+23:49:21.482 [AI Object Patrol 00008] Global Expansion AI count: 5 alive, 0 deceased
+23:49:21.482 [AI Object Patrol 00008] ContaminatedArea category patrol count: 1
+23:49:41.389 [AI Object Patrol 00006] Spawning 2 West bots at <4317.461426, 238.210602, 10420.700195>
+23:49:41.412 [AI Object Patrol 00006] Global patrol count: 6
+23:49:41.412 [AI Object Patrol 00006] Global Expansion AI count: 8 alive, 0 deceased
+23:49:41.413 [AI Object Patrol 00006] ContaminatedArea category patrol count: 2
+23:50:25.767 [VehicleLeave] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) left vehicle UAZ 469 (id=55331497E2428C0E4C2B0FB639E04620 pos=<4038.67, 231.75, 10020.3>)
+23:51:53.093 [VehicleEnter] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) entered vehicle UAZ 469 (id=55331497E2428C0E4C2B0FB639E04620 pos=<4038.67, 231.75, 10020.3>) as driver
+23:53:21.074 [VehicleLeave] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) left vehicle UAZ 469 (id=55331497E2428C0E4C2B0FB639E04620 pos=<4073.95, 238.17, 10224.3>)
+23:55:37.365 [VehicleEnter] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) entered vehicle UAZ 469 (id=55331497E2428C0E4C2B0FB639E04620 pos=<4073.95, 238.17, 10224.3>) as driver
+23:55:40.770 [VehicleLeave] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) left vehicle UAZ 469 (id=55331497E2428C0E4C2B0FB639E04620 pos=<4073.95, 238.17, 10224.3>)
+23:56:25.037 [VehicleEnter] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) entered vehicle UAZ 469 (id=55331497E2428C0E4C2B0FB639E04620 pos=<4073.95, 238.17, 10224.3>) as driver
+23:56:54.077 [VehicleEngine] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) stopped vehicle UAZ 469 (id=55331497E2428C0E4C2B0FB639E04620 pos=<4165.04, 238.17, 10372.4>)
+23:56:56.306 [VehicleLeave] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) left vehicle UAZ 469 (id=55331497E2428C0E4C2B0FB639E04620 pos=<4165.04, 238.17, 10372.4>)
+23:59:45.103 [VehicleEnter] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) entered vehicle UAZ 469 (id=55331497E2428C0E4C2B0FB639E04620 pos=<4165.04, 238.17, 10372.4>) as driver
+23:59:46.928 [VehicleEngine] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) started vehicle UAZ 469 (id=55331497E2428C0E4C2B0FB639E04620 pos=<4165.04, 238.17, 10372.4>)
+00:00:11.752 [VehicleEngine] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) stopped vehicle UAZ 469 (id=55331497E2428C0E4C2B0FB639E04620 pos=<4291.08, 238.17, 10495.9>)
+00:00:16.598 [VehicleLeave] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) left vehicle UAZ 469 (id=55331497E2428C0E4C2B0FB639E04620 pos=<4291.08, 238.17, 10495.9>)
+00:00:57.985 [Killfeed] AI Mirek (West) got killed by Survivor with MK18 from a distance of 20 m.
+00:01:01.960 [Killfeed] Survivor bled out.

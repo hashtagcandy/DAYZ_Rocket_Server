@@ -1,0 +1,165 @@
+23:48:07.870 [AI Patrol 00012] Spawning 1 Kolembrody South-West (Lunatics) bots at <8070.306641, 175.392426, 11694.886719>
+23:48:07.981 [AI Patrol 00012] Global patrol count: 1
+23:48:07.982 [AI Patrol 00012] Global Expansion AI count: 1 alive, 0 deceased
+23:48:07.982 [AI Patrol 00012] Survivor category patrol count: 1
+23:48:08.006 [AI Patrol 00014] Loaded 1 persistent Radacz (Shamans) bots at <3976.504150, 210.501953, 7957.028809>
+23:48:08.006 [AI Patrol 00014] Global patrol count: 2
+23:48:08.006 [AI Patrol 00014] Global Expansion AI count: 2 alive, 0 deceased
+23:48:08.007 [AI Patrol 00014] Survivor category patrol count: 2
+23:48:08.007 [AI Patrol 00013] Spawning 1 Gliniska North-East (Raiders) bots at <5144.492188, 194.774918, 10620.958008>
+23:48:08.019 [AI Patrol 00013] Global patrol count: 3
+23:48:08.020 [AI Patrol 00013] Global Expansion AI count: 3 alive, 0 deceased
+23:48:08.020 [AI Patrol 00013] Survivor category patrol count: 3
+23:48:08.037 [AI Patrol 00015] Loaded 1 persistent Radacz North (Shamans) bots at <3952.324707, 202.606491, 8170.304199>
+23:48:08.037 [AI Patrol 00015] Global patrol count: 4
+23:48:08.037 [AI Patrol 00015] Global Expansion AI count: 4 alive, 0 deceased
+23:48:08.037 [AI Patrol 00015] Survivor category patrol count: 4
+23:48:08.037 [AI Patrol 00016] Spawning 1 Topolin North-West (West) bots at <1365.684814, 229.922531, 8219.892578>
+23:48:08.053 [AI Patrol 00016] Global patrol count: 5
+23:48:08.053 [AI Patrol 00016] Global Expansion AI count: 5 alive, 0 deceased
+23:48:08.053 [AI Patrol 00016] Survivor category patrol count: 5
+23:48:08.053 [AI Object Patrol 00020] Spawning 3 West bots at <8094.255371, 209.246048, 10926.647461>
+23:48:08.068 [AI Object Patrol 00020] Global patrol count: 6
+23:48:08.068 [AI Object Patrol 00020] Global Expansion AI count: 6 alive, 0 deceased
+23:48:08.068 [AI Object Patrol 00020] MilitaryStatic category patrol count: 1
+00:03:39.494 [Killfeed] Survivor got killed by an Infected.
+00:07:39.096 [AI Object Patrol 00006] Spawning 2 West bots at <4379.244629, 237.332458, 10504.120117>
+00:07:39.129 [AI Object Patrol 00006] Global patrol count: 7
+00:07:39.129 [AI Object Patrol 00006] Global Expansion AI count: 9 alive, 0 deceased
+00:07:39.130 [AI Object Patrol 00006] ContaminatedArea category patrol count: 1
+00:18:39.665 [AI Object Patrol 00020] Despawning 3 West bots (spawn position <8094.255371, 209.246048, 10926.647461>, 0/3 deceased)
+00:18:39.665 [AI Object Patrol 00020] Global patrol count: 6
+00:18:39.666 [AI Object Patrol 00020] Global Expansion AI count: 7 alive, 0 deceased
+00:18:39.666 [AI Object Patrol 00020] MilitaryStatic category patrol count: 0
+00:41:53.777 [AI Object Patrol 00006] Despawning 2 West bots (spawn position <4379.244629, 237.332458, 10504.120117>, 0/2 deceased)
+00:41:53.777 [AI Object Patrol 00006] Global patrol count: 5
+00:41:53.777 [AI Object Patrol 00006] Global Expansion AI count: 5 alive, 0 deceased
+00:41:53.777 [AI Object Patrol 00006] ContaminatedArea category patrol count: 0
+00:43:54.027 [Safezone] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4= pos=<1440.64, 175.96, 7562.44>) entered the safezone
+00:44:31.745 [Safezone] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4= pos=<1419.83, 176.08, 7517.76>) left the safezone
+00:44:39.869 [Safezone] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4= pos=<1424.36, 175.82, 7540.07>) entered the safezone
+00:44:51.677 [Safezone] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4= pos=<1452.09, 175.88, 7534.4>) left the safezone
+00:45:12.523 [Safezone] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4= pos=<1438.66, 175.96, 7566.96>) entered the safezone
+00:45:29.599 [Safezone] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4= pos=<1454.47, 176.18, 7487.95>) left the safezone
+00:52:03.402 [VehicleAttachments] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) detached Gunter 2 Wheel (type=Hatchback_02_Wheel) from vehicle Gunter 2 (id=BE7A10DC3247E9D0CDF8E5932CA54E83 pos=<1579.77, 196.43, 7308.18>)
+00:52:55.062 [VehicleEnter] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) entered vehicle Gunter 2 (id=BE7A10DC3247E9D0CDF8E5932CA54E83 pos=<1579.77, 196.48, 7308.17>) as driver
+00:52:56.378 [VehicleEngine] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) started vehicle Gunter 2 (id=BE7A10DC3247E9D0CDF8E5932CA54E83 pos=<1579.76, 196.48, 7308.17>)
+00:53:28.416 [Safezone] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4= pos=<1429.2, 176.55, 7577.22>) entered the safezone
+00:53:42.029 [VehicleEngine] Player "NULL" (id=NULL) stopped vehicle Gunter 2 (id=BE7A10DC3247E9D0CDF8E5932CA54E83 pos=<1334.48, 182.11, 7688.22>)
+00:53:42.366 [VehicleLeave] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) left vehicle Gunter 2 (id=BE7A10DC3247E9D0CDF8E5932CA54E83 pos=<1334.48, 182.11, 7688.22>)
+00:53:55.366 [VehicleEnter] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) entered vehicle Gunter 2 (id=BE7A10DC3247E9D0CDF8E5932CA54E83 pos=<1334.49, 182.11, 7688.22>) as driver
+00:53:56.328 [VehicleEngine] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) started vehicle Gunter 2 (id=BE7A10DC3247E9D0CDF8E5932CA54E83 pos=<1334.5, 182.11, 7688.22>)
+00:54:24.256 [VehicleEngine] Player "NULL" (id=NULL) stopped vehicle Gunter 2 (id=BE7A10DC3247E9D0CDF8E5932CA54E83 pos=<1275.95, 183.11, 7703.29>)
+00:54:24.579 [VehicleLeave] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) left vehicle Gunter 2 (id=BE7A10DC3247E9D0CDF8E5932CA54E83 pos=<1275.95, 183.11, 7703.29>)
+00:54:33.305 [VehicleEnter] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) entered vehicle Gunter 2 (id=BE7A10DC3247E9D0CDF8E5932CA54E83 pos=<1275.95, 183.11, 7703.29>) as driver
+00:54:34.303 [VehicleEngine] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) started vehicle Gunter 2 (id=BE7A10DC3247E9D0CDF8E5932CA54E83 pos=<1275.95, 183.11, 7703.29>)
+00:54:47.003 [VehicleEngine] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) stopped vehicle Gunter 2 (id=BE7A10DC3247E9D0CDF8E5932CA54E83 pos=<1305.84, 182.56, 7673.94>)
+00:54:49.299 [VehicleLeave] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) left vehicle Gunter 2 (id=BE7A10DC3247E9D0CDF8E5932CA54E83 pos=<1305.84, 182.56, 7673.94>)
+00:55:24.640 [Market] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) has sold ttc_m1garand x1 (80fc1da0) at the trader "Weapons (Baty [#STR_EXPANSION_MARKET_TRADER_WEAPONS])" in market zone "ServerMarker_Trader_Topolin" (pos=<1288.000000, 183.000000, 7684.000000>) and got 11250.
+00:55:29.432 [Market] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) has sold cz527 x1 (7247b600) at the trader "Weapons (Baty [#STR_EXPANSION_MARKET_TRADER_WEAPONS])" in market zone "ServerMarker_Trader_Topolin" (pos=<1288.000000, 183.000000, 7684.000000>) and got 780.
+00:55:31.655 [Market] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) has sold mosin9130 x1 (7245b890, Mosin_Compensator<7285a480>) at the trader "Weapons (Baty [#STR_EXPANSION_MARKET_TRADER_WEAPONS])" in market zone "ServerMarker_Trader_Topolin" (pos=<1288.000000, 183.000000, 7684.000000>) and got 881.
+00:55:34.328 [Market] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) has sold ttc_ammo_8mm x1 (841ac820) at the trader "Weapons (Baty [#STR_EXPANSION_MARKET_TRADER_WEAPONS])" in market zone "ServerMarker_Trader_Topolin" (pos=<1288.000000, 183.000000, 7684.000000>) and got 10.
+00:55:34.846 [Market] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) has sold ttc_ammo_8mm x1 (841ac820) at the trader "Weapons (Baty [#STR_EXPANSION_MARKET_TRADER_WEAPONS])" in market zone "ServerMarker_Trader_Topolin" (pos=<1288.000000, 183.000000, 7684.000000>) and got 10.
+00:55:35.679 [Market] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) has sold ttc_ammo_8mm x1 (841ac820) at the trader "Weapons (Baty [#STR_EXPANSION_MARKET_TRADER_WEAPONS])" in market zone "ServerMarker_Trader_Topolin" (pos=<1288.000000, 183.000000, 7684.000000>) and got 10.
+00:55:36.091 [Market] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) has sold ttc_ammo_8mm x1 (841ac820) at the trader "Weapons (Baty [#STR_EXPANSION_MARKET_TRADER_WEAPONS])" in market zone "ServerMarker_Trader_Topolin" (pos=<1288.000000, 183.000000, 7684.000000>) and got 10.
+00:55:36.418 [Market] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) has sold ttc_ammo_8mm x1 (841ac820) at the trader "Weapons (Baty [#STR_EXPANSION_MARKET_TRADER_WEAPONS])" in market zone "ServerMarker_Trader_Topolin" (pos=<1288.000000, 183.000000, 7684.000000>) and got 10.
+00:55:36.597 [Market] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) has sold ttc_ammo_8mm x1 (841ac820) at the trader "Weapons (Baty [#STR_EXPANSION_MARKET_TRADER_WEAPONS])" in market zone "ServerMarker_Trader_Topolin" (pos=<1288.000000, 183.000000, 7684.000000>) and got 10.
+00:55:36.785 [Market] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) has sold ttc_ammo_8mm x1 (841ac820) at the trader "Weapons (Baty [#STR_EXPANSION_MARKET_TRADER_WEAPONS])" in market zone "ServerMarker_Trader_Topolin" (pos=<1288.000000, 183.000000, 7684.000000>) and got 10.
+00:55:36.863 [Market] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) has sold ttc_ammo_8mm x1 (841ac820) at the trader "Weapons (Baty [#STR_EXPANSION_MARKET_TRADER_WEAPONS])" in market zone "ServerMarker_Trader_Topolin" (pos=<1288.000000, 183.000000, 7684.000000>) and got 10.
+00:55:37.082 [Market] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) has sold ttc_ammo_8mm x1 (85d319d0) at the trader "Weapons (Baty [#STR_EXPANSION_MARKET_TRADER_WEAPONS])" in market zone "ServerMarker_Trader_Topolin" (pos=<1288.000000, 183.000000, 7684.000000>) and got 20.
+00:55:37.349 [Market] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) has sold ttc_ammo_8mm x1 (85d319d0) at the trader "Weapons (Baty [#STR_EXPANSION_MARKET_TRADER_WEAPONS])" in market zone "ServerMarker_Trader_Topolin" (pos=<1288.000000, 183.000000, 7684.000000>) and got 20.
+00:55:37.508 [Market] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) has sold ttc_ammo_8mm x1 (85d319d0) at the trader "Weapons (Baty [#STR_EXPANSION_MARKET_TRADER_WEAPONS])" in market zone "ServerMarker_Trader_Topolin" (pos=<1288.000000, 183.000000, 7684.000000>) and got 20.
+00:55:37.685 [Market] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) has sold ttc_ammo_8mm x1 (85d319d0) at the trader "Weapons (Baty [#STR_EXPANSION_MARKET_TRADER_WEAPONS])" in market zone "ServerMarker_Trader_Topolin" (pos=<1288.000000, 183.000000, 7684.000000>) and got 20.
+00:55:38.141 [Market] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) has sold ttc_ammo_8mm x1 (85d319d0) at the trader "Weapons (Baty [#STR_EXPANSION_MARKET_TRADER_WEAPONS])" in market zone "ServerMarker_Trader_Topolin" (pos=<1288.000000, 183.000000, 7684.000000>) and got 20.
+00:55:39.195 [Market] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) has sold ttc_ammo_3006 x1 (85fd3b60) at the trader "Weapons (Baty [#STR_EXPANSION_MARKET_TRADER_WEAPONS])" in market zone "ServerMarker_Trader_Topolin" (pos=<1288.000000, 183.000000, 7684.000000>) and got 20.
+00:55:39.341 [Market] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) has sold ttc_ammo_3006 x1 (85fd3b60) at the trader "Weapons (Baty [#STR_EXPANSION_MARKET_TRADER_WEAPONS])" in market zone "ServerMarker_Trader_Topolin" (pos=<1288.000000, 183.000000, 7684.000000>) and got 20.
+00:55:39.521 [Market] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) has sold ttc_ammo_3006 x1 (85fd3b60) at the trader "Weapons (Baty [#STR_EXPANSION_MARKET_TRADER_WEAPONS])" in market zone "ServerMarker_Trader_Topolin" (pos=<1288.000000, 183.000000, 7684.000000>) and got 20.
+00:55:39.729 [Market] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) has sold ttc_ammo_3006 x1 (85fd3b60) at the trader "Weapons (Baty [#STR_EXPANSION_MARKET_TRADER_WEAPONS])" in market zone "ServerMarker_Trader_Topolin" (pos=<1288.000000, 183.000000, 7684.000000>) and got 20.
+00:55:43.299 [Market] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) has sold ammobox_357_20rnd x1 (813edb80) at the trader "Weapons (Baty [#STR_EXPANSION_MARKET_TRADER_WEAPONS])" in market zone "ServerMarker_Trader_Topolin" (pos=<1288.000000, 183.000000, 7684.000000>) and got 430.
+00:55:43.962 [Market] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) has sold ammobox_762x54_20rnd x1 (86534310) at the trader "Weapons (Baty [#STR_EXPANSION_MARKET_TRADER_WEAPONS])" in market zone "ServerMarker_Trader_Topolin" (pos=<1288.000000, 183.000000, 7684.000000>) and got 3623.
+00:55:44.661 [Market] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) has sold ammobox_762x54tracer_20rnd x1 (85fd8c50) at the trader "Weapons (Baty [#STR_EXPANSION_MARKET_TRADER_WEAPONS])" in market zone "ServerMarker_Trader_Topolin" (pos=<1288.000000, 183.000000, 7684.000000>) and got 11876.
+00:55:45.433 [Market] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) has sold ammobox_357_20rnd x1 (838d7530) at the trader "Weapons (Baty [#STR_EXPANSION_MARKET_TRADER_WEAPONS])" in market zone "ServerMarker_Trader_Topolin" (pos=<1288.000000, 183.000000, 7684.000000>) and got 215.
+00:55:47.345 [Market] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) has sold ammo_9x19 x1 (74ef4560) at the trader "Weapons (Baty [#STR_EXPANSION_MARKET_TRADER_WEAPONS])" in market zone "ServerMarker_Trader_Topolin" (pos=<1288.000000, 183.000000, 7684.000000>) and got 7.
+00:55:47.671 [Market] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) has sold ammo_9x19 x1 (74ef4560) at the trader "Weapons (Baty [#STR_EXPANSION_MARKET_TRADER_WEAPONS])" in market zone "ServerMarker_Trader_Topolin" (pos=<1288.000000, 183.000000, 7684.000000>) and got 7.
+00:55:47.847 [Market] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) has sold ammo_9x19 x1 (74ef4560) at the trader "Weapons (Baty [#STR_EXPANSION_MARKET_TRADER_WEAPONS])" in market zone "ServerMarker_Trader_Topolin" (pos=<1288.000000, 183.000000, 7684.000000>) and got 7.
+00:55:48.040 [Market] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) has sold ammo_9x19 x1 (74ef4560) at the trader "Weapons (Baty [#STR_EXPANSION_MARKET_TRADER_WEAPONS])" in market zone "ServerMarker_Trader_Topolin" (pos=<1288.000000, 183.000000, 7684.000000>) and got 7.
+00:56:17.778 [Market] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) has bought canteen x1 (96dcec10) from the trader "Consumables (Quinn [#STR_EXPANSION_MARKET_TRADER_CONSUMABLES])" in market zone "ServerMarker_Trader_Topolin" (pos=<1288.000000, 183.000000, 7684.000000>) for a price of 725.
+00:58:00.296 [Market] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) has sold drybag_yellow x1 (729e88c0) at the trader "Clothing_Accessories (Maria [#STR_EXPANSION_MARKET_TRADER_CLOTHING_ACCESSORIES])" in market zone "ServerMarker_Trader_Topolin" (pos=<1288.000000, 183.000000, 7684.000000>) and got 1522.
+00:58:06.221 [Market] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) has sold nioshfacemask x1 (7448c870) at the trader "Clothing_Accessories (Maria [#STR_EXPANSION_MARKET_TRADER_CLOTHING_ACCESSORIES])" in market zone "ServerMarker_Trader_Topolin" (pos=<1288.000000, 183.000000, 7684.000000>) and got 560.
+00:58:07.826 [Market] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) has sold booniehat_tan x1 (7d4c66a0) at the trader "Clothing_Accessories (Maria [#STR_EXPANSION_MARKET_TRADER_CLOTHING_ACCESSORIES])" in market zone "ServerMarker_Trader_Topolin" (pos=<1288.000000, 183.000000, 7684.000000>) and got 615.
+00:58:09.347 [Market] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) has sold sportglasses_black x1 (83ef4d40) at the trader "Clothing_Accessories (Maria [#STR_EXPANSION_MARKET_TRADER_CLOTHING_ACCESSORIES])" in market zone "ServerMarker_Trader_Topolin" (pos=<1288.000000, 183.000000, 7684.000000>) and got 130.
+00:59:31.844 [Market] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) has bought winter_parka_white x1 (f4975060) from the trader "Clothing (Denis [#STR_EXPANSION_MARKET_TRADER_CLOTHING])" in market zone "ServerMarker_Trader_Topolin" (pos=<1288.000000, 183.000000, 7684.000000>) for a price of 10.
+00:59:59.464 [Market] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) has bought poncho_white x1 (f51f0260) from the trader "Clothing (Denis [#STR_EXPANSION_MARKET_TRADER_CLOTHING])" in market zone "ServerMarker_Trader_Topolin" (pos=<1288.000000, 183.000000, 7684.000000>) for a price of 10.
+01:00:05.311 [Market] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) has bought tactical_leg_holster_black x1 (f67cff30) from the trader "Clothing (Denis [#STR_EXPANSION_MARKET_TRADER_CLOTHING])" in market zone "ServerMarker_Trader_Topolin" (pos=<1288.000000, 183.000000, 7684.000000>) for a price of 10.
+01:00:13.878 [Market] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) has bought shemagh_facemask_white x1 (f33fc2d0) from the trader "Clothing (Denis [#STR_EXPANSION_MARKET_TRADER_CLOTHING])" in market zone "ServerMarker_Trader_Topolin" (pos=<1288.000000, 183.000000, 7684.000000>) for a price of 10.
+01:00:23.334 [Market] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) has bought high_knee_sneakers_black x1 (3f7a610) from the trader "Clothing (Denis [#STR_EXPANSION_MARKET_TRADER_CLOTHING])" in market zone "ServerMarker_Trader_Topolin" (pos=<1288.000000, 183.000000, 7684.000000>) for a price of 10.
+01:00:26.047 [Market] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) has bought fingerless_gloves_wool_grey x1 (f262c330) from the trader "Clothing (Denis [#STR_EXPANSION_MARKET_TRADER_CLOTHING])" in market zone "ServerMarker_Trader_Topolin" (pos=<1288.000000, 183.000000, 7684.000000>) for a price of 10.
+01:01:04.324 [Market] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) has bought shemagh_bandit_white x1 (fa07ede0) from the trader "Clothing (Denis [#STR_EXPANSION_MARKET_TRADER_CLOTHING])" in market zone "ServerMarker_Trader_Topolin" (pos=<1288.000000, 183.000000, 7684.000000>) for a price of 10.
+01:01:09.145 [Market] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) has bought shemagh_bandit_black x1 (f1e94eb0) from the trader "Clothing (Denis [#STR_EXPANSION_MARKET_TRADER_CLOTHING])" in market zone "ServerMarker_Trader_Topolin" (pos=<1288.000000, 183.000000, 7684.000000>) for a price of 10.
+01:01:12.434 [Market] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) has sold shemagh_bandit_white x1 (fa07ede0) at the trader "Clothing (Denis [#STR_EXPANSION_MARKET_TRADER_CLOTHING])" in market zone "ServerMarker_Trader_Topolin" (pos=<1288.000000, 183.000000, 7684.000000>) and got 10.
+01:01:55.175 [Market] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) has bought latex_white_leggings x1 (f49a6e30) from the trader "Clothing (Denis [#STR_EXPANSION_MARKET_TRADER_CLOTHING])" in market zone "ServerMarker_Trader_Topolin" (pos=<1288.000000, 183.000000, 7684.000000>) for a price of 10.
+01:02:42.634 [Market] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) has bought bjj_gi_lower_white x1 (f2ec3c60) from the trader "Clothing (Denis [#STR_EXPANSION_MARKET_TRADER_CLOTHING])" in market zone "ServerMarker_Trader_Topolin" (pos=<1288.000000, 183.000000, 7684.000000>) for a price of 10.
+01:03:13.323 [Market] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) has sold bjj_gi_lower_white x1 (f2ec3c60) at the trader "Clothing (Denis [#STR_EXPANSION_MARKET_TRADER_CLOTHING])" in market zone "ServerMarker_Trader_Topolin" (pos=<1288.000000, 183.000000, 7684.000000>) and got 10.
+01:03:21.409 [Market] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) has sold shemagh_facemask_white x1 (f33fc2d0) at the trader "Clothing (Denis [#STR_EXPANSION_MARKET_TRADER_CLOTHING])" in market zone "ServerMarker_Trader_Topolin" (pos=<1288.000000, 183.000000, 7684.000000>) and got 10.
+01:04:26.711 [Market] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) has sold nailbox x4 (6ee33d30, 81c505f0, 813f5ab0, f4989420) at the trader "Components (Indar [#STR_EXPANSION_MARKET_TRADER_COMPONENTS])" in market zone "ServerMarker_Trader_Topolin" (pos=<1288.000000, 183.000000, 7684.000000>) and got 1462.
+01:05:59.742 [Market] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) has bought expansion_benellim4 x1 (93b274a0) from the trader "Weapons (Baty [#STR_EXPANSION_MARKET_TRADER_WEAPONS])" in market zone "ServerMarker_Trader_Topolin" (pos=<1288.000000, 183.000000, 7684.000000>) for a price of 4161.
+01:06:21.764 [Market] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) has bought ammo_12garubberslug x50 (f51f3c30) from the trader "Weapons (Baty [#STR_EXPANSION_MARKET_TRADER_WEAPONS])" in market zone "ServerMarker_Trader_Topolin" (pos=<1288.000000, 183.000000, 7684.000000>) for a price of 2250.
+01:06:32.054 [Market] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) has bought ttc_holo x1 (6b724fc0) from the trader "Weapons (Baty [#STR_EXPANSION_MARKET_TRADER_WEAPONS])" in market zone "ServerMarker_Trader_Topolin" (pos=<1288.000000, 183.000000, 7684.000000>) for a price of 400.
+01:07:28.263 [Market] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) has bought tacticalbaconcan x4 (f2ea1160) from the trader "Consumables (Quinn [#STR_EXPANSION_MARKET_TRADER_CONSUMABLES])" in market zone "ServerMarker_Trader_Topolin" (pos=<1288.000000, 183.000000, 7684.000000>) for a price of 4962.
+01:07:53.036 [VehicleEnter] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) entered vehicle Gunter 2 (id=BE7A10DC3247E9D0CDF8E5932CA54E83 pos=<1305.85, 182.56, 7673.94>) as driver
+01:07:54.253 [VehicleEngine] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) started vehicle Gunter 2 (id=BE7A10DC3247E9D0CDF8E5932CA54E83 pos=<1305.85, 182.56, 7673.94>)
+01:08:24.572 [VehicleLeave] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) left vehicle Gunter 2 (id=BE7A10DC3247E9D0CDF8E5932CA54E83 pos=<1254.39, 183.11, 7706.47>)
+01:08:37.708 [Market] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) has bought battery9v x1 (1bcab660) from the trader "Vehicle_Parts (Naomi [#STR_EXPANSION_MARKET_TRADER_VEHICLE_PARTS])" in market zone "ServerMarker_Trader_Topolin" (pos=<1288.000000, 183.000000, 7684.000000>) for a price of 155.
+01:08:41.257 [Market] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) has bought carbattery x1 (1bca59e0) from the trader "Vehicle_Parts (Naomi [#STR_EXPANSION_MARKET_TRADER_VEHICLE_PARTS])" in market zone "ServerMarker_Trader_Topolin" (pos=<1288.000000, 183.000000, 7684.000000>) for a price of 485.
+01:09:09.379 [Market] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) has bought hatchback_02_hood_blue x1 (1bc747a0) from the trader "Vehicle_Parts (Naomi [#STR_EXPANSION_MARKET_TRADER_VEHICLE_PARTS])" in market zone "ServerMarker_Trader_Topolin" (pos=<1288.000000, 183.000000, 7684.000000>) for a price of 520.
+01:09:10.456 [Market] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) has bought hatchback_02_door_1_1_blue x1 (1bc76a50) from the trader "Vehicle_Parts (Naomi [#STR_EXPANSION_MARKET_TRADER_VEHICLE_PARTS])" in market zone "ServerMarker_Trader_Topolin" (pos=<1288.000000, 183.000000, 7684.000000>) for a price of 520.
+01:09:48.179 [VehicleEnter] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) entered vehicle Gunter 2 (id=BE7A10DC3247E9D0CDF8E5932CA54E83 pos=<1254.39, 183.11, 7706.47>) as driver
+01:10:55.031 [Safezone] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4= pos=<1385.58, 195.35, 7851.45>) entered the safezone
+01:11:14.871 [VehicleLeave] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) left vehicle Gunter 2 (id=BE7A10DC3247E9D0CDF8E5932CA54E83 pos=<1251.89, 183.09, 7705.32>)
+01:11:19.637 [Market] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) has bought canistergasoline x1 (688234a0) from the trader "Vehicle_Parts (Naomi [#STR_EXPANSION_MARKET_TRADER_VEHICLE_PARTS])" in market zone "ServerMarker_Trader_Topolin" (pos=<1288.000000, 183.000000, 7684.000000>) for a price of 245.
+01:11:41.399 [VehicleEnter] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) entered vehicle Gunter 2 (id=BE7A10DC3247E9D0CDF8E5932CA54E83 pos=<1251.9, 183.09, 7705.32>) as driver
+01:12:21.517 [Safezone] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4= pos=<1420.47, 208.86, 7991.74>) left the safezone
+01:16:38.809 [AI Object Patrol 00006] Spawning 3 West bots at <4379.244629, 237.332458, 10504.120117>
+01:16:38.833 [AI Object Patrol 00006] Global patrol count: 6
+01:16:38.834 [AI Object Patrol 00006] Global Expansion AI count: 6 alive, 0 deceased
+01:16:38.834 [AI Object Patrol 00006] ContaminatedArea category patrol count: 1
+01:19:47.978 [VehicleEngine] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) stopped vehicle Gunter 2 (id=BE7A10DC3247E9D0CDF8E5932CA54E83 pos=<5388.18, 184.58, 10620.9>)
+01:21:23.678 [VehicleEngine] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) started vehicle Gunter 2 (id=BE7A10DC3247E9D0CDF8E5932CA54E83 pos=<5388.1, 184.58, 10620.9>)
+01:23:40.828 [VehicleEngine] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) stopped vehicle Gunter 2 (id=BE7A10DC3247E9D0CDF8E5932CA54E83 pos=<6374.14, 174.64, 10990>)
+01:23:44.469 [VehicleLeave] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) left vehicle Gunter 2 (id=BE7A10DC3247E9D0CDF8E5932CA54E83 pos=<6374.13, 174.64, 10990>)
+01:24:20.694 [VehicleEnter] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) entered vehicle Gunter 2 (id=BE7A10DC3247E9D0CDF8E5932CA54E83 pos=<6374.12, 174.64, 10990>) as driver
+01:24:24.303 [VehicleLeave] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) left vehicle Gunter 2 (id=BE7A10DC3247E9D0CDF8E5932CA54E83 pos=<6374.1, 174.64, 10990>)
+01:24:31.804 [VehicleEnter] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) entered vehicle Gunter 2 (id=BE7A10DC3247E9D0CDF8E5932CA54E83 pos=<6374.09, 174.64, 10990>) as driver
+01:24:33.628 [VehicleEngine] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) started vehicle Gunter 2 (id=BE7A10DC3247E9D0CDF8E5932CA54E83 pos=<6374.08, 174.64, 10990>)
+01:26:47.856 [AI Object Patrol 00009] Spawning 3 East bots at <6407.564941, 224.047928, 8123.214355>
+01:26:47.881 [AI Object Patrol 00009] Global patrol count: 7
+01:26:47.882 [AI Object Patrol 00009] Global Expansion AI count: 9 alive, 0 deceased
+01:26:47.882 [AI Object Patrol 00009] MilitaryStatic category patrol count: 1
+01:31:19.054 [VehicleEngine] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) stopped vehicle Gunter 2 (id=BE7A10DC3247E9D0CDF8E5932CA54E83 pos=<6415.92, 223.63, 8159.58>)
+01:31:24.634 [VehicleLeave] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) left vehicle Gunter 2 (id=BE7A10DC3247E9D0CDF8E5932CA54E83 pos=<6415.93, 223.63, 8159.58>)
+01:37:14.899 [VehicleEnter] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) entered vehicle Gunter 2 (id=BE7A10DC3247E9D0CDF8E5932CA54E83 pos=<6415.93, 223.63, 8159.58>) as driver
+01:37:17.254 [VehicleEngine] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) started vehicle Gunter 2 (id=BE7A10DC3247E9D0CDF8E5932CA54E83 pos=<6415.94, 223.63, 8159.58>)
+01:37:38.891 [AI Object Patrol 00006] Despawning 3 West bots (spawn position <4379.244629, 237.332458, 10504.120117>, 0/3 deceased)
+01:37:38.891 [AI Object Patrol 00006] Global patrol count: 6
+01:37:38.892 [AI Object Patrol 00006] Global Expansion AI count: 8 alive, 0 deceased
+01:37:38.892 [AI Object Patrol 00006] ContaminatedArea category patrol count: 0
+01:38:37.637 [VehicleLeave] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) left vehicle Gunter 2 (id=BE7A10DC3247E9D0CDF8E5932CA54E83 pos=<6021.72, 217.81, 8157.39>)
+01:40:01.432 [VehicleEnter] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) entered vehicle Gunter 2 (id=BE7A10DC3247E9D0CDF8E5932CA54E83 pos=<6021.73, 217.81, 8157.39>) as driver
+01:40:47.928 [VehicleEngine] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) stopped vehicle Gunter 2 (id=BE7A10DC3247E9D0CDF8E5932CA54E83 pos=<6000.03, 218.42, 8015.51>)
+01:40:50.700 [VehicleLeave] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) left vehicle Gunter 2 (id=BE7A10DC3247E9D0CDF8E5932CA54E83 pos=<6000.08, 218.42, 8015.56>)
+01:44:02.701 [VehicleEnter] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) entered vehicle Gunter 2 (id=BE7A10DC3247E9D0CDF8E5932CA54E83 pos=<6000.1, 218.42, 8015.6>) as passenger
+01:44:18.805 [VehicleLeave] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) left vehicle Gunter 2 (id=BE7A10DC3247E9D0CDF8E5932CA54E83 pos=<6000.1, 218.42, 8015.6>)
+01:44:41.121 [Killfeed] Survivor got beaten to a pulp by AI Cyril (East) with bare hands.
+01:47:39.827 [VehicleEnter] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) entered vehicle M3S Covered (id=D83C272A7F4B049C592AD4B2E48484CD pos=<1368.19, 208.23, 7995.35>) as driver
+01:47:47.230 [VehicleLeave] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) left vehicle M3S Covered (id=D83C272A7F4B049C592AD4B2E48484CD pos=<1368.2, 208.23, 7995.35>)
+01:48:26.086 [VehicleEnter] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) entered vehicle M3S Covered (id=D83C272A7F4B049C592AD4B2E48484CD pos=<1368.2, 208.23, 7995.35>) as driver
+01:48:27.153 [VehicleEngine] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) started vehicle M3S Covered (id=D83C272A7F4B049C592AD4B2E48484CD pos=<1368.2, 208.23, 7995.35>)
+01:48:50.328 [VehicleEngine] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) stopped vehicle M3S Covered (id=D83C272A7F4B049C592AD4B2E48484CD pos=<1390.74, 208.2, 7975.52>)
+01:48:53.824 [VehicleLeave] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) left vehicle M3S Covered (id=D83C272A7F4B049C592AD4B2E48484CD pos=<1390.74, 208.2, 7975.52>)
+01:49:02.694 [VehicleEnter] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) entered vehicle M3S Covered (id=D83C272A7F4B049C592AD4B2E48484CD pos=<1390.75, 208.2, 7975.52>) as driver
+01:49:10.028 [VehicleEngine] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) started vehicle M3S Covered (id=D83C272A7F4B049C592AD4B2E48484CD pos=<1390.78, 208.2, 7975.52>)
+01:49:48.251 [Safezone] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4= pos=<1378.12, 194.99, 7840>) entered the safezone
+01:50:21.728 [VehicleEngine] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) stopped vehicle M3S Covered (id=D83C272A7F4B049C592AD4B2E48484CD pos=<1258.73, 183.13, 7708.9>)
+01:50:25.218 [VehicleLeave] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) left vehicle M3S Covered (id=D83C272A7F4B049C592AD4B2E48484CD pos=<1258.74, 183.13, 7708.9>)
+01:50:41.125 [VehicleDeleted] Truck_01_Covered_Orange (id=D83C272A7F4B049C592AD4B2E48484CD pos=<1258.74, 183.13, 7708.9>)
+01:50:41.128 [Market] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) has sold truck_01_covered x1 (a2a04220, Truck_01_Wheel<a0c974b0>, Truck_01_Wheel<a0c94470>, Truck_01_WheelDouble<a0c9b100>, Truck_01_WheelDouble<a0c98cd0>, Truck_01_WheelDouble<a0c998e0>, Truck_01_WheelDouble<a0c980c0>, HeadlightH7<a0bb7ba0>, Truck_01_Door_2_1_Orange<a0bb9e50>, TruckBattery<72680370>) at the trader "Vehicle (Frida [#STR_EXPANSION_MARKET_TRADER_VEHICLES])" in market zone "ServerMarker_Trader_Topolin" (pos=<1288.000000, 183.000000, 7684.000000>) and got 30627.

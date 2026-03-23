@@ -1,0 +1,310 @@
+22:27:38.146 [AI Patrol 00015] Loaded 1 persistent Sitnik South-East (Lunatics) bots at <11647.952148, 190.614761, 9617.813477>
+22:27:38.147 [AI Patrol 00015] Global patrol count: 1
+22:27:38.148 [AI Patrol 00015] Global Expansion AI count: 1 alive, 0 deceased
+22:27:38.148 [AI Patrol 00015] Survivor category patrol count: 1
+22:27:38.148 [AI Patrol 00017] Spawning 1 Brena (Shamans) bots at <6287.591309, 176.358353, 11063.177734>
+22:27:38.168 [AI Patrol 00017] Global patrol count: 2
+22:27:38.169 [AI Patrol 00017] Global Expansion AI count: 2 alive, 0 deceased
+22:27:38.169 [AI Patrol 00017] Survivor category patrol count: 2
+22:27:38.227 [AI Patrol 00016] Loaded 1 persistent Kolembrody East (West) bots at <8392.836914, 174.574997, 11957.792969>
+22:27:38.228 [AI Patrol 00016] Global patrol count: 3
+22:27:38.228 [AI Patrol 00016] Global Expansion AI count: 3 alive, 0 deceased
+22:27:38.228 [AI Patrol 00016] Survivor category patrol count: 3
+22:28:48.028 [VehicleEnter] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) entered vehicle Jeep_GladiatorF9_Black (id=BA0C61503C49AF46CD27018353A81765 pos=<9271.49, 199.57, 10841.9>) as driver
+22:29:18.218 [VehicleEngine] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) started vehicle Jeep_GladiatorF9_Black (id=BA0C61503C49AF46CD27018353A81765 pos=<9271.49, 199.57, 10841.9>)
+22:30:13.392 [VehicleEngine] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) stopped vehicle Jeep_GladiatorF9_Black (id=BA0C61503C49AF46CD27018353A81765 pos=<8429.34, 175.1, 11761.8>)
+22:30:16.194 [VehicleLeave] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) left vehicle Jeep_GladiatorF9_Black (id=BA0C61503C49AF46CD27018353A81765 pos=<8429.34, 175.1, 11761.8>)
+22:31:11.158 [VehicleEnter] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) entered vehicle Jeep_GladiatorF9_Black (id=BA0C61503C49AF46CD27018353A81765 pos=<8429.34, 175.1, 11761.8>) as driver
+22:31:13.492 [VehicleEngine] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) started vehicle Jeep_GladiatorF9_Black (id=BA0C61503C49AF46CD27018353A81765 pos=<8429.34, 175.1, 11761.8>)
+22:32:16.056 [VehicleEngine] Player "NULL" (id=NULL) stopped vehicle Jeep_GladiatorF9_Black (id=BA0C61503C49AF46CD27018353A81765 pos=<8671.63, 184.04, 11488.5>)
+22:32:16.086 [VehicleLeave] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) left vehicle Jeep_GladiatorF9_Black (id=BA0C61503C49AF46CD27018353A81765 pos=<8671.63, 184.04, 11488.5>)
+22:32:18.761 [Killfeed] AI Taiki (Kolembrody East) got killed by Survivor with StG 44 from a distance of 19 m.
+22:32:19.272 [AI Patrol 00016] Kolembrody East (West) bots were wiped out (spawn position <8392.836914, 174.574997, 11957.792969>, 1/1 deceased)
+22:32:19.272 [AI Patrol 00016] Global patrol count: 2
+22:32:19.272 [AI Patrol 00016] Global Expansion AI count: 2 alive, 1 deceased
+22:32:19.273 [AI Patrol 00016] Survivor category patrol count: 2
+22:32:48.989 [VehicleEnter] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) entered vehicle Jeep_GladiatorF9_Black (id=BA0C61503C49AF46CD27018353A81765 pos=<8671.63, 184.04, 11488.5>) as driver
+22:33:03.967 [VehicleEngine] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) started vehicle Jeep_GladiatorF9_Black (id=BA0C61503C49AF46CD27018353A81765 pos=<8671.63, 184.04, 11488.5>)
+22:36:36.562 [AI Object Patrol 00007] Spawning 3 West bots at <4403.313477, 236.185654, 10461.905273>
+22:36:36.591 [AI Object Patrol 00007] Global patrol count: 3
+22:36:36.592 [AI Object Patrol 00007] Global Expansion AI count: 3 alive, 1 deceased
+22:36:36.592 [AI Object Patrol 00007] ContaminatedArea category patrol count: 1
+22:36:48.753 [AI Object Patrol 00008] Spawning 3 West bots at <4047.077881, 238.160004, 10295.234375>
+22:36:48.777 [AI Object Patrol 00008] Global patrol count: 4
+22:36:48.777 [AI Object Patrol 00008] Global Expansion AI count: 6 alive, 1 deceased
+22:36:48.777 [AI Object Patrol 00008] ContaminatedArea category patrol count: 2
+22:37:31.806 [AI Object Patrol 00009] Spawning 3 West bots at <5541.630859, 312.243011, 8713.533203>
+22:37:31.818 [AI Object Patrol 00009] Global patrol count: 5
+22:37:31.818 [AI Object Patrol 00009] Global Expansion AI count: 9 alive, 1 deceased
+22:37:31.818 [AI Object Patrol 00009] MilitaryStatic category patrol count: 1
+22:37:32.930 [AI Object Patrol 00010] Spawning 3 West bots at <5579.700195, 307.964172, 8727.838867>
+22:37:32.941 [AI Object Patrol 00010] Global patrol count: 6
+22:37:32.941 [AI Object Patrol 00010] Global Expansion AI count: 12 alive, 1 deceased
+22:37:32.942 [AI Object Patrol 00010] MilitaryStatic category patrol count: 2
+22:40:58.486 [Safezone] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4= pos=<1426.65, 177.05, 7579.43>) entered the safezone
+22:41:14.767 [VehicleEngine] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) stopped vehicle Jeep_GladiatorF9_Black (id=BA0C61503C49AF46CD27018353A81765 pos=<1326.72, 182.16, 7691.86>)
+22:41:17.899 [VehicleLeave] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) left vehicle Jeep_GladiatorF9_Black (id=BA0C61503C49AF46CD27018353A81765 pos=<1326.72, 182.16, 7691.86>)
+22:41:26.261 [VehicleEnter] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) entered vehicle Jeep_GladiatorF9_Black (id=BA0C61503C49AF46CD27018353A81765 pos=<1326.72, 182.16, 7691.86>) as driver
+22:41:28.417 [VehicleEngine] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) started vehicle Jeep_GladiatorF9_Black (id=BA0C61503C49AF46CD27018353A81765 pos=<1326.72, 182.16, 7691.86>)
+22:41:49.198 [VehicleEngine] Player "NULL" (id=NULL) stopped vehicle Jeep_GladiatorF9_Black (id=BA0C61503C49AF46CD27018353A81765 pos=<1276.4, 182.83, 7667.39>)
+22:41:49.235 [VehicleLeave] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) left vehicle Jeep_GladiatorF9_Black (id=BA0C61503C49AF46CD27018353A81765 pos=<1276.4, 182.83, 7667.39>)
+22:43:53.409 [Market] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) has sold ammobox_9x39_20rnd x1 (3e174e00) at the trader "Weapons (Baty [#STR_EXPANSION_MARKET_TRADER_WEAPONS])" in market zone "ServerMarker_Trader_Topolin" (pos=<1288.000000, 183.000000, 7684.000000>) and got 1331.
+22:43:55.129 [Market] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) has sold ammobox_45acp_25rnd x1 (3e16f180) at the trader "Weapons (Baty [#STR_EXPANSION_MARKET_TRADER_WEAPONS])" in market zone "ServerMarker_Trader_Topolin" (pos=<1288.000000, 183.000000, 7684.000000>) and got 1760.
+22:44:00.463 [Market] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) has sold izh43shotgun x1 (3f5ad1c0) at the trader "Weapons (Baty [#STR_EXPANSION_MARKET_TRADER_WEAPONS])" in market zone "ServerMarker_Trader_Topolin" (pos=<1288.000000, 183.000000, 7684.000000>) and got 320.
+22:44:02.339 [Market] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) has sold ttc_aek973 x1 (2aa6d020) at the trader "Weapons (Baty [#STR_EXPANSION_MARKET_TRADER_WEAPONS])" in market zone "ServerMarker_Trader_Topolin" (pos=<1288.000000, 183.000000, 7684.000000>) and got 15000.
+22:44:03.433 [Market] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) has sold ttc_deagle x1 (3f5a1ae0) at the trader "Weapons (Baty [#STR_EXPANSION_MARKET_TRADER_WEAPONS])" in market zone "ServerMarker_Trader_Topolin" (pos=<1288.000000, 183.000000, 7684.000000>) and got 12500.
+22:44:06.599 [Market] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) has sold ttc_m24_new_wood x1 (2aa6f750) at the trader "Weapons (Baty [#STR_EXPANSION_MARKET_TRADER_WEAPONS])" in market zone "ServerMarker_Trader_Topolin" (pos=<1288.000000, 183.000000, 7684.000000>) and got 25000.
+22:44:57.854 [Market] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) has sold mag_saiga_drum20rnd x1 (3e179360, ammo_12gapellets x2) at the trader "Attachments (Seth [#STR_EXPANSION_MARKET_TRADER_ATTACHMENTS])" in market zone "ServerMarker_Trader_Topolin" (pos=<1288.000000, 183.000000, 7684.000000>) and got 5051.
+22:46:59.038 [Market] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) has sold ttc_m24_new_wood x1 (2aa68ed0) at the trader "Weapons (Baty [#STR_EXPANSION_MARKET_TRADER_WEAPONS])" in market zone "ServerMarker_Trader_Topolin" (pos=<1288.000000, 183.000000, 7684.000000>) and got 6250.
+22:47:04.020 [Market] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) has sold gcgn_m110_tan x1 (2aa681c0) at the trader "Weapons (Baty [#STR_EXPANSION_MARKET_TRADER_WEAPONS])" in market zone "ServerMarker_Trader_Topolin" (pos=<1288.000000, 183.000000, 7684.000000>) and got 7500.
+22:47:05.058 [Market] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) has sold gcgn_mp7 x1 (2aa6c310) at the trader "Weapons (Baty [#STR_EXPANSION_MARKET_TRADER_WEAPONS])" in market zone "ServerMarker_Trader_Topolin" (pos=<1288.000000, 183.000000, 7684.000000>) and got 7500.
+22:47:58.808 [Market] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) has sold ttc_m24_new_wood x1 (2aa70460) at the trader "Weapons (Baty [#STR_EXPANSION_MARKET_TRADER_WEAPONS])" in market zone "ServerMarker_Trader_Topolin" (pos=<1288.000000, 183.000000, 7684.000000>) and got 6250.
+22:48:02.155 [Market] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) has sold gcgn_m110_tan x1 (2aa71170) at the trader "Weapons (Baty [#STR_EXPANSION_MARKET_TRADER_WEAPONS])" in market zone "ServerMarker_Trader_Topolin" (pos=<1288.000000, 183.000000, 7684.000000>) and got 11250.
+22:48:04.250 [Market] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) has sold gcgn_m110_tan x1 (2aa6dd30) at the trader "Weapons (Baty [#STR_EXPANSION_MARKET_TRADER_WEAPONS])" in market zone "ServerMarker_Trader_Topolin" (pos=<1288.000000, 183.000000, 7684.000000>) and got 15000.
+22:48:23.785 [Market] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) has sold akm x1 (1ef84a40, AK_PlasticBttstck<271e1400>, AK_PlasticHndgrd<271de5c0>, Mag_AKM_30Rnd<271e1f90>) at the trader "Weapons (Baty [#STR_EXPANSION_MARKET_TRADER_WEAPONS])" in market zone "ServerMarker_Trader_Topolin" (pos=<1288.000000, 183.000000, 7684.000000>) and got 4728.
+22:48:26.536 [Market] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) has sold ttc_fal x1 (2aa64d80) at the trader "Weapons (Baty [#STR_EXPANSION_MARKET_TRADER_WEAPONS])" in market zone "ServerMarker_Trader_Topolin" (pos=<1288.000000, 183.000000, 7684.000000>) and got 6250.
+22:48:27.215 [Market] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) has sold ttc_hk416black x1 (1ef85750) at the trader "Weapons (Baty [#STR_EXPANSION_MARKET_TRADER_WEAPONS])" in market zone "ServerMarker_Trader_Topolin" (pos=<1288.000000, 183.000000, 7684.000000>) and got 7500.
+22:48:56.521 [Market] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) has sold ttc_dmr_556pmag_100rnd_digitan x1 (271f4c30, ammo_556x45 x58) at the trader "Weapons (Baty [#STR_EXPANSION_MARKET_TRADER_WEAPONS])" in market zone "ServerMarker_Trader_Topolin" (pos=<1288.000000, 183.000000, 7684.000000>) and got 17956.
+22:48:57.283 [Market] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) has sold ttc_dmr_556pmag_100rnd_digitan x1 (271f57c0, ammo_556x45 x70) at the trader "Weapons (Baty [#STR_EXPANSION_MARKET_TRADER_WEAPONS])" in market zone "ServerMarker_Trader_Topolin" (pos=<1288.000000, 183.000000, 7684.000000>) and got 21550.
+22:49:00.074 [Market] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) has sold ttc_m24_new_camo x1 (2aa667a0) at the trader "Weapons (Baty [#STR_EXPANSION_MARKET_TRADER_WEAPONS])" in market zone "ServerMarker_Trader_Topolin" (pos=<1288.000000, 183.000000, 7684.000000>) and got 25000.
+22:49:04.633 [Market] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) has sold sn_auto_shotgun x1 (2aa69be0) at the trader "Weapons (Baty [#STR_EXPANSION_MARKET_TRADER_WEAPONS])" in market zone "ServerMarker_Trader_Topolin" (pos=<1288.000000, 183.000000, 7684.000000>) and got 15001.
+22:49:05.617 [Market] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) has sold sn_m9 x1 (2aa64070) at the trader "Weapons (Baty [#STR_EXPANSION_MARKET_TRADER_WEAPONS])" in market zone "ServerMarker_Trader_Topolin" (pos=<1288.000000, 183.000000, 7684.000000>) and got 15001.
+22:50:14.007 [Market] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) has bought binoculars x1 (708d08e0) from the trader "Components (Indar [#STR_EXPANSION_MARKET_TRADER_COMPONENTS])" in market zone "ServerMarker_Trader_Topolin" (pos=<1288.000000, 183.000000, 7684.000000>) for a price of 915.
+22:50:20.882 [Market] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) has bought camonet x1 (75e96fc0) from the trader "Components (Indar [#STR_EXPANSION_MARKET_TRADER_COMPONENTS])" in market zone "ServerMarker_Trader_Topolin" (pos=<1288.000000, 183.000000, 7684.000000>) for a price of 1260.
+22:51:51.601 [Market] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) has bought flag_pirates x1 (75ea28c0) from the trader "BuildingSupplies (Niki [#STR_EXPANSION_MARKET_TRADER_BUILDING_SUPPLIES])" in market zone "ServerMarker_Trader_Topolin" (pos=<1288.000000, 183.000000, 7684.000000>) for a price of 375.
+22:52:08.948 [Market] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) has bought rope x1 (75ea4b70) from the trader "BuildingSupplies (Niki [#STR_EXPANSION_MARKET_TRADER_BUILDING_SUPPLIES])" in market zone "ServerMarker_Trader_Topolin" (pos=<1288.000000, 183.000000, 7684.000000>) for a price of 450.
+22:52:48.696 [AI Object Patrol 00007] Despawning 3 West bots (spawn position <4403.313477, 236.185654, 10461.905273>, 0/3 deceased)
+22:52:48.696 [AI Object Patrol 00007] Global patrol count: 5
+22:52:48.696 [AI Object Patrol 00007] Global Expansion AI count: 11 alive, 1 deceased
+22:52:48.697 [AI Object Patrol 00007] ContaminatedArea category patrol count: 1
+22:53:04.143 [AI Object Patrol 00009] Despawning 3 West bots (spawn position <5541.630859, 312.243011, 8713.533203>, 0/3 deceased)
+22:53:04.143 [AI Object Patrol 00009] Global patrol count: 4
+22:53:04.144 [AI Object Patrol 00009] Global Expansion AI count: 8 alive, 1 deceased
+22:53:04.144 [AI Object Patrol 00009] MilitaryStatic category patrol count: 1
+22:53:04.348 [AI Object Patrol 00010] Despawning 3 West bots (spawn position <5579.700195, 307.964172, 8727.838867>, 0/3 deceased)
+22:53:04.348 [AI Object Patrol 00010] Global patrol count: 3
+22:53:04.348 [AI Object Patrol 00010] Global Expansion AI count: 5 alive, 1 deceased
+22:53:04.349 [AI Object Patrol 00010] MilitaryStatic category patrol count: 0
+22:53:19.143 [AI Object Patrol 00008] Despawning 3 West bots (spawn position <4047.077881, 238.160004, 10295.234375>, 0/3 deceased)
+22:53:19.143 [AI Object Patrol 00008] Global patrol count: 2
+22:53:19.144 [AI Object Patrol 00008] Global Expansion AI count: 2 alive, 1 deceased
+22:53:19.144 [AI Object Patrol 00008] ContaminatedArea category patrol count: 0
+23:02:24.368 [AI Patrol 00016] Spawning 1 Kolembrody East (Raiders) bots at <8604.712891, 179.006699, 12051.362305>
+23:02:24.390 [AI Patrol 00016] Global patrol count: 3
+23:02:24.390 [AI Patrol 00016] Global Expansion AI count: 3 alive, 0 deceased
+23:02:24.391 [AI Patrol 00016] Survivor category patrol count: 3
+23:03:30.577 [Market] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) has bought rope x10 (7c53b720) from the trader "BuildingSupplies (Niki [#STR_EXPANSION_MARKET_TRADER_BUILDING_SUPPLIES])" in market zone "ServerMarker_Trader_Topolin" (pos=<1288.000000, 183.000000, 7684.000000>) for a price of 4501.
+23:03:45.990 [Market] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) has bought nailbox x20 (7c53fc80) from the trader "BuildingSupplies (Niki [#STR_EXPANSION_MARKET_TRADER_BUILDING_SUPPLIES])" in market zone "ServerMarker_Trader_Topolin" (pos=<1288.000000, 183.000000, 7684.000000>) for a price of 9001.
+23:04:14.403 [Market] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) has bought hammer x10 (7c5604d0) from the trader "BuildingSupplies (Niki [#STR_EXPANSION_MARKET_TRADER_BUILDING_SUPPLIES])" in market zone "ServerMarker_Trader_Topolin" (pos=<1288.000000, 183.000000, 7684.000000>) for a price of 5201.
+23:04:27.775 [Market] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) has bought woodaxe x8 (7c548740) from the trader "BuildingSupplies (Niki [#STR_EXPANSION_MARKET_TRADER_BUILDING_SUPPLIES])" in market zone "ServerMarker_Trader_Topolin" (pos=<1288.000000, 183.000000, 7684.000000>) for a price of 15646.
+23:05:56.221 [VehicleEnter] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) entered vehicle Jeep_GladiatorF9_Black (id=BA0C61503C49AF46CD27018353A81765 pos=<1276.4, 182.83, 7667.39>) as driver
+23:05:57.817 [VehicleEngine] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) started vehicle Jeep_GladiatorF9_Black (id=BA0C61503C49AF46CD27018353A81765 pos=<1276.4, 182.83, 7667.39>)
+23:06:10.192 [VehicleEngine] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) stopped vehicle Jeep_GladiatorF9_Black (id=BA0C61503C49AF46CD27018353A81765 pos=<1317.3, 182.34, 7680.31>)
+23:06:12.233 [VehicleLeave] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) left vehicle Jeep_GladiatorF9_Black (id=BA0C61503C49AF46CD27018353A81765 pos=<1317.3, 182.34, 7680.31>)
+23:06:51.416 [Market] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) has bought handsaw x10 (7ed53ef0) from the trader "BuildingSupplies (Niki [#STR_EXPANSION_MARKET_TRADER_BUILDING_SUPPLIES])" in market zone "ServerMarker_Trader_Topolin" (pos=<1288.000000, 183.000000, 7684.000000>) for a price of 4500.
+23:07:01.047 [Market] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) has bought screwdriver x4 (7ed65470) from the trader "BuildingSupplies (Niki [#STR_EXPANSION_MARKET_TRADER_BUILDING_SUPPLIES])" in market zone "ServerMarker_Trader_Topolin" (pos=<1288.000000, 183.000000, 7684.000000>) for a price of 1300.
+23:07:11.822 [Market] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) has bought expansiontoolbox x1 (7ed60380) from the trader "BuildingSupplies (Niki [#STR_EXPANSION_MARKET_TRADER_BUILDING_SUPPLIES])" in market zone "ServerMarker_Trader_Topolin" (pos=<1288.000000, 183.000000, 7684.000000>) for a price of 3406.
+23:07:24.037 [Market] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) has bought powergenerator x1 (708c6c10) from the trader "BuildingSupplies (Niki [#STR_EXPANSION_MARKET_TRADER_BUILDING_SUPPLIES])" in market zone "ServerMarker_Trader_Topolin" (pos=<1288.000000, 183.000000, 7684.000000>) for a price of 275.
+23:07:45.967 [Market] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) has bought hacksaw x10 (7ed5f7f0) from the trader "BuildingSupplies (Niki [#STR_EXPANSION_MARKET_TRADER_BUILDING_SUPPLIES])" in market zone "ServerMarker_Trader_Topolin" (pos=<1288.000000, 183.000000, 7684.000000>) for a price of 4500.
+23:09:29.447 [Market] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) has bought cablereel x1 (7f252fa0) from the trader "Components (Indar [#STR_EXPANSION_MARKET_TRADER_COMPONENTS])" in market zone "ServerMarker_Trader_Topolin" (pos=<1288.000000, 183.000000, 7684.000000>) for a price of 550.
+23:09:30.191 [Market] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) has bought cablereel x1 (7f2546c0) from the trader "Components (Indar [#STR_EXPANSION_MARKET_TRADER_COMPONENTS])" in market zone "ServerMarker_Trader_Topolin" (pos=<1288.000000, 183.000000, 7684.000000>) for a price of 550.
+23:09:38.560 [Market] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) has bought xmaslights x1 (7f255250) from the trader "Components (Indar [#STR_EXPANSION_MARKET_TRADER_COMPONENTS])" in market zone "ServerMarker_Trader_Topolin" (pos=<1288.000000, 183.000000, 7684.000000>) for a price of 260.
+23:09:41.200 [Market] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) has bought spotlight x1 (7f257500) from the trader "Components (Indar [#STR_EXPANSION_MARKET_TRADER_COMPONENTS])" in market zone "ServerMarker_Trader_Topolin" (pos=<1288.000000, 183.000000, 7684.000000>) for a price of 670.
+23:09:42.253 [Market] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) has bought spotlight x1 (7f258c20) from the trader "Components (Indar [#STR_EXPANSION_MARKET_TRADER_COMPONENTS])" in market zone "ServerMarker_Trader_Topolin" (pos=<1288.000000, 183.000000, 7684.000000>) for a price of 670.
+23:09:58.155 [Market] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) has bought cablereel x1 (7f25ba60) from the trader "Components (Indar [#STR_EXPANSION_MARKET_TRADER_COMPONENTS])" in market zone "ServerMarker_Trader_Topolin" (pos=<1288.000000, 183.000000, 7684.000000>) for a price of 550.
+23:10:05.893 [Market] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) has bought spotlight x1 (7f25aed0) from the trader "Components (Indar [#STR_EXPANSION_MARKET_TRADER_COMPONENTS])" in market zone "ServerMarker_Trader_Topolin" (pos=<1288.000000, 183.000000, 7684.000000>) for a price of 670.
+23:10:44.329 [Market] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) has sold paragon_asr12_5rnd x1 (3e172b50, paragon_ammo_plasma x5) at the trader "paragon (Hassan [Paragon Trader])" in market zone "ServerMarker_Trader_Topolin" (pos=<1288.000000, 183.000000, 7684.000000>) and got 387500.
+23:11:36.067 [Market] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) has bought expansiontoolbox x1 (7f26db70) from the trader "BuildingSupplies (Niki [#STR_EXPANSION_MARKET_TRADER_BUILDING_SUPPLIES])" in market zone "ServerMarker_Trader_Topolin" (pos=<1288.000000, 183.000000, 7684.000000>) for a price of 3406.
+23:11:56.434 [VehicleEnter] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) entered vehicle Jeep_GladiatorF9_Black (id=BA0C61503C49AF46CD27018353A81765 pos=<1317.3, 182.34, 7680.31>) as driver
+23:12:20.842 [VehicleEngine] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) started vehicle Jeep_GladiatorF9_Black (id=BA0C61503C49AF46CD27018353A81765 pos=<1317.3, 182.34, 7680.31>)
+23:12:45.634 [Safezone] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4= pos=<1515.1, 184.09, 7437.95>) left the safezone
+23:16:24.292 [VehicleEngine] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) stopped vehicle Jeep_GladiatorF9_Black (id=BA0C61503C49AF46CD27018353A81765 pos=<3712.81, 172.03, 9031.63>)
+23:16:27.156 [VehicleLeave] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) left vehicle Jeep_GladiatorF9_Black (id=BA0C61503C49AF46CD27018353A81765 pos=<3712.81, 172.03, 9031.63>)
+23:16:53.128 [VehicleEnter] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) entered vehicle Jeep_GladiatorF9_Black (id=BA0C61503C49AF46CD27018353A81765 pos=<3712.81, 172.03, 9031.63>) as driver
+23:16:55.318 [VehicleEngine] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) started vehicle Jeep_GladiatorF9_Black (id=BA0C61503C49AF46CD27018353A81765 pos=<3712.81, 172.03, 9031.63>)
+23:17:41.543 [VehicleEngine] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) stopped vehicle Jeep_GladiatorF9_Black (id=BA0C61503C49AF46CD27018353A81765 pos=<3652.4, 171.71, 9073.86>)
+23:17:44.693 [VehicleLeave] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) left vehicle Jeep_GladiatorF9_Black (id=BA0C61503C49AF46CD27018353A81765 pos=<3652.4, 171.71, 9073.86>)
+23:21:08.523 [VehicleEnter] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) entered vehicle Jeep_GladiatorF9_Black (id=BA0C61503C49AF46CD27018353A81765 pos=<3652.4, 171.71, 9073.86>) as driver
+23:21:10.818 [VehicleEngine] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) started vehicle Jeep_GladiatorF9_Black (id=BA0C61503C49AF46CD27018353A81765 pos=<3652.4, 171.71, 9073.86>)
+23:22:04.918 [VehicleEngine] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) stopped vehicle Jeep_GladiatorF9_Black (id=BA0C61503C49AF46CD27018353A81765 pos=<3369.57, 172.3, 9125.5>)
+23:22:08.086 [VehicleLeave] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) left vehicle Jeep_GladiatorF9_Black (id=BA0C61503C49AF46CD27018353A81765 pos=<3369.57, 172.3, 9125.5>)
+23:22:27.230 [VehicleEnter] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) entered vehicle Jeep_GladiatorF9_Black (id=BA0C61503C49AF46CD27018353A81765 pos=<3369.57, 172.3, 9125.5>) as driver
+23:22:28.917 [VehicleEngine] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) started vehicle Jeep_GladiatorF9_Black (id=BA0C61503C49AF46CD27018353A81765 pos=<3369.57, 172.3, 9125.5>)
+23:22:46.492 [VehicleEngine] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) stopped vehicle Jeep_GladiatorF9_Black (id=BA0C61503C49AF46CD27018353A81765 pos=<3381.29, 173.42, 9118.15>)
+23:22:48.756 [VehicleLeave] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) left vehicle Jeep_GladiatorF9_Black (id=BA0C61503C49AF46CD27018353A81765 pos=<3381.29, 173.42, 9118.15>)
+23:30:59.099 [Territory] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) created territory "gop gop" at <3389.699707, 172.408203, 9131.186523>
+23:42:10.035 [VehicleDeleted] Jeep_GladiatorF9_BOSS_Black (id=BA0C61503C49AF46CD27018353A81765 pos=<3381.29, 173.42, 9118.15>)
+23:42:10.035 [VehicleCover] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4= pos=<3379.66, 173.54, 9117.39>) covered vehicle "Jeep_GladiatorF9_BOSS_Black" (GlobalID=800000008000000080000000800003D6 pos=<3381.29, 173.42, 9118.15>)!
+23:45:22.692 [Killfeed] AI Cyril (Brena) died from Chemical Poisoning.
+23:45:24.289 [AI Patrol 00017] Brena (Shamans) bots were wiped out (spawn position <6287.591309, 176.358353, 11063.177734>, 1/1 deceased)
+23:45:24.289 [AI Patrol 00017] Global patrol count: 2
+23:45:24.290 [AI Patrol 00017] Global Expansion AI count: 2 alive, 1 deceased
+23:45:24.290 [AI Patrol 00017] Survivor category patrol count: 2
+23:45:54.293 [VehicleEnter] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) entered vehicle Rubber Boat (id=F32E8DB5F54F4EC310A999806ABDB05E pos=<3248.11, 169.86, 8947.71>) as passenger
+23:45:58.093 [VehicleEnter] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) switched seats in vehicle Rubber Boat (id=F32E8DB5F54F4EC310A999806ABDB05E pos=<3248.12, 169.82, 8947.71>) to passenger
+23:46:01.724 [VehicleEnter] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) switched seats in vehicle Rubber Boat (id=F32E8DB5F54F4EC310A999806ABDB05E pos=<3248.12, 169.82, 8947.71>) to passenger
+23:46:06.727 [VehicleEnter] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) switched seats in vehicle Rubber Boat (id=F32E8DB5F54F4EC310A999806ABDB05E pos=<3248.11, 169.87, 8947.71>) to driver
+23:46:11.742 [VehicleEngine] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) started vehicle Rubber Boat (id=F32E8DB5F54F4EC310A999806ABDB05E pos=<3248.12, 169.85, 8947.71>)
+23:51:30.557 [Safezone] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4= pos=<1476.05, 170.19, 7620.52>) entered the safezone
+23:52:00.960 [VehicleEngine] Player "NULL" (id=NULL) stopped vehicle Rubber Boat (id=F32E8DB5F54F4EC310A999806ABDB05E pos=<1292.06, 169.8, 7599.43>)
+23:52:00.993 [VehicleLeave] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) left vehicle Rubber Boat (id=F32E8DB5F54F4EC310A999806ABDB05E pos=<1292.06, 169.79, 7599.43>)
+23:53:26.448 [Safezone] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4= pos=<3384.9, 173.24, 9119.7>) left the safezone
+23:53:28.549 [VehicleCover] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4= pos=<3383.06, 173.37, 9118.74>) uncovered vehicle "Jeep_GladiatorF9_BOSS_Black" (GlobalID=800000008000000080000000800003D6 pos=<3381.29, 173.42, 9118.15>)!
+23:53:51.554 [VehicleDeleted] Jeep_GladiatorF9_BOSS_Black (id=AD1737BCAC4CD192C55C7D95D21FED84 pos=<3381.29, 173.42, 9118.16>)
+23:53:51.555 [VehicleCover] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4= pos=<3383.48, 173.39, 9118.31>) covered vehicle "Jeep_GladiatorF9_BOSS_Black" (GlobalID=800000008000000080000000800003D6 pos=<3381.29, 173.42, 9118.16>)!
+23:54:40.476 [Safezone] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4= pos=<1270.82, 185.84, 7699.88>) entered the safezone
+23:55:04.622 [VehicleDeleted] Truck_01_Covered (id=DFCC3A83EF435B6C041DF3AE2219C0BD pos=<0.01, 0.88, 0.08>)
+23:55:04.632 [Market] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) has bought truck_01_covered x1 (8ef3fcc0, HeadlightH7<931f24a0>, HeadlightH7<931f24a0>, Truck_01_Door_2_1<931f4750>, Truck_01_Door_1_1<931f1910>, CarDoor<931f01f0>, TruckBattery<931ed3b0>, Truck_01_WheelDouble<708c9040>, Truck_01_WheelDouble<708c9040>, Truck_01_WheelDouble<708c9040>, Truck_01_WheelDouble<708c9040>, Truck_01_Wheel<708bff80>, Truck_01_Wheel<708bff80>, Truck_01_Wheel<708bff80>, Truck_01_Wheel<708bff80>) from the trader "Vehicle (Frida [#STR_EXPANSION_MARKET_TRADER_VEHICLES])" in market zone "ServerMarker_Trader_Topolin" (pos=<1288.000000, 183.000000, 7684.000000>) for a price of 33632.
+23:55:21.923 [VehicleEnter] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) entered vehicle M3S Covered (id=E375DDC65B4A8523F4C27EBD8F923D27 pos=<1257.14, 183.1, 7708.06>) as driver
+23:55:24.492 [VehicleEngine] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) started vehicle M3S Covered (id=E375DDC65B4A8523F4C27EBD8F923D27 pos=<1257.12, 183.1, 7708.06>)
+23:55:53.142 [VehicleEngine] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) stopped vehicle M3S Covered (id=E375DDC65B4A8523F4C27EBD8F923D27 pos=<1320.35, 182.32, 7678.54>)
+23:55:57.296 [VehicleLeave] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) left vehicle M3S Covered (id=E375DDC65B4A8523F4C27EBD8F923D27 pos=<1320.34, 182.32, 7678.54>)
+23:56:14.338 [Market] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) has bought expansionlumber1_5 x1 (931e2640) from the trader "BuildingSupplies (Niki [#STR_EXPANSION_MARKET_TRADER_BUILDING_SUPPLIES])" in market zone "ServerMarker_Trader_Topolin" (pos=<1288.000000, 183.000000, 7684.000000>) for a price of 50.
+23:56:33.606 [Market] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) has bought expansionlumber3 x1 (931e6ba0) from the trader "BuildingSupplies (Niki [#STR_EXPANSION_MARKET_TRADER_BUILDING_SUPPLIES])" in market zone "ServerMarker_Trader_Topolin" (pos=<1288.000000, 183.000000, 7684.000000>) for a price of 50.
+23:57:08.466 [Market] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) has bought woodenplank x75 (931ea570) from the trader "BuildingSupplies (Niki [#STR_EXPANSION_MARKET_TRADER_BUILDING_SUPPLIES])" in market zone "ServerMarker_Trader_Topolin" (pos=<1288.000000, 183.000000, 7684.000000>) for a price of 6681.
+23:57:22.055 [VehicleEnter] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) entered vehicle M3S Covered (id=E375DDC65B4A8523F4C27EBD8F923D27 pos=<1320.34, 182.32, 7678.54>) as driver
+23:57:23.867 [VehicleEngine] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) started vehicle M3S Covered (id=E375DDC65B4A8523F4C27EBD8F923D27 pos=<1320.33, 182.32, 7678.54>)
+23:57:44.442 [VehicleEngine] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) stopped vehicle M3S Covered (id=E375DDC65B4A8523F4C27EBD8F923D27 pos=<1317.24, 182.32, 7679.2>)
+23:57:46.929 [VehicleLeave] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) left vehicle M3S Covered (id=E375DDC65B4A8523F4C27EBD8F923D27 pos=<1317.24, 182.32, 7679.2>)
+23:58:31.943 [Market] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) has bought expansionlumber1 x75 (74840a60) from the trader "BuildingSupplies (Niki [#STR_EXPANSION_MARKET_TRADER_BUILDING_SUPPLIES])" in market zone "ServerMarker_Trader_Topolin" (pos=<1288.000000, 183.000000, 7684.000000>) for a price of 7409.
+23:59:40.610 [Market] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) has bought expansionlumber3 x74 (71d78c30) from the trader "BuildingSupplies (Niki [#STR_EXPANSION_MARKET_TRADER_BUILDING_SUPPLIES])" in market zone "ServerMarker_Trader_Topolin" (pos=<1288.000000, 183.000000, 7684.000000>) for a price of 7359.
+00:00:57.605 [Market] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) has bought woodaxe x1 (86d6b9b0) from the trader "BuildingSupplies (Niki [#STR_EXPANSION_MARKET_TRADER_BUILDING_SUPPLIES])" in market zone "ServerMarker_Trader_Topolin" (pos=<1288.000000, 183.000000, 7684.000000>) for a price of 1957.
+00:01:27.816 [Market] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) has bought paragon_raidbag_black x1 (6e2b0370) from the trader "paragon (Hassan [Paragon Trader])" in market zone "ServerMarker_Trader_Topolin" (pos=<1288.000000, 183.000000, 7684.000000>) for a price of 95000.
+00:01:51.156 [VehicleEnter] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) entered vehicle M3S Covered (id=E375DDC65B4A8523F4C27EBD8F923D27 pos=<1317.24, 182.32, 7679.19>) as driver
+00:01:54.192 [VehicleEngine] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) started vehicle M3S Covered (id=E375DDC65B4A8523F4C27EBD8F923D27 pos=<1317.25, 182.32, 7679.19>)
+00:02:42.207 [Safezone] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4= pos=<1497.44, 182.56, 7468.74>) left the safezone
+00:09:10.392 [VehicleEngine] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) stopped vehicle M3S Covered (id=E375DDC65B4A8523F4C27EBD8F923D27 pos=<3387.68, 173.16, 9119.8>)
+00:09:15.224 [VehicleLeave] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) left vehicle M3S Covered (id=E375DDC65B4A8523F4C27EBD8F923D27 pos=<3387.71, 173.16, 9119.8>)
+00:09:23.410 [VehicleCover] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4= pos=<3383.79, 173.46, 9117.29>) uncovered vehicle "Jeep_GladiatorF9_BOSS_Black" (GlobalID=800000008000000080000000800003D6 pos=<3381.29, 173.42, 9118.16>)!
+00:14:59.384 [AI Patrol 00017] Spawning 1 Brena (Civilian) bots at <6278.830566, 185.401306, 11263.807617>
+00:14:59.405 [AI Patrol 00017] Global patrol count: 3
+00:14:59.405 [AI Patrol 00017] Global Expansion AI count: 3 alive, 0 deceased
+00:14:59.405 [AI Patrol 00017] Survivor category patrol count: 3
+00:16:02.198 [VehicleEnter] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) entered vehicle M3S Covered (id=E375DDC65B4A8523F4C27EBD8F923D27 pos=<3387.72, 173.16, 9119.8>) as driver
+00:16:05.992 [VehicleEngine] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) started vehicle M3S Covered (id=E375DDC65B4A8523F4C27EBD8F923D27 pos=<3387.75, 173.16, 9119.8>)
+00:16:24.842 [VehicleEngine] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) stopped vehicle M3S Covered (id=E375DDC65B4A8523F4C27EBD8F923D27 pos=<3381.63, 171.84, 9138.87>)
+00:16:27.188 [VehicleLeave] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) left vehicle M3S Covered (id=E375DDC65B4A8523F4C27EBD8F923D27 pos=<3381.63, 171.85, 9138.87>)
+00:16:28.552 [Killfeed] AI Francis (Brena) got killed by AI Kaito (Kolembrody East) with Mosin 91/30 from a distance of 2 m.
+00:16:29.353 [AI Patrol 00017] Brena (Civilian) bots were wiped out (spawn position <6278.830566, 185.401306, 11263.807617>, 1/1 deceased)
+00:16:29.353 [AI Patrol 00017] Global patrol count: 2
+00:16:29.353 [AI Patrol 00017] Global Expansion AI count: 2 alive, 1 deceased
+00:16:29.354 [AI Patrol 00017] Survivor category patrol count: 2
+00:17:41.222 [AdminTools] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4= pos=<3380.055420, 171.607117, 9142.021484>) used the Admin Hammer to build wood_floorframe
+00:17:45.693 [AdminTools] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4= pos=<3380.055420, 171.607117, 9142.021484>) used the Admin Hammer to build wood_floorfinished
+00:18:08.058 [AdminTools] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4= pos=<3383.343506, 171.584625, 9142.906250>) used the Admin Hammer to build wood_base
+00:18:20.356 [AdminTools] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4= pos=<3384.094482, 171.626038, 9142.531250>) used the Admin Hammer to build wood_floorframe
+00:18:23.856 [AdminTools] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4= pos=<3383.975586, 171.587738, 9142.964844>) used the Admin Hammer to build wood_floorfinished
+00:18:34.829 [AdminTools] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4= pos=<3389.469482, 171.599304, 9144.293945>) used the Admin Hammer to build wood_base
+00:18:38.224 [AdminTools] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4= pos=<3389.469482, 171.599304, 9144.293945>) used the Admin Hammer to build wood_floorframe
+00:19:47.592 [AdminTools] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4= pos=<3392.023926, 171.678589, 9144.259766>) used the Admin Hammer to build wood_floorfinished
+00:30:50.959 [AdminTools] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4= pos=<3393.296631, 173.107193, 9147.879883>) used the Admin Hammer to build wood_base
+00:31:03.054 [AdminTools] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4= pos=<3393.143799, 173.107193, 9148.344727>) used the Admin Hammer to build wood_floorframe
+00:31:06.427 [AdminTools] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4= pos=<3393.143799, 173.107193, 9148.344727>) used the Admin Hammer to build wood_floorfinished
+00:32:30.261 [AdminTools] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4= pos=<3389.970947, 173.107376, 9145.427734>) used the Admin Hammer to build wood_base
+00:32:33.888 [AdminTools] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4= pos=<3390.192871, 173.147186, 9145.048828>) used the Admin Hammer to build wood_floorframe
+00:32:37.360 [AdminTools] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4= pos=<3390.192871, 173.147186, 9145.048828>) used the Admin Hammer to build wood_floorfinished
+00:32:42.691 [AdminTools] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4= pos=<3389.898438, 173.107315, 9150.375000>) used the Admin Hammer to build wood_base
+00:32:51.861 [AdminTools] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4= pos=<3392.923340, 171.405197, 9154.121094>) used the Admin Hammer to build wood_base
+00:33:00.193 [AdminTools] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4= pos=<3398.868408, 171.618256, 9155.932617>) used the Admin Hammer to build wood_base
+00:33:10.230 [AdminTools] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4= pos=<3386.310547, 173.147202, 9149.988281>) used the Admin Hammer to build wood_base
+00:33:14.028 [AdminTools] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4= pos=<3380.461914, 173.147171, 9148.990234>) used the Admin Hammer to build wood_base
+00:33:28.093 [AdminTools] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4= pos=<3374.757324, 173.111420, 9146.961914>) used the Admin Hammer to build wood_base
+00:33:49.726 [AdminTools] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4= pos=<3371.016846, 173.106903, 9146.106445>) used the Admin Hammer to build wood_floorframe
+00:33:53.024 [AdminTools] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4= pos=<3371.016846, 173.106903, 9146.106445>) used the Admin Hammer to build wood_floorfinished
+00:33:57.022 [AdminTools] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4= pos=<3374.345947, 173.108292, 9149.416992>) used the Admin Hammer to build wood_floorframe
+00:34:00.385 [AdminTools] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4= pos=<3374.345947, 173.108292, 9149.416992>) used the Admin Hammer to build wood_floorfinished
+00:34:05.491 [AdminTools] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4= pos=<3380.365479, 173.147675, 9150.367188>) used the Admin Hammer to build wood_floorframe
+00:34:08.757 [AdminTools] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4= pos=<3380.365479, 173.147675, 9150.367188>) used the Admin Hammer to build wood_floorfinished
+00:34:13.521 [AdminTools] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4= pos=<3388.615234, 173.142960, 9150.417969>) used the Admin Hammer to build wood_floorframe
+00:34:16.793 [AdminTools] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4= pos=<3388.615234, 173.142960, 9150.417969>) used the Admin Hammer to build wood_floorfinished
+00:34:21.121 [AdminTools] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4= pos=<3394.689697, 173.107346, 9151.268555>) used the Admin Hammer to build wood_floorframe
+00:34:24.721 [AdminTools] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4= pos=<3394.690674, 173.142853, 9151.708984>) used the Admin Hammer to build wood_floorfinished
+00:34:29.457 [AdminTools] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4= pos=<3397.722168, 173.107849, 9153.812500>) used the Admin Hammer to build wood_floorframe
+00:34:32.892 [AdminTools] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4= pos=<3397.722168, 173.107849, 9153.812500>) used the Admin Hammer to build wood_floorfinished
+00:34:59.556 [AdminTools] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4= pos=<3402.554688, 173.126053, 9154.174805>) used the Admin Hammer to build wood_base
+00:35:08.659 [AdminTools] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4= pos=<3406.682129, 172.241043, 9147.702148>) used the Admin Hammer to build wood_base
+00:35:22.724 [AdminTools] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4= pos=<3406.538818, 171.390671, 9156.847656>) used the Admin Hammer to build wood_base
+00:35:30.655 [AdminTools] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4= pos=<3408.637695, 173.147171, 9154.925781>) used the Admin Hammer to build wood_floorframe
+00:35:34.057 [AdminTools] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4= pos=<3408.637695, 173.147171, 9154.925781>) used the Admin Hammer to build wood_floorfinished
+00:35:37.561 [AdminTools] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4= pos=<3408.637695, 173.147171, 9154.925781>) used the Admin Hammer to build wood_floorframe
+00:35:40.893 [AdminTools] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4= pos=<3408.637695, 173.147171, 9154.925781>) used the Admin Hammer to build wood_floorfinished
+00:35:45.252 [AdminTools] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4= pos=<3405.281250, 173.107376, 9153.066406>) used the Admin Hammer to build wood_floorframe
+00:35:48.489 [AdminTools] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4= pos=<3405.281250, 173.107376, 9153.066406>) used the Admin Hammer to build wood_floorfinished
+00:36:07.028 [AdminTools] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4= pos=<3408.236572, 172.655975, 9141.596680>) used the Admin Hammer to build wood_base
+00:36:10.456 [AdminTools] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4= pos=<3408.236572, 172.655975, 9141.596680>) used the Admin Hammer to build wood_floorframe
+00:36:19.228 [AdminTools] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4= pos=<3406.190674, 173.147675, 9145.970703>) used the Admin Hammer to build wood_floorfinished
+00:39:27.857 [AdminTools] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4= pos=<3409.378662, 173.108231, 9157.690430>) used the Admin Hammer to build wood_base
+00:39:39.193 [AdminTools] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4= pos=<3409.430176, 173.108047, 9157.694336>) used the Admin Hammer to build wood_windowframe
+00:39:45.193 [AdminTools] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4= pos=<3409.099121, 173.197510, 9157.834961>) used the Admin Hammer to build wood_windowfinished
+00:40:16.291 [AdminTools] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4= pos=<3409.785156, 173.107819, 9144.613281>) used the Admin Hammer to build wood_base
+00:40:21.520 [AdminTools] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4= pos=<3409.785156, 173.107819, 9144.613281>) used the Admin Hammer to build wood_doorframe
+00:40:25.028 [AdminTools] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4= pos=<3409.785156, 173.107819, 9144.613281>) used the Admin Hammer to build wood_doorfinished
+00:40:48.891 [AdminTools] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4= pos=<3410.892822, 173.107849, 9147.844727>) used the Admin Hammer to build wood_base
+00:41:25.592 [AdminTools] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4= pos=<3411.081787, 173.107849, 9146.539063>) used the Admin Hammer to build wood_wallframe
+00:41:28.991 [AdminTools] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4= pos=<3411.081787, 173.107849, 9146.539063>) used the Admin Hammer to build wood_wallfinished
+00:41:44.124 [AdminTools] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4= pos=<3409.680908, 173.107376, 9150.579102>) used the Admin Hammer to build wood_base
+00:41:51.659 [AdminTools] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4= pos=<3409.855469, 173.107269, 9151.370117>) used the Admin Hammer to build wood_wallframe
+00:41:54.988 [AdminTools] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4= pos=<3409.855469, 173.107269, 9151.370117>) used the Admin Hammer to build wood_wallfinished
+00:42:11.187 [AdminTools] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4= pos=<3406.377441, 173.108307, 9159.451172>) used the Admin Hammer to build wood_base
+00:42:32.824 [AdminTools] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4= pos=<3402.308350, 173.108322, 9158.637695>) used the Admin Hammer to build wood_base
+00:43:33.724 [AdminTools] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4= pos=<3374.060791, 173.106903, 9143.136719>) used the Admin Hammer to build wood_base
+00:43:38.123 [AdminTools] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4= pos=<3374.060791, 173.106903, 9143.136719>) used the Admin Hammer to build wood_wallframe
+00:43:41.819 [AdminTools] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4= pos=<3374.060791, 173.106903, 9143.136719>) used the Admin Hammer to build wood_wallfinished
+00:44:19.828 [AdminTools] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4= pos=<3378.236328, 173.107376, 9147.260742>) used the Admin Hammer to build wood_base
+00:44:34.295 [AdminTools] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4= pos=<3377.343018, 173.107376, 9144.234375>) used the Admin Hammer to build wood_support
+00:44:38.958 [AdminTools] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4= pos=<3377.355713, 173.107376, 9144.174805>) used the Admin Hammer to build wood_tread
+00:44:48.493 [AdminTools] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4= pos=<3378.393799, 173.307419, 9145.719727>) used the Admin Hammer to build wood_handrailing
+00:45:09.821 [AdminTools] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4= pos=<3376.439453, 175.624786, 9145.092773>) used the Admin Hammer to build wood_base
+00:45:13.322 [AdminTools] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4= pos=<3376.439453, 175.624786, 9145.092773>) used the Admin Hammer to build wood_floorframe
+00:45:17.029 [AdminTools] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4= pos=<3376.033203, 176.093872, 9144.909180>) used the Admin Hammer to build wood_floorfinished
+00:46:05.162 [AdminTools] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4= pos=<3373.150635, 176.108612, 9142.528320>) used the Admin Hammer to build wood_base
+00:46:12.460 [AdminTools] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4= pos=<3373.204346, 176.323807, 9142.545898>) used the Admin Hammer to build wood_windowframe
+00:46:15.722 [AdminTools] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4= pos=<3373.204346, 176.323807, 9142.545898>) used the Admin Hammer to build wood_windowfinished
+00:46:24.450 [AI Patrol 00017] Spawning 1 Brena (Mercenaries) bots at <6426.564453, 189.447311, 11494.036133>
+00:46:24.475 [AI Patrol 00017] Global patrol count: 3
+00:46:24.476 [AI Patrol 00017] Global Expansion AI count: 3 alive, 0 deceased
+00:46:24.476 [AI Patrol 00017] Survivor category patrol count: 3
+00:47:00.124 [AdminTools] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4= pos=<3374.382080, 176.108047, 9147.131836>) used the Admin Hammer to build wood_base
+00:47:03.390 [AdminTools] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4= pos=<3374.382080, 176.108047, 9147.131836>) used the Admin Hammer to build wood_floorframe
+00:47:06.623 [AdminTools] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4= pos=<3374.382080, 176.108047, 9147.131836>) used the Admin Hammer to build wood_floorfinished
+00:47:10.261 [AdminTools] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4= pos=<3374.097900, 176.108658, 9148.822266>) used the Admin Hammer to build wood_base
+00:47:13.622 [AdminTools] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4= pos=<3374.097900, 176.108658, 9148.822266>) used the Admin Hammer to build wood_floorframe
+00:47:16.961 [AdminTools] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4= pos=<3374.097900, 176.108658, 9148.822266>) used the Admin Hammer to build wood_floorfinished
+00:47:37.860 [AdminTools] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4= pos=<3371.969238, 176.109253, 9146.236328>) used the Admin Hammer to build wood_base
+00:47:42.789 [AdminTools] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4= pos=<3371.969238, 176.109253, 9146.236328>) used the Admin Hammer to build wood_floorframe
+00:47:46.524 [AdminTools] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4= pos=<3371.969238, 176.109253, 9146.236328>) used the Admin Hammer to build wood_floorfinished
+00:50:07.257 [AdminTools] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4= pos=<3376.394287, 176.107986, 9149.180664>) used the Admin Hammer to build wood_base
+00:50:39.390 [AdminTools] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4= pos=<3378.576172, 176.106949, 9151.119141>) used the Admin Hammer to build wood_base
+00:50:47.094 [AdminTools] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4= pos=<3378.576172, 176.106949, 9151.119141>) used the Admin Hammer to build wood_support
+00:50:51.258 [AdminTools] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4= pos=<3378.565674, 176.106949, 9151.117188>) used the Admin Hammer to build wood_tread
+00:51:03.986 [AdminTools] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4= pos=<3380.337402, 179.152695, 9148.984375>) used the Admin Hammer to build wood_hatchframe
+00:51:10.462 [AdminTools] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4= pos=<3380.337402, 179.152695, 9148.984375>) used the Admin Hammer to build wood_hatchfinished
+00:53:22.924 [AdminTools] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4= pos=<3377.160156, 176.107559, 9150.695313>) used the Admin Hammer to build wood_base
+00:53:28.552 [AdminTools] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4= pos=<3377.160156, 176.107559, 9150.695313>) used the Admin Hammer to build wood_hatchframe
+00:53:53.863 [AdminTools] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4= pos=<3376.624268, 176.107941, 9152.291992>) used the Admin Hammer to build wood_base
+00:53:59.363 [AdminTools] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4= pos=<3376.624268, 176.107941, 9152.291992>) used the Admin Hammer to build wood_support
+00:54:03.131 [AdminTools] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4= pos=<3376.828369, 176.107941, 9152.328125>) used the Admin Hammer to build wood_tread
+00:54:10.393 [AdminTools] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4= pos=<3377.804688, 178.806076, 9150.345703>) used the Admin Hammer to build wood_hatchfinished
+00:55:05.823 [AdminTools] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4= pos=<3376.093750, 179.112717, 9144.589844>) used the Admin Hammer to build wood_base
+00:55:09.363 [AdminTools] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4= pos=<3376.093750, 179.112717, 9144.589844>) used the Admin Hammer to build wood_floorframe
+00:55:12.688 [AdminTools] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4= pos=<3376.093750, 179.112717, 9144.589844>) used the Admin Hammer to build wood_floorfinished
+00:55:30.098 [AdminTools] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4= pos=<3372.734619, 179.112350, 9141.865234>) used the Admin Hammer to build wood_base
+00:55:33.498 [AdminTools] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4= pos=<3372.734619, 179.112350, 9141.865234>) used the Admin Hammer to build wood_floorframe
+00:55:36.656 [AdminTools] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4= pos=<3372.734619, 179.112350, 9141.865234>) used the Admin Hammer to build wood_floorfinished
+00:55:48.718 [AdminTools] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4= pos=<3374.128906, 179.112350, 9136.273438>) used the Admin Hammer to build wood_base
+00:55:52.095 [AdminTools] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4= pos=<3374.128906, 179.112350, 9136.273438>) used the Admin Hammer to build wood_floorframe
+00:55:56.093 [AdminTools] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4= pos=<3374.231445, 179.112335, 9135.834961>) used the Admin Hammer to build wood_floorfinished
+00:56:20.489 [AdminTools] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4= pos=<3375.492920, 179.112350, 9130.271484>) used the Admin Hammer to build wood_base
+00:56:23.858 [AdminTools] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4= pos=<3375.492920, 179.112350, 9130.271484>) used the Admin Hammer to build wood_floorframe
+00:56:26.997 [AdminTools] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4= pos=<3375.492920, 179.112350, 9130.271484>) used the Admin Hammer to build wood_floorfinished
+00:56:42.623 [AdminTools] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4= pos=<3377.280518, 179.112244, 9123.957031>) used the Admin Hammer to build wood_base
+00:56:46.123 [AdminTools] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4= pos=<3377.197998, 179.112427, 9124.385742>) used the Admin Hammer to build wood_floorframe
+00:56:49.555 [AdminTools] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4= pos=<3377.197998, 179.112427, 9124.385742>) used the Admin Hammer to build wood_floorfinished
+00:57:21.026 [AdminTools] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4= pos=<3378.360107, 179.112366, 9118.677734>) used the Admin Hammer to build wood_base
+00:57:24.460 [AdminTools] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4= pos=<3378.360107, 179.112366, 9118.677734>) used the Admin Hammer to build wood_floorframe
+00:57:27.789 [AdminTools] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4= pos=<3378.360107, 179.112366, 9118.677734>) used the Admin Hammer to build wood_floorfinished
+00:57:40.664 [AdminTools] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4= pos=<3380.081299, 179.112244, 9112.487305>) used the Admin Hammer to build wood_base
+00:57:44.054 [AdminTools] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4= pos=<3380.081299, 179.112244, 9112.487305>) used the Admin Hammer to build wood_floorframe
+00:57:47.359 [AdminTools] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4= pos=<3380.081299, 179.112244, 9112.487305>) used the Admin Hammer to build wood_floorfinished
+00:58:34.173 [VehicleDeleted] Jeep_GladiatorF9_BOSS_Black (id=A6BAFCAEDE480BC58AF56A80930EB445 pos=<3381.29, 173.42, 9118.16>)
+00:58:34.174 [VehicleCover] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4= pos=<3383.9, 173.38, 9118.35>) covered vehicle "Jeep_GladiatorF9_BOSS_Black" (GlobalID=800000008000000080000000800003D6 pos=<3381.29, 173.42, 9118.16>)!

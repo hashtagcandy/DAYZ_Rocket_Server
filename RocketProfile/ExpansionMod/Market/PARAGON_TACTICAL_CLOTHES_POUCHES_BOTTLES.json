@@ -1,0 +1,132 @@
+{
+	"m_Version": 12,
+	"DisplayName": "CF Pouch And Bottle",
+	"Icon": "Deliver",
+	"Color": "FBFCFEFF",
+	"InitStockPercent": 75,
+	"IsExchange": 0,
+	"Items": [
+		{
+			"ClassName": "Paragon_Bottle_Black",
+			"MaxPriceThreshold": 5000,
+			"MinPriceThreshold": 5000,
+			"SellPricePercent": -1,
+			"MaxStockThreshold": 1,
+			"MinStockThreshold": 1,
+			"QuantityPercent": -1,
+			"SpawnAttachments": [],
+			"Variants": [
+				"Paragon_Bottle_Blue",
+				"Paragon_Bottle_Green",
+				"Paragon_Bottle_Desert"
+			]
+		},
+		{
+			"ClassName": "Paragon_BackPouch_Black",
+			"MaxPriceThreshold": 6000,
+			"MinPriceThreshold": 6000,
+			"SellPricePercent": -1,
+			"MaxStockThreshold": 1,
+			"MinStockThreshold": 1,
+			"QuantityPercent": -1,
+			"SpawnAttachments": [],
+			"Variants": [
+				"Paragon_BackPouch_Blue",
+				"Paragon_BackPouch_Green",
+				"Paragon_BackPouch_Desert"
+			]
+		},
+		{
+			"ClassName": "Paragon_ButtPouch_Black",
+			"MaxPriceThreshold": 6000,
+			"MinPriceThreshold": 6000,
+			"SellPricePercent": -1,
+			"MaxStockThreshold": 1,
+			"MinStockThreshold": 1,
+			"QuantityPercent": -1,
+			"SpawnAttachments": [],
+			"Variants": [
+				"Paragon_ButtPouch_Blue",
+				"Paragon_ButtPouch_Green",
+				"Paragon_ButtPouch_White",
+				"Paragon_ButtPouch_Fatigue",
+				"Paragon_ButtPouch_Navy",
+				"Paragon_ButtPouch__Black_WL",
+				"Paragon_ButtPouch_WL",
+				"Paragon_ButtPouch_Digital_Flora",
+				"Paragon_ButtPouch_Digital_Desert",
+				"Paragon_ButtPouch_Flora"
+			]
+		},
+		{
+			"ClassName": "Paragon_FrontPouch_Black",
+			"MaxPriceThreshold": 3500,
+			"MinPriceThreshold": 3500,
+			"SellPricePercent": -1,
+			"MaxStockThreshold": 1,
+			"MinStockThreshold": 1,
+			"QuantityPercent": -1,
+			"SpawnAttachments": [],
+			"Variants": [
+				"Paragon_FrontPouch_Blue",
+				"Paragon_FrontPouch_Green",
+				"Paragon_FrontPouch_White",
+				"Paragon_FrontPouch_Fatigue",
+				"Paragon_FrontPouch_Navy",
+				"Paragon_FrontPouch_Black_WL",
+				"Paragon_FrontPouch_WL",
+				"Paragon_FrontPouch_Digital_Flora",
+				"Paragon_FrontPouch_Digital_Desert",
+				"Paragon_FrontPouch_Flora"
+			]
+		},
+		{
+			"ClassName": "Paragon_IFAK_Black",
+			"MaxPriceThreshold": 10000,
+			"MinPriceThreshold": 10000,
+			"SellPricePercent": -1,
+			"MaxStockThreshold": 1,
+			"MinStockThreshold": 1,
+			"QuantityPercent": -1,
+			"SpawnAttachments": [],
+			"Variants": [
+				"Paragon_IFAK_Blue",
+				"Paragon_IFAK_Green",
+				"Paragon_IFAK_White",
+				"Paragon_IFAK_Desert"
+			]
+		},
+		{
+			"ClassName": "Paragon_Mag_Pouch_Black",
+			"MaxPriceThreshold": 4750,
+			"MinPriceThreshold": 4750,
+			"SellPricePercent": -1,
+			"MaxStockThreshold": 1,
+			"MinStockThreshold": 1,
+			"QuantityPercent": -1,
+			"SpawnAttachments": [],
+			"Variants": [
+				"Paragon_Mag_Pouch_Blue",
+				"Paragon_Mag_Pouch_Green",
+				"Paragon_Mag_Pouch_White",
+				"Paragon_Mag_Pouch_Desert"
+			]
+		},
+		{
+			"ClassName": "Paragon_MapPouch_Black",
+			"MaxPriceThreshold": 400,
+			"MinPriceThreshold": 400,
+			"SellPricePercent": -1,
+			"MaxStockThreshold": 1,
+			"MinStockThreshold": 1,
+			"QuantityPercent": -1,
+			"SpawnAttachments": [],
+			"Variants": [
+				"Paragon_MapPouch_Blue",
+				"Paragon_MapPouch_Green",
+				"Paragon_MapPouch_White",
+				"Paragon_MapPouch_Desert"
+			]
+		}
+	]
+}

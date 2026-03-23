@@ -1,0 +1,33 @@
+{
+  "m_Version": 12,
+  "DisplayName": "CF Masks",
+  "Icon": "Deliver",
+  "Color": "FBFCFEFF",
+  "InitStockPercent": 75,
+  "IsExchange": 0,
+  "Items": [
+    {
+      "ClassName": "Paragon_Balaclava_Black",
+      "MaxPriceThreshold": 1000,
+      "MinPriceThreshold": 1000,
+      "SellPricePercent": -1,
+      "MaxStockThreshold": 1,
+      "MinStockThreshold": 1,
+      "QuantityPercent": -1,
+      "SpawnAttachments": [],
+      "Variants": [
+        "Paragon_Balaclava_Digital_Flora",
+        "Paragon_Balaclava_Digital_Desert",
+        "Paragon_Balaclava_Black_WL",
+        "Paragon_Balaclava_Blue",
+        "Paragon_Balaclava_Desert",
+        "Paragon_Balaclava_Desert_Camo",
+        "Paragon_Balaclava_Green",
+        "Paragon_Balaclava_Navy",
+        "Paragon_Balaclava_Fatigue",
+        "Paragon_Balaclava_WL",
+        "Paragon_Balaclava_White"
+      ]
+    }
+  ]
+}

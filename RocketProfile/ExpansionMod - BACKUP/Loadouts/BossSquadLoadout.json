@@ -1,0 +1,96 @@
+{
+    "m_Version": 12,
+    "DisplayName": "Boss Squad",
+    "Icon": "Skull",
+    "Color": "FF0000FF",
+    "IsExchange": 0,
+    "Head": [
+        "HeavyHelmet_Black",
+        "NVG_Helmet"
+    ],
+    "Mask": [
+        "Balaclava3_Black"
+    ],
+    "Body": [
+        "GhillieSuit_Woodland",
+        "PlateCarrier_Black"
+    ],
+    "Pants": [
+        "CombatPants_Black"
+    ],
+    "Back": [
+        "AssaultBag_Black"
+    ],
+    "Vest": [
+        "PlateCarrierVest"
+    ],
+    "Gloves": [
+        "TacticalGloves_Black"
+    ],
+    "Feet": [
+        "CombatBoots_Black"
+    ],
+    "Primary": [
+        "GCGN_M82_Barret",
+        "GCGN_M249",
+        "SNAFU_AXM50_GUN",
+        "TTC_M82",
+        "SNAFU_RPK16_Black",
+        "GCGN_M200_Tan"
+    ],
+    "Secondary": [
+        "M79"
+    ],
+    "Pistol": [
+        "TTC_Deagle",
+        "SN_Springfield"
+    ],
+    "NVG": [
+        "NightVisionGoggles"
+    ],
+    "Headgear": [],
+    "Eyewear": [
+        "TacticalGoggles"
+    ],
+    "PrimaryAttachments": [
+        "SNAFU_50bmg_Suppressor_B",
+        "AD_NFATACR_1_8",
+        "SNAFU_Tango6T_Black",
+        "SNAFU_Bipod",
+        "SNAFU_PEQ1_Laser"
+    ],
+    "PistolAttachments": [
+        "TTC_PistolSuppressor",
+        "TTC_Pistol_Optic"
+    ],
+    "Magazines": [
+        "GCGN_M82_Mag",
+        "GCGN_M249_Mag",
+        "GCGN_M82_Mag",
+        "GCGN_M249_Mag"
+    ],
+    "Grenades": [
+        "M67Grenade",
+        "M67Grenade",
+        "FlashGrenade"
+    ],
+    "Food": [
+        "CannedFood1",
+        "CannedFood2",
+        "Canteen"
+    ],
+    "Drink": [
+        "Canteen"
+    ],
+    "Navigation": [
+        "GPS",
+        "RangeFinder",
+        "Compass"
+    ],
+    "Medical": [
+        "BandageDressing",
+        "Morphine",
+        "Epinephrine",
+        "BloodBagIV"
+    ]
+}

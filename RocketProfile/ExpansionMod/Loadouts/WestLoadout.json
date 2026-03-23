@@ -1,0 +1,95 @@
+{
+    "m_Version": 12,
+    "DisplayName": "NATO Military",
+    "Icon": "Deliver",
+    "Color": "FBF55CFF",
+    "IsExchange": 0,
+    "Head": [
+        "ECH_Helmet",
+        "MilitaryBeret_Nato",
+        "MilitaryCap_Nato"
+    ],
+    "Mask": [],
+    "Body": [
+        "CombatJacket_Olive",
+        "M65Jacket_Olive"
+    ],
+    "Pants": [
+        "CombatPants_Olive",
+        "CargoPants_Olive"
+    ],
+    "Back": [
+        "AssaultBag_Black",
+        "HuntingBag"
+    ],
+    "Vest": [
+        "PlateCarrierVest"
+    ],
+    "Gloves": [
+        "TacticalGloves_Black"
+    ],
+    "Feet": [
+        "CombatBoots_Black",
+        "JungleBoots_Olive"
+    ],
+    "Primary": [
+        "GCGN_HK416",
+        "GCGN_M4A1",
+        "SCAR_Gun",
+        "SNAFUAR15_SPR_Black_GUN",
+        "SNAFUAR15_SPR_Tan_GUN",
+        "MK18_Gun",
+        "HK416_Gun",
+        "SNSA58_Gun"
+    ],
+    "Secondary": [],
+    "Pistol": [
+        "SN_Glock19",
+        "SN_USP",
+        "SN_M9"
+    ],
+    "NVG": [
+        "NightVisionGoggles"
+    ],
+    "Headgear": [],
+    "Eyewear": [
+        "TacticalGoggles"
+    ],
+    "PrimaryAttachments": [
+        "SNAFU_Normalized_Suppressor_Black",
+        "SNAFU_Standardized_Suppressor_Black",
+        "AD_ACOG",
+        "AD_SpecterDR",
+        "AD_XPS34",
+        "AD_EotechVudu_Optic",
+        "SNAFU_Aimpoint_ACO",
+        "SNAFU_EOTech_EXPS3",
+        "SNAFU_Elcan",
+        "SNAFU_PEQ1_Laser"
+    ],
+    "PistolAttachments": [],
+    "Magazines": [
+        "GCGN_HK416_Mag",
+        "GCGN_HK416_Mag",
+        "GCGN_HK416_Mag"
+    ],
+    "Grenades": [
+        "M67Grenade"
+    ],
+    "Food": [
+        "CannedFood1",
+        "CannedFood2"
+    ],
+    "Drink": [
+        "Canteen"
+    ],
+    "Navigation": [
+        "GPS",
+        "Compass"
+    ],
+    "Medical": [
+        "BandageDressing",
+        "BandageDressing",
+        "Morphine"
+    ]
+}

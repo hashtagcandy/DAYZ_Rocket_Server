@@ -1,0 +1,76 @@
+{
+    "m_Version": 19,
+    "AccuracyMin": 0.35,
+    "AccuracyMax": 0.65,
+    "ThreatDistanceLimit": 800.0,
+    "NoiseInvestigationDistanceLimit": 300.0,
+    "MaxFlankingDistance": 250.0,
+    "EnableFlankingOutsideCombat": 0,
+    "DamageMultiplier": 1.0,
+    "DamageReceivedMultiplier": 1.5,
+    "Admins": [],
+    "Vaulting": 1,
+    "SniperProneDistanceThreshold": 0.0,
+    "AggressionTimeout": 180.0,
+    "GuardAggressionTimeout": 150.0,
+    "Manners": 0,
+    "MemeLevel": 0,
+    "CanRecruitFriendly": 1,
+    "CanRecruitGuards": 0,
+    "MaxRecruitableAI": 1,
+    "PreventClimb": [],
+    "FormationScale": 1.0,
+    "PlayerFactions": [],
+    "LogAIHitBy": 1,
+    "LogAIKilled": 1,
+    "EnableZombieVehicleAttackHandler": 0,
+    "EnableZombieVehicleAttackPhysics": 0,
+    "OverrideClientWeaponFiring": 1,
+    "RecreateWeaponNetworkRepresentation": 1,
+    "LightingConfigMinNightVisibilityMeters": {
+        "0": 100.0,
+        "1": 10.0
+    },
+    "AiFactionSettings": [
+        {
+            "Name": "Military Standard",
+            "Faction": "West",
+            "Loadout": "WestLoadout",
+            "Chance": 45,
+            "MinLevel": 1,
+            "MaxLevel": 3
+        },
+        {
+            "Name": "Military Heavy",
+            "Faction": "West",
+            "Loadout": "MilitaryHeavyLoadout",
+            "Chance": 15,
+            "MinLevel": 2,
+            "MaxLevel": 3
+        },
+        {
+            "Name": "Military Sniper",
+            "Faction": "West",
+            "Loadout": "MilitarySniperLoadout",
+            "Chance": 10,
+            "MinLevel": 2,
+            "MaxLevel": 3
+        },
+        {
+            "Name": "Bandits",
+            "Faction": "East",
+            "Loadout": "EastLoadout",
+            "Chance": 25,
+            "MinLevel": 1,
+            "MaxLevel": 3
+        },
+        {
+            "Name": "Boss Squad",
+            "Faction": "West",
+            "Loadout": "BossSquadLoadout",
+            "Chance": 5,
+            "MinLevel": 3,
+            "MaxLevel": 3
+        }
+    ]
+}

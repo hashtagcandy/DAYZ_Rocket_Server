@@ -1,0 +1,19 @@
+13:35:29.873 [Safezone] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4= pos=<1246.29, 183.76, 7704.5>) entered the safezone
+13:35:30.002 [AI Patrol 00011] Loaded 1 persistent Brena (Raiders) bots at <6450.590332, 175.751587, 10946.096680>
+13:35:30.003 [AI Patrol 00011] Global patrol count: 1
+13:35:30.003 [AI Patrol 00011] Global Expansion AI count: 1 alive, 0 deceased
+13:35:30.004 [AI Patrol 00011] Survivor category patrol count: 1
+13:35:30.004 [AI Patrol 00014] Spawning 1 Topolin West (Civilian) bots at <1374.374878, 229.251694, 7116.393066>
+13:35:30.027 [AI Patrol 00014] Global patrol count: 2
+13:35:30.027 [AI Patrol 00014] Global Expansion AI count: 2 alive, 0 deceased
+13:35:30.028 [AI Patrol 00014] Survivor category patrol count: 2
+13:35:30.042 [AI Patrol 00012] Loaded 1 persistent Radacz North (Civilian) bots at <3998.056152, 207.794342, 7902.272461>
+13:35:30.043 [AI Patrol 00012] Global patrol count: 3
+13:35:30.043 [AI Patrol 00012] Global Expansion AI count: 3 alive, 0 deceased
+13:35:30.043 [AI Patrol 00012] Survivor category patrol count: 3
+13:35:30.065 [AI Patrol 00013] Loaded 1 persistent Topolin (Guards) bots at <3044.106445, 250.539017, 7046.045410>
+13:35:30.065 [AI Patrol 00013] Global patrol count: 4
+13:35:30.065 [AI Patrol 00013] Global Expansion AI count: 4 alive, 0 deceased
+13:35:30.066 [AI Patrol 00013] Survivor category patrol count: 4
+13:36:26.520 [VehicleDeleted] ExpansionUAZ (id=3BBDA413ED4D1EC38B5118938C680AA3 pos=<0, 0.8, 0.15>)
+13:36:26.532 [Market] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) has bought expansionuaz x1 (ceae8300, HeadlightH7<cdf1c410>, HeadlightH7<cdf1c410>, ExpansionUAZDoorCargo2<cdf15c00>, ExpansionUAZDoorCargo1<cdf17320>, ExpansionUAZDoorCoDriver<cdf144e0>, ExpansionUAZDoorDriver<cdf16790>, ExpansionUAZDoorHood<cdf0ff80>, SparkPlug<cdf0f3f0>, CarRadiator<cdf10b10>, CarBattery<cdf0dcd0>, ExpansionUAZWheel<cb5fe500>, ExpansionUAZWheel<cb5fe500>, ExpansionUAZWheel<cb5fe500>, ExpansionUAZWheel<cb5fe500>) from the trader "Vehicle (Frida [#STR_EXPANSION_MARKET_TRADER_VEHICLES])" in market zone "ServerMarker_Trader_Topolin" (pos=<1288.000000, 183.000000, 7684.000000>) for a price of 38174.

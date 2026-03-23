@@ -1,0 +1,25 @@
+{
+  "m_Version": 12,
+  "DisplayName": "CF Gunsling",
+  "Icon": "Deliver",
+  "Color": "FBFCFEFF",
+  "InitStockPercent": 75,
+  "IsExchange": 0,
+  "Items": [
+    {
+      "ClassName": "Paragon_GunSling_Black",
+      "MaxPriceThreshold": 13750,
+      "MinPriceThreshold": 13750,
+      "SellPricePercent": -1,
+      "MaxStockThreshold": 1,
+      "MinStockThreshold": 1,
+      "QuantityPercent": -1,
+      "SpawnAttachments": [],
+      "Variants": [
+        "Paragon_GunSling_Blue",
+        "Paragon_GunSling_Green",
+        "Paragon_GunSling_Desert"
+      ]
+    }
+  ]
+}

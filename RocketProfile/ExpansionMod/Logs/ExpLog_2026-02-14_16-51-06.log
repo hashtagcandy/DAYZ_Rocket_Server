@@ -1,0 +1,32 @@
+16:52:22.652 [AI Object Patrol 00003] Spawning 3 West bots at <4369.834961, 237.199783, 10515.346680>
+16:52:22.780 [AI Object Patrol 00003] Global patrol count: 1
+16:52:22.780 [AI Object Patrol 00003] Global Expansion AI count: 1 alive, 0 deceased
+16:52:22.780 [AI Object Patrol 00003] ContaminatedArea category patrol count: 1
+16:52:22.781 [AI Patrol 00013] Spawning 1 Gliniska (Guards) bots at <5109.297363, 180.333481, 9528.849609>
+16:52:22.796 [AI Patrol 00013] Global patrol count: 2
+16:52:22.796 [AI Patrol 00013] Global Expansion AI count: 2 alive, 0 deceased
+16:52:22.796 [AI Patrol 00013] Survivor category patrol count: 1
+16:52:22.826 [AI Patrol 00011] Loaded 1 persistent Sobotka (Raiders) bots at <5502.393555, 318.686279, 8752.817383>
+16:52:22.826 [AI Patrol 00011] Global patrol count: 3
+16:52:22.827 [AI Patrol 00011] Global Expansion AI count: 3 alive, 0 deceased
+16:52:22.827 [AI Patrol 00011] Survivor category patrol count: 2
+16:52:22.851 [AI Patrol 00012] Loaded 1 persistent Kolembrody East (Lunatics) bots at <10706.738281, 175.777161, 11195.366211>
+16:52:22.852 [AI Patrol 00012] Global patrol count: 4
+16:52:22.852 [AI Patrol 00012] Global Expansion AI count: 4 alive, 0 deceased
+16:52:22.852 [AI Patrol 00012] Survivor category patrol count: 3
+17:09:14.215 [AI Patrol 00013] Despawning 1 Gliniska (Guards) bots (spawn position <5109.297363, 180.333481, 9528.849609>, 0/1 deceased)
+17:09:14.240 [AI Patrol 00013] Global patrol count: 3
+17:09:14.240 [AI Patrol 00013] Global Expansion AI count: 5 alive, 0 deceased
+17:09:14.241 [AI Patrol 00013] Survivor category patrol count: 2
+17:09:14.615 [AI Patrol 00011] Despawning 1 Sobotka (Raiders) bots (spawn position <5502.393555, 318.686279, 8752.817383>, 0/1 deceased)
+17:09:14.637 [AI Patrol 00011] Global patrol count: 2
+17:09:14.637 [AI Patrol 00011] Global Expansion AI count: 4 alive, 0 deceased
+17:09:14.637 [AI Patrol 00011] Survivor category patrol count: 1
+17:09:14.746 [AI Object Patrol 00003] Despawning 3 West bots (spawn position <4369.834961, 237.199783, 10515.346680>, 0/3 deceased)
+17:09:14.746 [AI Object Patrol 00003] Global patrol count: 1
+17:09:14.746 [AI Object Patrol 00003] Global Expansion AI count: 1 alive, 0 deceased
+17:09:14.746 [AI Object Patrol 00003] ContaminatedArea category patrol count: 0
+17:09:14.755 [AI Patrol 00012] Despawning 1 Kolembrody East (Lunatics) bots (spawn position <10706.738281, 175.777161, 11195.366211>, 0/1 deceased)
+17:09:14.769 [AI Patrol 00012] Global patrol count: 0
+17:09:14.769 [AI Patrol 00012] Global Expansion AI count: 0 alive, 0 deceased
+17:09:14.770 [AI Patrol 00012] Survivor category patrol count: 0

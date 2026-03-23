@@ -1,0 +1,88 @@
+21:15:25.295 [AI Object Patrol 00002] Spawning 4 East bots at <7955.649414, 282.455414, 6590.677734>
+21:15:25.405 [AI Object Patrol 00002] Global patrol count: 1
+21:15:25.405 [AI Object Patrol 00002] Global Expansion AI count: 1 alive, 0 deceased
+21:15:25.405 [AI Object Patrol 00002] HelicopterWreck category patrol count: 1
+21:15:25.406 [AI Object Patrol 00004] Spawning 2 West bots at <7783.837402, 248.206192, 5998.742676>
+21:15:25.423 [AI Object Patrol 00004] Global patrol count: 2
+21:15:25.424 [AI Object Patrol 00004] Global Expansion AI count: 2 alive, 0 deceased
+21:15:25.424 [AI Object Patrol 00004] ContaminatedArea category patrol count: 1
+21:15:25.424 [AI Patrol 00010] Spawning 1 Gliniska North (Raiders) bots at <4984.470703, 198.961304, 10386.576172>
+21:15:25.436 [AI Patrol 00010] Global patrol count: 3
+21:15:25.437 [AI Patrol 00010] Global Expansion AI count: 3 alive, 0 deceased
+21:15:25.437 [AI Patrol 00010] Survivor category patrol count: 1
+21:15:25.509 [AI Patrol 00011] Loaded 1 persistent Radacz North (Shamans) bots at <3375.518066, 387.216400, 4834.722168>
+21:15:25.509 [AI Patrol 00011] Global patrol count: 4
+21:15:25.509 [AI Patrol 00011] Global Expansion AI count: 4 alive, 0 deceased
+21:15:25.510 [AI Patrol 00011] Survivor category patrol count: 2
+21:18:09.120 [VehicleEnter] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) entered vehicle Harley Davidson FayBoy - Black (id=7596D3F4B449B06A89206BADE070F0FB pos=<7190.5, 240.42, 6237.27>) as driver
+21:18:10.668 [VehicleEngine] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) started vehicle Harley Davidson FayBoy - Black (id=7596D3F4B449B06A89206BADE070F0FB pos=<7190.5, 240.42, 6237.27>)
+21:21:40.117 [VehicleEngine] Player "NULL" (id=NULL) stopped vehicle Harley Davidson FayBoy - Black (id=7596D3F4B449B06A89206BADE070F0FB pos=<7497.9, 238.97, 6583.55>)
+21:21:40.146 [VehicleLeave] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) left vehicle Harley Davidson FayBoy - Black (id=7596D3F4B449B06A89206BADE070F0FB pos=<7497.9, 238.97, 6583.55>)
+21:22:01.581 [VehicleEnter] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) entered vehicle Harley Davidson FayBoy - Black (id=7596D3F4B449B06A89206BADE070F0FB pos=<7496.1, 238.56, 6580.4>) as driver
+21:22:03.393 [VehicleEngine] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) started vehicle Harley Davidson FayBoy - Black (id=7596D3F4B449B06A89206BADE070F0FB pos=<7496.07, 238.55, 6580.43>)
+21:23:09.897 [AI Object Patrol 00003] Spawning 3 West bots at <7356.045410, 224.105133, 6441.242188>
+21:23:09.918 [AI Object Patrol 00003] Global patrol count: 5
+21:23:09.918 [AI Object Patrol 00003] Global Expansion AI count: 9 alive, 0 deceased
+21:23:09.918 [AI Object Patrol 00003] ContaminatedArea category patrol count: 2
+21:23:42.311 [VehicleEngine] Player "NULL" (id=NULL) stopped vehicle Harley Davidson FayBoy - Black (id=7596D3F4B449B06A89206BADE070F0FB pos=<7910.03, 278.22, 6584.18>)
+21:23:42.353 [VehicleLeave] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) left vehicle Harley Davidson FayBoy - Black (id=7596D3F4B449B06A89206BADE070F0FB pos=<7910.03, 278.22, 6584.19>)
+21:23:59.233 [Killfeed] AI Linda (East) got killed by Survivor with Mosin 91/30 from a distance of 18 m.
+21:24:07.284 [VehicleEnter] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) entered vehicle Harley Davidson FayBoy - Black (id=7596D3F4B449B06A89206BADE070F0FB pos=<7910.02, 278.22, 6584.18>) as driver
+21:24:09.643 [VehicleEngine] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) started vehicle Harley Davidson FayBoy - Black (id=7596D3F4B449B06A89206BADE070F0FB pos=<7910.03, 278.22, 6584.18>)
+21:24:26.068 [VehicleEngine] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) stopped vehicle Harley Davidson FayBoy - Black (id=7596D3F4B449B06A89206BADE070F0FB pos=<7901.38, 277.58, 6585.73>)
+21:24:31.116 [VehicleLeave] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) left vehicle Harley Davidson FayBoy - Black (id=7596D3F4B449B06A89206BADE070F0FB pos=<7901.38, 277.58, 6585.69>)
+21:24:33.981 [VehicleEnter] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) entered vehicle Harley Davidson FayBoy - Black (id=7596D3F4B449B06A89206BADE070F0FB pos=<7901.38, 277.58, 6585.68>) as driver
+21:24:35.843 [VehicleEngine] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) started vehicle Harley Davidson FayBoy - Black (id=7596D3F4B449B06A89206BADE070F0FB pos=<7901.38, 277.58, 6585.66>)
+21:25:08.168 [VehicleEngine] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) stopped vehicle Harley Davidson FayBoy - Black (id=7596D3F4B449B06A89206BADE070F0FB pos=<7941.03, 280.71, 6587.74>)
+21:25:10.913 [VehicleLeave] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) left vehicle Harley Davidson FayBoy - Black (id=7596D3F4B449B06A89206BADE070F0FB pos=<7941.03, 280.71, 6587.69>)
+21:25:41.948 [VehicleEnter] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) entered vehicle Harley Davidson FayBoy - Black (id=7596D3F4B449B06A89206BADE070F0FB pos=<7941.03, 280.71, 6587.66>) as driver
+21:25:43.893 [VehicleEngine] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) started vehicle Harley Davidson FayBoy - Black (id=7596D3F4B449B06A89206BADE070F0FB pos=<7941.03, 280.71, 6587.62>)
+21:29:29.890 [AI Object Patrol 00002] Despawning 3 East bots (spawn position <7955.649414, 282.455414, 6590.677734>, 1/4 deceased)
+21:29:29.891 [AI Object Patrol 00002] Global patrol count: 4
+21:29:29.891 [AI Object Patrol 00002] Global Expansion AI count: 7 alive, 0 deceased
+21:29:29.891 [AI Object Patrol 00002] HelicopterWreck category patrol count: 0
+21:30:03.816 [VehicleEngine] Player "NULL" (id=NULL) stopped vehicle Harley Davidson FayBoy - Black (id=7596D3F4B449B06A89206BADE070F0FB pos=<8997.73, 303.53, 6658.5>)
+21:30:03.852 [VehicleLeave] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) left vehicle Harley Davidson FayBoy - Black (id=7596D3F4B449B06A89206BADE070F0FB pos=<8997.73, 303.53, 6658.5>)
+21:30:21.646 [VehicleEnter] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) entered vehicle Harley Davidson FayBoy - Black (id=7596D3F4B449B06A89206BADE070F0FB pos=<8997.73, 303.53, 6658.5>) as driver
+21:30:23.982 [VehicleLeave] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) left vehicle Harley Davidson FayBoy - Black (id=7596D3F4B449B06A89206BADE070F0FB pos=<8997.73, 303.53, 6658.5>)
+21:30:54.115 [VehicleEnter] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) entered vehicle Harley Davidson FayBoy - Black (id=7596D3F4B449B06A89206BADE070F0FB pos=<9007.54, 301.77, 6652.58>) as driver
+21:30:55.897 [VehicleEngine] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) started vehicle Harley Davidson FayBoy - Black (id=7596D3F4B449B06A89206BADE070F0FB pos=<9007.63, 301.73, 6652.49>)
+21:31:35.068 [VehicleEngine] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) stopped vehicle Harley Davidson FayBoy - Black (id=7596D3F4B449B06A89206BADE070F0FB pos=<9061.84, 299.48, 6662.33>)
+21:31:37.448 [VehicleLeave] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) left vehicle Harley Davidson FayBoy - Black (id=7596D3F4B449B06A89206BADE070F0FB pos=<9061.84, 299.48, 6662.32>)
+21:42:41.434 [VehicleCover] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4= pos=<9060.77, 299.75, 6662.24>) covered vehicle "MBM_HarleyDavidsonFatBoy_Black" (GlobalID=800000008000000080000000800003FD pos=<9061.84, 299.48, 6662.32>)!
+21:43:19.879 [AI Object Patrol 00003] Despawning 3 West bots (spawn position <7356.045410, 224.105133, 6441.242188>, 0/3 deceased)
+21:43:19.879 [AI Object Patrol 00003] Global patrol count: 3
+21:43:19.879 [AI Object Patrol 00003] Global Expansion AI count: 4 alive, 0 deceased
+21:43:19.879 [AI Object Patrol 00003] ContaminatedArea category patrol count: 1
+21:49:02.905 [VehicleCover] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4= pos=<9060.63, 300.44, 6662.29>) uncovered vehicle "MBM_HarleyDavidsonFatBoy_Black" (GlobalID=800000008000000080000000800003FD pos=<9061.84, 299.48, 6662.32>)!
+21:49:11.746 [VehicleEnter] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) entered vehicle Harley Davidson FayBoy - Black (id=3C82E062AA45CD9939AAE8A1829DC998 pos=<9061.84, 299.48, 6662.32>) as driver
+21:49:14.293 [VehicleEngine] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) started vehicle Harley Davidson FayBoy - Black (id=3C82E062AA45CD9939AAE8A1829DC998 pos=<9061.84, 299.48, 6662.3>)
+21:50:33.282 [AI Object Patrol 00016] Spawning 3 East bots at <10508.171875, 270.029480, 7444.375488>
+21:50:33.299 [AI Object Patrol 00016] Global patrol count: 4
+21:50:33.300 [AI Object Patrol 00016] Global Expansion AI count: 5 alive, 0 deceased
+21:50:33.300 [AI Object Patrol 00016] HelicopterWreck category patrol count: 1
+21:50:51.700 [Killfeed] AI Mirek (Gliniska North) fell to their death.
+21:50:54.713 [AI Patrol 00010] Gliniska North (Raiders) bots were wiped out (spawn position <4984.470703, 198.961304, 10386.576172>, 1/1 deceased)
+21:50:54.713 [AI Patrol 00010] Global patrol count: 3
+21:50:54.714 [AI Patrol 00010] Global Expansion AI count: 6 alive, 1 deceased
+21:50:54.714 [AI Patrol 00010] Survivor category patrol count: 1
+21:52:45.493 [VehicleEngine] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) stopped vehicle Harley Davidson FayBoy - Black (id=3C82E062AA45CD9939AAE8A1829DC998 pos=<10658.6, 228.8, 7064.1>)
+21:52:48.084 [VehicleLeave] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) left vehicle Harley Davidson FayBoy - Black (id=3C82E062AA45CD9939AAE8A1829DC998 pos=<10658.7, 228.79, 7064.16>)
+21:53:29.918 [VehicleEnter] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) entered vehicle Harley Davidson FayBoy - Black (id=3C82E062AA45CD9939AAE8A1829DC998 pos=<10658.7, 228.79, 7064.2>) as driver
+21:53:31.743 [VehicleEngine] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) started vehicle Harley Davidson FayBoy - Black (id=3C82E062AA45CD9939AAE8A1829DC998 pos=<10658.8, 228.78, 7064.22>)
+21:55:40.483 [VehicleEngine] Player "NULL" (id=NULL) stopped vehicle Harley Davidson FayBoy - Black (id=3C82E062AA45CD9939AAE8A1829DC998 pos=<10857.8, 218.48, 7384.53>)
+21:55:40.517 [VehicleLeave] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) left vehicle Harley Davidson FayBoy - Black (id=3C82E062AA45CD9939AAE8A1829DC998 pos=<10857.8, 218.48, 7384.53>)
+21:56:02.980 [VehicleEnter] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) entered vehicle Harley Davidson FayBoy - Black (id=3C82E062AA45CD9939AAE8A1829DC998 pos=<10857.8, 218.48, 7384.56>) as driver
+21:56:04.718 [VehicleEngine] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) started vehicle Harley Davidson FayBoy - Black (id=3C82E062AA45CD9939AAE8A1829DC998 pos=<10857.8, 218.47, 7384.59>)
+21:59:16.900 [Safezone] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4= pos=<11454.3, 177.3, 9000.14>) entered the safezone
+21:59:32.498 [AI Object Patrol 00016] Despawning 3 East bots (spawn position <10508.171875, 270.029480, 7444.375488>, 0/3 deceased)
+21:59:32.498 [AI Object Patrol 00016] Global patrol count: 2
+21:59:32.498 [AI Object Patrol 00016] Global Expansion AI count: 3 alive, 1 deceased
+21:59:32.499 [AI Object Patrol 00016] HelicopterWreck category patrol count: 0
+22:00:31.320 [Safezone] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4= pos=<11542.6, 182.27, 9356.08>) left the safezone
+22:00:51.868 [VehicleEngine] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) stopped vehicle Harley Davidson FayBoy - Black (id=3C82E062AA45CD9939AAE8A1829DC998 pos=<11524.1, 180.94, 9444.48>)
+22:00:55.316 [VehicleLeave] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) left vehicle Harley Davidson FayBoy - Black (id=3C82E062AA45CD9939AAE8A1829DC998 pos=<11524.1, 180.94, 9444.48>)
+22:01:09.913 [AI Object Patrol 00004] Despawning 2 West bots (spawn position <7783.837402, 248.206192, 5998.742676>, 0/2 deceased)
+22:01:09.914 [AI Object Patrol 00004] Global patrol count: 1
+22:01:09.914 [AI Object Patrol 00004] Global Expansion AI count: 1 alive, 1 deceased
+22:01:09.914 [AI Object Patrol 00004] ContaminatedArea category patrol count: 0

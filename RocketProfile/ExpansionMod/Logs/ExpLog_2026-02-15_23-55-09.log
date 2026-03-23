@@ -1,0 +1,20 @@
+23:56:44.835 [AI Patrol 00013] Loaded 1 persistent Topolin (Guards) bots at <8130.557617, 245.403992, 8751.870117>
+23:56:44.835 [AI Patrol 00013] Global patrol count: 1
+23:56:44.836 [AI Patrol 00013] Global Expansion AI count: 1 alive, 0 deceased
+23:56:44.836 [AI Patrol 00013] Survivor category patrol count: 1
+23:56:44.878 [AI Patrol 00012] Loaded 1 persistent Topolin North-West (Civilian) bots at <1682.836792, 197.365479, 7337.168945>
+23:56:44.879 [AI Patrol 00012] Global patrol count: 2
+23:56:44.879 [AI Patrol 00012] Global Expansion AI count: 2 alive, 0 deceased
+23:56:44.879 [AI Patrol 00012] Survivor category patrol count: 2
+23:56:44.932 [AI Patrol 00011] Loaded 1 persistent Sitnik North-West (Infected) bots at <10776.745117, 189.751709, 11002.994141>
+23:56:44.933 [AI Patrol 00011] Global patrol count: 3
+23:56:44.933 [AI Patrol 00011] Global Expansion AI count: 3 alive, 0 deceased
+23:56:44.933 [AI Patrol 00011] Survivor category patrol count: 3
+23:57:49.165 [Safezone] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4= pos=<1274.04, 185.98, 7663.05>) entered the safezone
+23:59:38.254 [VehicleDeleted] vg7_scorpion_ace (id=89CCFFE8F548B00601910794C9BA0C9A pos=<3487.52, 303.45, 5884.26>)
+00:02:40.488 [VehicleDeleted] ToyotaRunner_Black (id=2EC92FE0C14790E3B985B38DAD14360C pos=<0.01, 0.61, 0.21>)
+00:02:40.505 [Market] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) has bought toyotarunner_black x1 (475f550, Runner_Trunk<1486b940>, Runner_Hood<148673e0>, Runner_Cargo2<1486a220>, Runner_Cargo1<14869690>, Runner_CoDriver_Door<147a44d0>, Runner_DriverDoor<147a5060>, Runner_Wheel<1473f6c0>, Runner_Wheel<1473f6c0>, Runner_Wheel<1473f6c0>, Runner_Wheel<1473f6c0>, Runner_Wheel<1473f6c0>, SparkPlug<14740de0>, CarRadiator<14740250>, CarBattery<1473bcf0>, HeadlightH7<ad22c9f0>, HeadlightH7<ad22c9f0>) from the trader "Vehicle (Frida [#STR_EXPANSION_MARKET_TRADER_VEHICLES])" in market zone "ServerMarker_Trader_Topolin" (pos=<1288.000000, 183.000000, 7684.000000>) for a price of 108405.
+00:02:47.596 [VehicleEnter] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) entered vehicle Toyota 4runner (id=B2749EC40144DC54A02CD086F0C944A5 pos=<1257.14, 183.06, 7708.21>) as driver
+00:02:49.633 [VehicleEngine] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) started vehicle Toyota 4runner (id=B2749EC40144DC54A02CD086F0C944A5 pos=<1257.14, 183.06, 7708.21>)
+00:03:29.633 [VehicleEngine] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) stopped vehicle Toyota 4runner (id=B2749EC40144DC54A02CD086F0C944A5 pos=<1277.43, 183.19, 7715>)
+00:03:33.529 [VehicleLeave] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) left vehicle Toyota 4runner (id=B2749EC40144DC54A02CD086F0C944A5 pos=<1277.43, 183.19, 7715>)

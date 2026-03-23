@@ -1,0 +1,32 @@
+{
+    "m_Version": 13,
+    "DisplayName": "Paragon Trader",
+    "MinRequiredReputation": 0,
+    "MaxRequiredReputation": 2147483647,
+    "RequiredFaction": "",
+    "RequiredCompletedQuestID": -1,
+    "TraderIcon": "Medic Box",
+    "Currencies": [
+        "expansionbanknotehryvnia"
+    ],
+    "DisplayCurrencyValue": 1,
+    "DisplayCurrencyName": "",
+    "UseCategoryOrder": 0,
+    "Categories": [
+"PARAGON_BACKPACKS",
+"PARAGON_HELMETS",
+"PARAGON_MELEE",
+"PARAGON_TACTICAL_CLOTHES_BOOTS",
+"PARAGON_TACTICAL_CLOTHES_GLOVES",
+"PARAGON_TACTICAL_CLOTHES_GOGGLES",
+"PARAGON_TACTICAL_CLOTHES_MASKS",
+"PARAGON_TACTICAL_CLOTHES_PANTS",
+"PARAGON_TACTICAL_CLOTHES_TOPS",
+"HELMETS_ACCESSORIES",
+"paragon_arsenal",
+"paragon_storage",
+"paragon_colletable_items",
+"paragon_clothes"
+    ],
+    "Items": {}
+}

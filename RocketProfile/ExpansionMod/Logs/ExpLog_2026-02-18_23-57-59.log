@@ -1,0 +1,91 @@
+00:00:26.530 [Safezone] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4= pos=<1286.91, 182.81, 7674.85>) entered the safezone
+00:00:26.733 [AI Patrol 00017] Loaded 1 persistent Kolembrody South-West (Lunatics) bots at <10902.916016, 292.640900, 1271.872803>
+00:00:26.733 [AI Patrol 00017] Global patrol count: 1
+00:00:26.734 [AI Patrol 00017] Global Expansion AI count: 1 alive, 0 deceased
+00:00:26.734 [AI Patrol 00017] Survivor category patrol count: 1
+00:00:26.818 [AI Patrol 00018] Loaded 1 persistent Radacz (Shamans) bots at <2994.483398, 447.930481, 1160.407593>
+00:00:26.818 [AI Patrol 00018] Global patrol count: 2
+00:00:26.818 [AI Patrol 00018] Global Expansion AI count: 2 alive, 0 deceased
+00:00:26.819 [AI Patrol 00018] Survivor category patrol count: 2
+00:00:26.862 [AI Patrol 00015] Loaded 1 persistent Sitnik South-West (East) bots at <11365.198242, 183.473221, 9459.223633>
+00:00:26.863 [AI Patrol 00015] Global patrol count: 3
+00:00:26.863 [AI Patrol 00015] Global Expansion AI count: 3 alive, 0 deceased
+00:00:26.863 [AI Patrol 00015] Survivor category patrol count: 3
+00:00:26.932 [AI Patrol 00016] Loaded 1 persistent Sitnik North-West (East) bots at <6620.612793, 175.505157, 10900.405273>
+00:00:26.932 [AI Patrol 00016] Global patrol count: 4
+00:00:26.932 [AI Patrol 00016] Global Expansion AI count: 4 alive, 0 deceased
+00:00:26.933 [AI Patrol 00016] Survivor category patrol count: 4
+00:03:22.101 [MissionAirdrop] An airdrop is heading towards "Dolnik" (pos=<11491.000000, 0.000000, 763.000000> type=Random_Dolnik) with a ExpansionAirdropContainer_Basebuilding
+00:04:18.040 [Market] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) has bought layered_shirt_lily x1 (f473fa40) from the trader "Clothing (Denis [#STR_EXPANSION_MARKET_TRADER_CLOTHING])" in market zone "ServerMarker_Trader_Topolin" (pos=<1288.000000, 183.000000, 7684.000000>) for a price of 10.
+00:04:26.056 [Market] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) has bought legging_shorts_black x1 (f47405d0) from the trader "Clothing (Denis [#STR_EXPANSION_MARKET_TRADER_CLOTHING])" in market zone "ServerMarker_Trader_Topolin" (pos=<1288.000000, 183.000000, 7684.000000>) for a price of 10.
+00:04:42.020 [Market] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) has bought canvas_backpack_black x1 (79134300) from the trader "Clothing (Denis [#STR_EXPANSION_MARKET_TRADER_CLOTHING])" in market zone "ServerMarker_Trader_Topolin" (pos=<1288.000000, 183.000000, 7684.000000>) for a price of 10.
+00:04:45.978 [Market] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) has bought fingerless_gloves_wool_black x1 (791314c0) from the trader "Clothing (Denis [#STR_EXPANSION_MARKET_TRADER_CLOTHING])" in market zone "ServerMarker_Trader_Topolin" (pos=<1288.000000, 183.000000, 7684.000000>) for a price of 10.
+00:05:00.730 [Market] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) has bought kirza_boots x1 (f4aec5d0) from the trader "Clothing (Denis [#STR_EXPANSION_MARKET_TRADER_CLOTHING])" in market zone "ServerMarker_Trader_Topolin" (pos=<1288.000000, 183.000000, 7684.000000>) for a price of 10.
+00:05:41.552 [Market] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) has bought hippack_black x1 (f4a36a30) from the trader "Clothing_Accessories (Maria [#STR_EXPANSION_MARKET_TRADER_CLOTHING_ACCESSORIES])" in market zone "ServerMarker_Trader_Topolin" (pos=<1288.000000, 183.000000, 7684.000000>) for a price of 300.
+00:06:40.644 [Market] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) has bought shemagh_bandit_black x1 (f759c410) from the trader "Clothing (Denis [#STR_EXPANSION_MARKET_TRADER_CLOTHING])" in market zone "ServerMarker_Trader_Topolin" (pos=<1288.000000, 183.000000, 7684.000000>) for a price of 10.
+00:07:31.834 [Market] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) has sold ttc_leeenfield x1 (6eb8f7a0) at the trader "Weapons (Baty [#STR_EXPANSION_MARKET_TRADER_WEAPONS])" in market zone "ServerMarker_Trader_Topolin" (pos=<1288.000000, 183.000000, 7684.000000>) and got 11250.
+00:08:07.003 [Market] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) has sold paragon_yeezys_350_cream x1 (74f75bf0) at the trader "paragon (Hassan [Paragon Trader])" in market zone "ServerMarker_Trader_Topolin" (pos=<1288.000000, 183.000000, 7684.000000>) and got 5.
+00:08:14.345 [Market] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) has sold drybag_blue x1 (781bd880) at the trader "Clothing_Accessories (Maria [#STR_EXPANSION_MARKET_TRADER_CLOTHING_ACCESSORIES])" in market zone "ServerMarker_Trader_Topolin" (pos=<1288.000000, 183.000000, 7684.000000>) and got 2030.
+00:08:46.692 [Market] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) has sold mosin9130 x1 (6eb77cd0) at the trader "Weapons (Baty [#STR_EXPANSION_MARKET_TRADER_WEAPONS])" in market zone "ServerMarker_Trader_Topolin" (pos=<1288.000000, 183.000000, 7684.000000>) and got 615.
+00:09:15.111 [Market] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) has sold ammo_flare x1 (77d0fd90) at the trader "Weapons (Baty [#STR_EXPANSION_MARKET_TRADER_WEAPONS])" in market zone "ServerMarker_Trader_Topolin" (pos=<1288.000000, 183.000000, 7684.000000>) and got 45.
+00:09:30.610 [Market] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) has bought canteen x1 (f0beb3b0) from the trader "Consumables (Quinn [#STR_EXPANSION_MARKET_TRADER_CONSUMABLES])" in market zone "ServerMarker_Trader_Topolin" (pos=<1288.000000, 183.000000, 7684.000000>) for a price of 725.
+00:10:04.706 [Market] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) has bought tacticalbaconcan x3 (f9a34010) from the trader "Consumables (Quinn [#STR_EXPANSION_MARKET_TRADER_CONSUMABLES])" in market zone "ServerMarker_Trader_Topolin" (pos=<1288.000000, 183.000000, 7684.000000>) for a price of 3723.
+00:10:38.215 [Market] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) has bought huntingknife x1 (3725ff30) from the trader "Weapons (Baty [#STR_EXPANSION_MARKET_TRADER_WEAPONS])" in market zone "ServerMarker_Trader_Topolin" (pos=<1288.000000, 183.000000, 7684.000000>) for a price of 855.
+00:12:38.220 [VehicleDeleted] OffroadHatchback (id=CE97F1EB4249A85B9404CBB2386EE642 pos=<0, 0.75, 0.04>)
+00:12:38.227 [Market] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) has bought offroadhatchback x1 (fc6f7c50, HeadlightH7<fa38b570>, HeadlightH7<fa38b570>, HatchbackDoors_CoDriver<fa386480>, HatchbackDoors_Driver<fa388730>, HatchbackTrunk<fa3892c0>, HatchbackHood<fa3858f0>, SparkPlug<fa382ab0>, CarRadiator<fa3841d0>, CarBattery<fa37e550>, HatchbackWheel<f0bff960>, HatchbackWheel<f0bff960>, HatchbackWheel<f0bff960>, HatchbackWheel<f0bff960>, HatchbackWheel<f0bff960>) from the trader "Vehicle (Frida [#STR_EXPANSION_MARKET_TRADER_VEHICLES])" in market zone "ServerMarker_Trader_Topolin" (pos=<1288.000000, 183.000000, 7684.000000>) for a price of 27563.
+00:12:53.896 [Market] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) has bought sparkplug x1 (fa383640) from the trader "Vehicle_Parts (Naomi [#STR_EXPANSION_MARKET_TRADER_VEHICLE_PARTS])" in market zone "ServerMarker_Trader_Topolin" (pos=<1288.000000, 183.000000, 7684.000000>) for a price of 610.
+00:13:09.515 [VehicleEnter] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) entered vehicle Ada 4x4 (id=6E76B35FE346D2F052FF5C8066F0C5FE pos=<1257.12, 183.15, 7708.03>) as driver
+00:13:27.150 [VehicleEngine] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) started vehicle Ada 4x4 (id=6E76B35FE346D2F052FF5C8066F0C5FE pos=<1257.12, 183.15, 7708.03>)
+00:13:58.658 [Safezone] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4= pos=<1415.14, 199.04, 7891.36>) left the safezone
+00:14:14.979 [Safezone] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4= pos=<1388.48, 195.65, 7850.2>) entered the safezone
+00:15:05.068 [Safezone] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4= pos=<1515.08, 183.85, 7438.76>) left the safezone
+00:17:16.017 [AI Patrol 00019] Loaded 1 persistent Radacz North (Shamans) bots at <1695.253784, 183.080368, 7426.862305>
+00:17:16.017 [AI Patrol 00019] Global patrol count: 5
+00:17:16.017 [AI Patrol 00019] Global Expansion AI count: 5 alive, 0 deceased
+00:17:16.018 [AI Patrol 00019] Survivor category patrol count: 5
+00:19:23.749 [VehicleEngine] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) stopped vehicle Ada 4x4 (id=6E76B35FE346D2F052FF5C8066F0C5FE pos=<2477.87, 394.51, 5641.18>)
+00:19:26.520 [VehicleLeave] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) left vehicle Ada 4x4 (id=6E76B35FE346D2F052FF5C8066F0C5FE pos=<2477.87, 394.51, 5641.18>)
+00:21:29.212 [VehicleEnter] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) entered vehicle Ada 4x4 (id=6E76B35FE346D2F052FF5C8066F0C5FE pos=<2477.87, 394.51, 5641.18>) as driver
+00:21:31.474 [VehicleEngine] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) started vehicle Ada 4x4 (id=6E76B35FE346D2F052FF5C8066F0C5FE pos=<2477.87, 394.51, 5641.18>)
+00:23:58.474 [VehicleEngine] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) stopped vehicle Ada 4x4 (id=6E76B35FE346D2F052FF5C8066F0C5FE pos=<2520.15, 395.22, 5521.53>)
+00:24:00.714 [VehicleLeave] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) left vehicle Ada 4x4 (id=6E76B35FE346D2F052FF5C8066F0C5FE pos=<2520.15, 395.22, 5521.53>)
+00:27:05.517 [VehicleEnter] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) entered vehicle Ada 4x4 (id=6E76B35FE346D2F052FF5C8066F0C5FE pos=<2520.15, 395.22, 5521.53>) as driver
+00:27:08.299 [VehicleEngine] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) started vehicle Ada 4x4 (id=6E76B35FE346D2F052FF5C8066F0C5FE pos=<2520.15, 395.22, 5521.53>)
+00:29:33.013 [VehicleEngine] Player "NULL" (id=NULL) stopped vehicle Ada 4x4 (id=6E76B35FE346D2F052FF5C8066F0C5FE pos=<3290.84, 404.41, 5058.92>)
+00:29:33.156 [VehicleLeave] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) left vehicle Ada 4x4 (id=6E76B35FE346D2F052FF5C8066F0C5FE pos=<3290.84, 404.41, 5058.92>)
+00:29:43.460 [VehicleEnter] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) entered vehicle Ada 4x4 (id=6E76B35FE346D2F052FF5C8066F0C5FE pos=<3290.84, 404.41, 5058.92>) as driver
+00:29:52.549 [VehicleEngine] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) started vehicle Ada 4x4 (id=6E76B35FE346D2F052FF5C8066F0C5FE pos=<3290.84, 404.41, 5058.92>)
+00:30:40.699 [VehicleEngine] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) stopped vehicle Ada 4x4 (id=6E76B35FE346D2F052FF5C8066F0C5FE pos=<3344.33, 404.39, 5055.94>)
+00:30:45.182 [VehicleLeave] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) left vehicle Ada 4x4 (id=6E76B35FE346D2F052FF5C8066F0C5FE pos=<3344.33, 404.39, 5055.94>)
+00:30:58.381 [VehicleEnter] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) entered vehicle Ada 4x4 (id=6E76B35FE346D2F052FF5C8066F0C5FE pos=<3344.33, 404.39, 5055.94>) as driver
+00:31:04.224 [VehicleEngine] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) started vehicle Ada 4x4 (id=6E76B35FE346D2F052FF5C8066F0C5FE pos=<3344.33, 404.39, 5055.94>)
+00:31:43.249 [VehicleEngine] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) stopped vehicle Ada 4x4 (id=6E76B35FE346D2F052FF5C8066F0C5FE pos=<3350.14, 404.39, 5054.31>)
+00:31:47.050 [VehicleLeave] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) left vehicle Ada 4x4 (id=6E76B35FE346D2F052FF5C8066F0C5FE pos=<3350.14, 404.39, 5054.31>)
+00:33:16.479 [VehicleEnter] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) entered vehicle Ada 4x4 (id=6E76B35FE346D2F052FF5C8066F0C5FE pos=<3350.14, 404.39, 5054.31>) as driver
+00:33:19.224 [VehicleEngine] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) started vehicle Ada 4x4 (id=6E76B35FE346D2F052FF5C8066F0C5FE pos=<3350.14, 404.39, 5054.31>)
+00:34:02.913 [VehicleEngine] Player "NULL" (id=NULL) stopped vehicle Ada 4x4 (id=6E76B35FE346D2F052FF5C8066F0C5FE pos=<3239.92, 405, 5020.72>)
+00:34:03.051 [VehicleLeave] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) left vehicle Ada 4x4 (id=6E76B35FE346D2F052FF5C8066F0C5FE pos=<3239.92, 405, 5020.72>)
+00:36:08.151 [VehicleEnter] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) entered vehicle Ada 4x4 (id=6E76B35FE346D2F052FF5C8066F0C5FE pos=<3239.92, 405, 5020.72>) as driver
+00:36:10.624 [VehicleEngine] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) started vehicle Ada 4x4 (id=6E76B35FE346D2F052FF5C8066F0C5FE pos=<3239.92, 405, 5020.72>)
+00:36:55.117 [VehicleEngine] Player "NULL" (id=NULL) stopped vehicle Ada 4x4 (id=6E76B35FE346D2F052FF5C8066F0C5FE pos=<3330.99, 391.38, 4494.25>)
+00:36:55.285 [VehicleLeave] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) left vehicle Ada 4x4 (id=6E76B35FE346D2F052FF5C8066F0C5FE pos=<3330.99, 391.38, 4494.25>)
+00:37:06.218 [VehicleEnter] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) entered vehicle Ada 4x4 (id=6E76B35FE346D2F052FF5C8066F0C5FE pos=<3330.99, 391.38, 4494.25>) as driver
+00:37:08.374 [VehicleEngine] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) started vehicle Ada 4x4 (id=6E76B35FE346D2F052FF5C8066F0C5FE pos=<3330.99, 391.38, 4494.25>)
+00:38:27.859 [Safezone] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4= pos=<3200.79, 432.72, 3060.01>) entered the safezone
+00:38:46.008 [Safezone] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4= pos=<3091.02, 446.86, 2684.21>) left the safezone
+00:43:02.274 [VehicleEngine] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) stopped vehicle Ada 4x4 (id=6E76B35FE346D2F052FF5C8066F0C5FE pos=<3330.37, 492.66, 2225.99>)
+00:43:04.287 [VehicleLeave] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) left vehicle Ada 4x4 (id=6E76B35FE346D2F052FF5C8066F0C5FE pos=<3330.37, 492.66, 2225.99>)
+00:43:42.149 [VehicleEnter] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) entered vehicle Harley Davidson FayBoy - Black (id=7596D3F4B449B06A89206BADE070F0FB pos=<3340.65, 490.79, 2238.74>) as driver
+00:43:45.884 [VehicleLeave] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) left vehicle Harley Davidson FayBoy - Black (id=7596D3F4B449B06A89206BADE070F0FB pos=<3340.65, 490.79, 2238.74>)
+00:43:54.884 [VehicleEnter] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) entered vehicle Ada 4x4 (id=6E76B35FE346D2F052FF5C8066F0C5FE pos=<3330.37, 492.66, 2225.99>) as driver
+00:44:00.074 [VehicleEngine] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) started vehicle Ada 4x4 (id=6E76B35FE346D2F052FF5C8066F0C5FE pos=<3330.37, 492.66, 2225.99>)
+00:44:33.534 [Killfeed] AI Oliver (Sitnik North-West) got killed by AI Jose (Radacz) with CR-527 from a distance of 5 m.
+00:44:37.929 [AI Patrol 00016] Sitnik North-West (East) bots were wiped out (spawn position <6620.612793, 175.505157, 10900.405273>, 1/1 deceased)
+00:44:37.929 [AI Patrol 00016] Global patrol count: 4
+00:44:37.930 [AI Patrol 00016] Global Expansion AI count: 4 alive, 1 deceased
+00:44:37.930 [AI Patrol 00016] Survivor category patrol count: 4
+00:45:30.924 [VehicleEngine] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) stopped vehicle Ada 4x4 (id=6E76B35FE346D2F052FF5C8066F0C5FE pos=<3306.28, 487.19, 2033.39>)
+00:45:44.124 [VehicleEngine] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) started vehicle Ada 4x4 (id=6E76B35FE346D2F052FF5C8066F0C5FE pos=<3306.28, 487.19, 2033.39>)
+00:46:05.949 [VehicleEngine] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) stopped vehicle Ada 4x4 (id=6E76B35FE346D2F052FF5C8066F0C5FE pos=<3305.89, 487.21, 2038.2>)
+00:46:10.315 [VehicleLeave] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) left vehicle Ada 4x4 (id=6E76B35FE346D2F052FF5C8066F0C5FE pos=<3305.89, 487.21, 2038.2>)
+00:49:56.129 [VehicleDeleted] OffroadHatchback (id=6E76B35FE346D2F052FF5C8066F0C5FE pos=<3305.89, 487.21, 2038.2>)

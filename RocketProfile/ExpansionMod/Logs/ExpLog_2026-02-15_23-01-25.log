@@ -1,0 +1,37 @@
+23:02:12.104 [AI Patrol 00011] Loaded 1 persistent Sitnik North-West (Infected) bots at <11700.609375, 292.740295, 12010.504883>
+23:02:12.105 [AI Patrol 00011] Global patrol count: 1
+23:02:12.105 [AI Patrol 00011] Global Expansion AI count: 1 alive, 0 deceased
+23:02:12.105 [AI Patrol 00011] Survivor category patrol count: 1
+23:02:12.154 [AI Patrol 00010] Loaded 1 persistent Sitnik South-East (Mercenaries) bots at <11694.594727, 173.128082, 10560.425781>
+23:02:12.154 [AI Patrol 00010] Global patrol count: 2
+23:02:12.154 [AI Patrol 00010] Global Expansion AI count: 2 alive, 0 deceased
+23:02:12.154 [AI Patrol 00010] Survivor category patrol count: 2
+23:02:12.216 [AI Patrol 00012] Loaded 1 persistent Kolembrody South-West (Shamans) bots at <10973.935547, 183.970825, 10478.263672>
+23:02:12.216 [AI Patrol 00012] Global patrol count: 3
+23:02:12.217 [AI Patrol 00012] Global Expansion AI count: 3 alive, 0 deceased
+23:02:12.217 [AI Patrol 00012] Survivor category patrol count: 3
+23:03:17.643 [VehicleEnter] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) entered vehicle BLACKOUTS SCORPION EASY RIDER (id=736C7A4E9047F10F72614380FDB147AE pos=<3654.29, 238.88, 6392.99>) as driver
+23:03:20.597 [VehicleEngine] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) started vehicle BLACKOUTS SCORPION EASY RIDER (id=736C7A4E9047F10F72614380FDB147AE pos=<3654.29, 238.88, 6392.99>)
+23:03:25.013 [VehicleLeave] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) left vehicle BLACKOUTS SCORPION EASY RIDER (id=736C7A4E9047F10F72614380FDB147AE pos=<3653.82, 238.87, 6393.05>)
+23:03:51.109 [VehicleAttachments] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) detached SCORPION LOCKING CAP (type=vg7_scorpion_L_Door) from vehicle BLACKOUTS SCORPION EASY RIDER (id=736C7A4E9047F10F72614380FDB147AE pos=<3653.82, 238.87, 6393.05>)
+23:04:00.409 [VehicleEnter] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) entered vehicle BLACKOUTS SCORPION EASY RIDER (id=736C7A4E9047F10F72614380FDB147AE pos=<3653.82, 238.87, 6393.05>) as driver
+23:04:03.547 [VehicleEngine] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) stopped vehicle BLACKOUTS SCORPION EASY RIDER (id=736C7A4E9047F10F72614380FDB147AE pos=<3653.57, 238.86, 6393.09>)
+23:04:05.714 [VehicleLeave] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) left vehicle BLACKOUTS SCORPION EASY RIDER (id=736C7A4E9047F10F72614380FDB147AE pos=<3653.57, 238.86, 6393.09>)
+23:05:40.844 [VehicleEnter] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) entered vehicle Harley Davidson FayBoy - Orange (id=38EDBF1D1343EC54848F229082358099 pos=<3659.64, 238.77, 6394.11>) as driver
+23:05:42.472 [VehicleEngine] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) started vehicle Harley Davidson FayBoy - Orange (id=38EDBF1D1343EC54848F229082358099 pos=<3659.64, 238.77, 6393.18>)
+23:06:38.208 [VehicleEngine] Player "NULL" (id=NULL) stopped vehicle Harley Davidson FayBoy - Orange (id=38EDBF1D1343EC54848F229082358099 pos=<4082.23, 242.13, 6237.87>)
+23:06:38.243 [VehicleLeave] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) left vehicle Harley Davidson FayBoy - Orange (id=38EDBF1D1343EC54848F229082358099 pos=<4082.23, 242.13, 6237.87>)
+23:07:16.509 [VehicleEnter] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) entered vehicle Harley Davidson FayBoy - Orange (id=38EDBF1D1343EC54848F229082358099 pos=<4082.22, 242.13, 6237.9>) as driver
+23:07:19.897 [VehicleEngine] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) started vehicle Harley Davidson FayBoy - Orange (id=38EDBF1D1343EC54848F229082358099 pos=<4082.17, 242.12, 6237.96>)
+23:07:36.445 [VehicleEngine] Player "NULL" (id=NULL) stopped vehicle Harley Davidson FayBoy - Orange (id=38EDBF1D1343EC54848F229082358099 pos=<4100.04, 245.55, 6167.91>)
+23:07:36.478 [VehicleLeave] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) left vehicle Harley Davidson FayBoy - Orange (id=38EDBF1D1343EC54848F229082358099 pos=<4100.04, 245.55, 6167.81>)
+23:08:48.748 [VehicleEnter] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) entered vehicle BLACKOUTS SCORPION ACE OF SPADES (id=89CCFFE8F548B00601910794C9BA0C9A pos=<4098.19, 245.75, 6160.54>) as driver
+23:08:50.297 [VehicleEngine] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) started vehicle BLACKOUTS SCORPION ACE OF SPADES (id=89CCFFE8F548B00601910794C9BA0C9A pos=<4098.19, 245.75, 6160.54>)
+23:09:08.985 [VehicleDeleted] vg7_scorpion_easyrider (id=736C7A4E9047F10F72614380FDB147AE pos=<3653.57, 238.86, 6393.09>)
+23:09:40.295 [Killfeed] AI Baty (Sitnik South-East) got killed by AI Naomi (Sitnik North-West) with Deagle from a distance of 2 m.
+23:09:44.406 [AI Patrol 00010] Sitnik South-East (Mercenaries) bots were wiped out (spawn position <11694.594727, 173.128082, 10560.425781>, 1/1 deceased)
+23:09:44.406 [AI Patrol 00010] Global patrol count: 2
+23:09:44.406 [AI Patrol 00010] Global Expansion AI count: 2 alive, 1 deceased
+23:09:44.406 [AI Patrol 00010] Survivor category patrol count: 2
+23:10:23.072 [VehicleEngine] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) stopped vehicle BLACKOUTS SCORPION ACE OF SPADES (id=89CCFFE8F548B00601910794C9BA0C9A pos=<3487.52, 303.45, 5884.26>)
+23:10:25.477 [VehicleLeave] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) left vehicle BLACKOUTS SCORPION ACE OF SPADES (id=89CCFFE8F548B00601910794C9BA0C9A pos=<3487.52, 303.45, 5884.26>)

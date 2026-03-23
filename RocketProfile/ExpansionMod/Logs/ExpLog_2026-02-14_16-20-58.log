@@ -1,0 +1,63 @@
+16:22:34.613 [AI Patrol 00017] Spawning 1 Gliniska North-East (Guards) bots at <5289.757813, 177.007935, 9886.451172>
+16:22:34.730 [AI Patrol 00017] Global patrol count: 1
+16:22:34.730 [AI Patrol 00017] Global Expansion AI count: 1 alive, 0 deceased
+16:22:34.730 [AI Patrol 00017] Survivor category patrol count: 1
+16:22:34.731 [AI Patrol 00010] Spawning 1 Sobotka (Raiders) bots at <6396.009277, 202.414444, 10178.202148>
+16:22:34.748 [AI Patrol 00010] Global patrol count: 2
+16:22:34.748 [AI Patrol 00010] Global Expansion AI count: 2 alive, 0 deceased
+16:22:34.749 [AI Patrol 00010] Survivor category patrol count: 2
+16:22:34.749 [AI Patrol 00012] Spawning 1 Sitnik North-West (East) bots at <11288.900391, 176.648361, 9835.778320>
+16:22:34.769 [AI Patrol 00012] Global patrol count: 3
+16:22:34.769 [AI Patrol 00012] Global Expansion AI count: 3 alive, 0 deceased
+16:22:34.770 [AI Patrol 00012] Survivor category patrol count: 3
+16:22:34.770 [AI Patrol 00011] Spawning 1 Sitnik South-West (Infected) bots at <11621.383789, 184.529999, 9315.645508>
+16:22:34.784 [AI Patrol 00011] Global patrol count: 4
+16:22:34.785 [AI Patrol 00011] Global Expansion AI count: 4 alive, 0 deceased
+16:22:34.785 [AI Patrol 00011] Survivor category patrol count: 4
+16:22:34.785 [AI Patrol 00018] Spawning 1 Gliniska North (Infected) bots at <4984.470703, 198.961304, 10386.576172>
+16:22:34.804 [AI Patrol 00018] Global patrol count: 5
+16:22:34.804 [AI Patrol 00018] Global Expansion AI count: 5 alive, 0 deceased
+16:22:34.804 [AI Patrol 00018] Survivor category patrol count: 5
+16:22:34.804 [AI Patrol 00016] Spawning 1 Brena (Shamans) bots at <6278.830566, 185.401306, 11263.807617>
+16:22:34.819 [AI Patrol 00016] Global patrol count: 6
+16:22:34.820 [AI Patrol 00016] Global Expansion AI count: 6 alive, 0 deceased
+16:22:34.820 [AI Patrol 00016] Survivor category patrol count: 6
+16:22:34.820 [AI Patrol 00020] Spawning 1 Topolin West (East) bots at <1374.374878, 229.251694, 7116.393066>
+16:22:34.837 [AI Patrol 00020] Global patrol count: 7
+16:22:34.838 [AI Patrol 00020] Global Expansion AI count: 7 alive, 0 deceased
+16:22:34.838 [AI Patrol 00020] Survivor category patrol count: 7
+16:22:34.838 [AI Patrol 00013] Spawning 1 Grabin South-East (Guards) bots at <10908.912109, 181.853653, 10821.922852>
+16:22:34.852 [AI Patrol 00013] Global patrol count: 8
+16:22:34.852 [AI Patrol 00013] Global Expansion AI count: 8 alive, 0 deceased
+16:22:34.853 [AI Patrol 00013] Survivor category patrol count: 8
+16:22:34.853 [AI Patrol 00019] Spawning 1 Radacz North (Lunatics) bots at <4033.966064, 205.017136, 8265.712891>
+16:22:34.871 [AI Patrol 00019] Global patrol count: 9
+16:22:34.871 [AI Patrol 00019] Global Expansion AI count: 9 alive, 0 deceased
+16:22:34.871 [AI Patrol 00019] Survivor category patrol count: 9
+16:26:50.290 [Killfeed] AI Baty (Sitnik North-West) got killed by AI Kaito (Sitnik South-West) with Kolt 1911 from a distance of 4 m.
+16:26:52.174 [AI Patrol 00012] Sitnik North-West (East) bots were wiped out (spawn position <11288.900391, 176.648361, 9835.778320>, 1/1 deceased)
+16:26:52.174 [AI Patrol 00012] Global patrol count: 8
+16:26:52.175 [AI Patrol 00012] Global Expansion AI count: 8 alive, 1 deceased
+16:26:52.175 [AI Patrol 00012] Survivor category patrol count: 8
+16:32:27.886 [AI Patrol 00015] Spawning 1 Kolembrody East (Lunatics) bots at <8604.712891, 179.006699, 12051.362305>
+16:32:27.904 [AI Patrol 00015] Global patrol count: 9
+16:32:27.904 [AI Patrol 00015] Global Expansion AI count: 9 alive, 1 deceased
+16:32:27.904 [AI Patrol 00015] Survivor category patrol count: 9
+16:32:28.500 [AI Patrol 00014] Spawning 1 Kolembrody South-West (Guards) bots at <8391.484375, 178.439819, 12030.444336>
+16:32:28.516 [AI Patrol 00014] Global patrol count: 10
+16:32:28.516 [AI Patrol 00014] Global Expansion AI count: 10 alive, 1 deceased
+16:32:28.516 [AI Patrol 00014] Survivor category patrol count: 10
+16:38:32.732 [AI Object Patrol 00002] Spawning 1 West bots at <7842.468750, 254.756699, 6137.842285>
+16:38:32.752 [AI Object Patrol 00002] Global patrol count: 11
+16:38:32.753 [AI Object Patrol 00002] Global Expansion AI count: 11 alive, 1 deceased
+16:38:32.753 [AI Object Patrol 00002] ContaminatedArea category patrol count: 1
+16:38:32.753 [AI Object Patrol 00001] Spawning 1 West bots at <7711.306152, 242.664749, 5998.817871>
+16:38:32.771 [AI Object Patrol 00001] Global patrol count: 12
+16:38:32.772 [AI Object Patrol 00001] Global Expansion AI count: 12 alive, 1 deceased
+16:38:32.772 [AI Object Patrol 00001] ContaminatedArea category patrol count: 2
+16:40:06.665 [Killfeed] Survivor died from Chemical Poisoning.
+16:43:02.207 [AI Patrol 00012] Despawning 0 Sitnik North-West (East) bots (spawn position <10954.042969, 182.441559, 9522.310547>, 1/1 deceased)
+16:43:43.870 [AI Patrol 00012] Spawning 1 Sitnik North-West (West) bots at <10954.042969, 182.441559, 9522.310547>
+16:43:43.884 [AI Patrol 00012] Global patrol count: 13
+16:43:43.884 [AI Patrol 00012] Global Expansion AI count: 13 alive, 0 deceased
+16:43:43.884 [AI Patrol 00012] Survivor category patrol count: 11

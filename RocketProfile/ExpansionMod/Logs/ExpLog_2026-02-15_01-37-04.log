@@ -1,0 +1,33 @@
+01:37:57.372 [AI Object Patrol 00006] Spawning 3 West bots at <4421.410645, 233.607452, 10400.057617>
+01:37:57.483 [AI Object Patrol 00006] Global patrol count: 1
+01:37:57.483 [AI Object Patrol 00006] Global Expansion AI count: 1 alive, 0 deceased
+01:37:57.483 [AI Object Patrol 00006] ContaminatedArea category patrol count: 1
+01:37:57.484 [AI Patrol 00021] Spawning 1 Grabin (West) bots at <10484.527344, 184.542847, 11028.996094>
+01:37:57.498 [AI Patrol 00021] Global patrol count: 2
+01:37:57.499 [AI Patrol 00021] Global Expansion AI count: 2 alive, 0 deceased
+01:37:57.499 [AI Patrol 00021] Survivor category patrol count: 1
+01:37:57.499 [AI Patrol 00022] Spawning 1 Radacz North (Raiders) bots at <4033.966064, 205.017136, 8265.712891>
+01:37:57.510 [AI Patrol 00022] Global patrol count: 3
+01:37:57.510 [AI Patrol 00022] Global Expansion AI count: 3 alive, 0 deceased
+01:37:57.511 [AI Patrol 00022] Survivor category patrol count: 2
+01:37:57.511 [AI Patrol 00020] Spawning 1 Grabin South-East (Raiders) bots at <10563.343750, 185.992477, 10836.638672>
+01:37:57.524 [AI Patrol 00020] Global patrol count: 4
+01:37:57.524 [AI Patrol 00020] Global Expansion AI count: 4 alive, 0 deceased
+01:37:57.524 [AI Patrol 00020] Survivor category patrol count: 3
+01:37:57.525 [AI Patrol 00024] Spawning 1 Topolin West (Raiders) bots at <951.000732, 207.895889, 7229.882813>
+01:37:57.537 [AI Patrol 00024] Global patrol count: 5
+01:37:57.538 [AI Patrol 00024] Global Expansion AI count: 5 alive, 0 deceased
+01:37:57.538 [AI Patrol 00024] Survivor category patrol count: 4
+01:37:57.538 [AI Patrol 00018] Spawning 1 Sitnik South-West (Mercenaries) bots at <11088.555664, 183.501144, 9224.565430>
+01:37:57.552 [AI Patrol 00018] Global patrol count: 6
+01:37:57.553 [AI Patrol 00018] Global Expansion AI count: 6 alive, 0 deceased
+01:37:57.553 [AI Patrol 00018] Survivor category patrol count: 5
+01:37:57.553 [AI Patrol 00019] Spawning 1 Sitnik North-West (Guards) bots at <11288.900391, 176.648361, 9835.778320>
+01:37:57.569 [AI Patrol 00019] Global patrol count: 7
+01:37:57.570 [AI Patrol 00019] Global Expansion AI count: 7 alive, 0 deceased
+01:37:57.570 [AI Patrol 00019] Survivor category patrol count: 6
+01:37:57.570 [AI Patrol 00023] Spawning 1 Topolin (Civilian) bots at <2189.360840, 184.339813, 7677.215332>
+01:37:57.585 [AI Patrol 00023] Global patrol count: 8
+01:37:57.586 [AI Patrol 00023] Global Expansion AI count: 8 alive, 0 deceased
+01:37:57.586 [AI Patrol 00023] Survivor category patrol count: 7
+01:38:55.349 [Safezone] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4= pos=<1295.98, 184.48, 7667.91>) entered the safezone

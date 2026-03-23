@@ -1,0 +1,107 @@
+{
+    "m_Version": 12,
+    "DisplayName": "Eastern Bandits",
+    "Icon": "Fighting",
+    "Color": "E02323FF",
+    "IsExchange": 0,
+    "Head": [
+        "MilitaryBeret_ChDKZ",
+        "UsmcCap_Desert",
+        "BaseballCap_Blue"
+    ],
+    "Mask": [
+        "Balaclava3_Black",
+        "Shemag_moss"
+    ],
+    "Body": [
+        "RidersJacket_Black",
+        "TTSKOJacket",
+        "HikingJacket_Black"
+    ],
+    "Pants": [
+        "CargoPants_Black",
+        "TTSKOPants",
+        "Jeans_Black"
+    ],
+    "Back": [
+        "TortillaBag",
+        "MountainBag_Blue"
+    ],
+    "Vest": [
+        "HighCapacityVest_Black",
+        "PlateCarrierVest",
+        "SmershVest"
+    ],
+    "Gloves": [
+        "TacticalGloves_Beige",
+        "WorkingGloves_Brown"
+    ],
+    "Feet": [
+        "CombatBoots_Brown",
+        "AthleticShoes_Black"
+    ],
+    "Primary": [
+        "TTC_AKM",
+        "TTC_AK12",
+        "TTC_AKMod",
+        "TTC_AEK973",
+        "SNAFU_AK103A",
+        "SNAFU_AK12A",
+        "SNAFU_AK19",
+        "SNAFU_AK308",
+        "TTC_Mk47",
+        "TTC_AKMOD_AFG"
+    ],
+    "Secondary": [],
+    "Pistol": [
+        "TTC_P320",
+        "TTC_Deagle",
+        "TTC_Glock17",
+        "TTC_M9"
+    ],
+    "NVG": [
+        "NightVisionGoggles"
+    ],
+    "Headgear": [],
+    "Eyewear": [
+        "TacticalGoggles"
+    ],
+    "PrimaryAttachments": [
+        "TTC_AKMod_Suppressor",
+        "SNAFU_AK_Mount_Base",
+        "AD_OKP7",
+        "AD_Pilad",
+        "AD_PVS4",
+        "SNAFU_Kobra",
+        "SNAFU_AKAimpoint_ACO",
+        "SNAFU_AKEOTech_EXPS",
+        "SNAFU_PSO1Optic"
+    ],
+    "PistolAttachments": [
+        "TTC_PistolSuppressor",
+        "TTC_Pistol_Optic",
+        "TTC_Pistol_Light"
+    ],
+    "Magazines": [
+        "TTC_AK12_Mag",
+        "TTC_AK12_Mag",
+        "TTC_AK12_Mag"
+    ],
+    "Grenades": [
+        "RGD5Grenade"
+    ],
+    "Food": [
+        "CannedFood1",
+        "CannedFood2"
+    ],
+    "Drink": [
+        "Canteen"
+    ],
+    "Navigation": [
+        "Compass"
+    ],
+    "Medical": [
+        "BandageDressing",
+        "BandageDressing"
+    ]
+}

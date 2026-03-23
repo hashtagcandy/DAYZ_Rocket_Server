@@ -1,0 +1,82 @@
+{
+    "m_Version": 12,
+    "DisplayName": "Military Sniper",
+    "Icon": "Target",
+    "Color": "8A2BE2FF",
+    "IsExchange": 0,
+    "Head": [
+        "MilitaryBeret_Nato",
+        "BoonieHat_Olive"
+    ],
+    "Mask": [
+        "GhillieHood"
+    ],
+    "Body": [
+        "GhillieSuit_Woodland",
+        "GhillieSuit_Mossy"
+    ],
+    "Pants": [
+        "CargoPants_Black"
+    ],
+    "Back": [
+        "HuntingBag"
+    ],
+    "Vest": [
+        "PlateCarrierVest"
+    ],
+    "Gloves": [
+        "TacticalGloves_Green"
+    ],
+    "Feet": [
+        "CombatBoots_Green"
+    ],
+    "Primary": [
+        "GCGN_M82_Barret",
+        "SNAFU_AXM50_GUN",
+        "SNAFU_AS50_GUN",
+        "TTC_M82",
+        "TTC_AWM",
+        "GCGN_M200",
+        "SNAFU_M200B_BK",
+        "TTC_XM2010"
+    ],
+    "Secondary": [],
+    "Pistol": [
+        "TTC_Deagle",
+        "TTC_M9"
+    ],
+    "NVG": [
+        "NightVisionGoggles"
+    ],
+    "Headgear": [],
+    "Eyewear": [],
+    "PrimaryAttachments": [
+        "AD_LeupoldMk4",
+        "AD_NFATACR_1_8",
+        "SNAFU_Leupold_Mark8",
+        "SNAFU_Nightforce",
+        "SNAFU_50bmg_Suppressor_B",
+        "SNAFU_Bipod"
+    ],
+    "PistolAttachments": [],
+    "Magazines": [
+        "GCGN_M82_Mag",
+        "GCGN_M82_Mag",
+        "SNAFU_AWM_Mag"
+    ],
+    "Grenades": [],
+    "Food": [
+        "CannedFood1"
+    ],
+    "Drink": [
+        "Canteen"
+    ],
+    "Navigation": [
+        "GPS",
+        "RangeFinder"
+    ],
+    "Medical": [
+        "BandageDressing",
+        "Morphine"
+    ]
+}

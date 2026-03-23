@@ -1,0 +1,55 @@
+19:29:46.099 [Safezone] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4= pos=<1282.08, 182.91, 7683.15>) entered the safezone
+19:29:46.248 [AI Patrol 00015] Loaded 1 persistent Kolembrody East (East) bots at <8562.864258, 178.653824, 12053.183594>
+19:29:46.249 [AI Patrol 00015] Global patrol count: 1
+19:29:46.249 [AI Patrol 00015] Global Expansion AI count: 1 alive, 0 deceased
+19:29:46.250 [AI Patrol 00015] Survivor category patrol count: 1
+19:29:46.307 [AI Patrol 00012] Loaded 1 persistent Sitnik South-West (Civilian) bots at <11388.311523, 195.178772, 9575.774414>
+19:29:46.307 [AI Patrol 00012] Global patrol count: 2
+19:29:46.307 [AI Patrol 00012] Global Expansion AI count: 2 alive, 0 deceased
+19:29:46.308 [AI Patrol 00012] Survivor category patrol count: 2
+19:29:46.308 [AI Patrol 00016] Spawning 1 Radacz (Guards) bots at <3984.163330, 214.965485, 7781.235352>
+19:29:46.322 [AI Patrol 00016] Global patrol count: 3
+19:29:46.323 [AI Patrol 00016] Global Expansion AI count: 3 alive, 0 deceased
+19:29:46.323 [AI Patrol 00016] Survivor category patrol count: 3
+19:29:46.356 [AI Patrol 00014] Loaded 1 persistent Kolembrody South-West (Lunatics) bots at <8407.209961, 175.506500, 11757.472656>
+19:29:46.356 [AI Patrol 00014] Global patrol count: 4
+19:29:46.357 [AI Patrol 00014] Global Expansion AI count: 4 alive, 0 deceased
+19:29:46.357 [AI Patrol 00014] Survivor category patrol count: 4
+19:29:46.424 [AI Patrol 00013] Loaded 1 persistent Grabin (Mercenaries) bots at <9903.016602, 211.196259, 8381.988281>
+19:29:46.424 [AI Patrol 00013] Global patrol count: 5
+19:29:46.424 [AI Patrol 00013] Global Expansion AI count: 5 alive, 0 deceased
+19:29:46.424 [AI Patrol 00013] Survivor category patrol count: 5
+19:29:46.457 [AI Patrol 00017] Loaded 1 persistent Radacz North (Lunatics) bots at <3995.919922, 204.311539, 8130.308105>
+19:29:46.457 [AI Patrol 00017] Global patrol count: 6
+19:29:46.457 [AI Patrol 00017] Global Expansion AI count: 6 alive, 0 deceased
+19:29:46.457 [AI Patrol 00017] Survivor category patrol count: 6
+19:30:11.351 [VehicleEnter] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) entered vehicle Suzuki GSX-R750 - Red (id=AF6079490B460EBDD2F8D0850086F489 pos=<1276.93, 182.87, 7698.72>) as driver
+19:30:12.984 [VehicleEngine] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) started vehicle Suzuki GSX-R750 - Red (id=AF6079490B460EBDD2F8D0850086F489 pos=<1276.95, 182.87, 7698.72>)
+19:30:57.160 [VehicleEngine] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) stopped vehicle Suzuki GSX-R750 - Red (id=AF6079490B460EBDD2F8D0850086F489 pos=<1276.29, 182.68, 7663.21>)
+19:31:01.852 [VehicleLeave] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) left vehicle Suzuki GSX-R750 - Red (id=AF6079490B460EBDD2F8D0850086F489 pos=<1276.3, 182.68, 7663.2>)
+19:31:07.222 [VehicleEnter] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) entered vehicle Suzuki GSX-R750 - Red (id=AF6079490B460EBDD2F8D0850086F489 pos=<1276.3, 182.68, 7663.2>) as driver
+19:31:10.942 [VehicleLeave] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) left vehicle Suzuki GSX-R750 - Red (id=AF6079490B460EBDD2F8D0850086F489 pos=<1276.31, 182.68, 7663.18>)
+19:31:34.945 [Market] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) has bought headtorch_black x1 (c6bf1330, Battery9V<d8e6aeb0>) from the trader "Components (Indar [#STR_EXPANSION_MARKET_TRADER_COMPONENTS])" in market zone "ServerMarker_Trader_Topolin" (pos=<1288.000000, 183.000000, 7684.000000>) for a price of 1925.
+19:31:49.265 [Market] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) has sold headtorch_black x1 (c6bf1330, Battery9V<d8e6aeb0>) at the trader "Components (Indar [#STR_EXPANSION_MARKET_TRADER_COMPONENTS])" in market zone "ServerMarker_Trader_Topolin" (pos=<1288.000000, 183.000000, 7684.000000>) and got 1925.
+19:34:12.677 [Market] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) has bought canvas_backpack_black x1 (c019a330) from the trader "Clothing (Denis [#STR_EXPANSION_MARKET_TRADER_CLOTHING])" in market zone "ServerMarker_Trader_Topolin" (pos=<1288.000000, 183.000000, 7684.000000>) for a price of 10.
+19:34:38.009 [Market] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) has sold coyotebag_brown x1 (c36db060) at the trader "Clothing_Accessories (Maria [#STR_EXPANSION_MARKET_TRADER_CLOTHING_ACCESSORIES])" in market zone "ServerMarker_Trader_Topolin" (pos=<1288.000000, 183.000000, 7684.000000>) and got 5865.
+19:34:56.892 [Market] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) has bought expansionspraycanmh6blueline x1 (e09d09c0) from the trader "Spraycans (Guo [#STR_EXPANSION_MARKET_TRADER_SPRAYCANS])" in market zone "ServerMarker_Trader_Topolin" (pos=<1288.000000, 183.000000, 7684.000000>) for a price of 100.
+19:36:40.846 [Market] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) has bought snafu_pmag556_black x1 (c01974f0, ammo_556x45 x30) from the trader "Weapons (Baty [#STR_EXPANSION_MARKET_TRADER_WEAPONS])" in market zone "ServerMarker_Trader_Topolin" (pos=<1288.000000, 183.000000, 7684.000000>) for a price of 9620.
+19:37:55.720 [VehicleEnter] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) entered vehicle Suzuki GSX-R750 - Red (id=AF6079490B460EBDD2F8D0850086F489 pos=<1276.32, 182.68, 7663.18>) as driver
+19:37:57.108 [VehicleEngine] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) started vehicle Suzuki GSX-R750 - Red (id=AF6079490B460EBDD2F8D0850086F489 pos=<1276.32, 182.68, 7663.18>)
+19:38:37.940 [VehicleDeleted] OffroadHatchback (id=AD5F198D4D42C907849088B0D5D75F3B pos=<1262.06, 183.31, 7712.62>)
+19:38:47.409 [VehicleEngine] Player "NULL" (id=NULL) stopped vehicle Suzuki GSX-R750 - Red (id=AF6079490B460EBDD2F8D0850086F489 pos=<1276.15, 183.06, 7710.67>)
+19:38:47.446 [VehicleLeave] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) left vehicle Suzuki GSX-R750 - Red (id=AF6079490B460EBDD2F8D0850086F489 pos=<1276.15, 183.06, 7710.67>)
+19:39:12.081 [VehicleEnter] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) entered vehicle Suzuki GSX-R750 - Red (id=AF6079490B460EBDD2F8D0850086F489 pos=<1276.15, 183.06, 7710.67>) as driver
+19:39:13.333 [VehicleEngine] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) started vehicle Suzuki GSX-R750 - Red (id=AF6079490B460EBDD2F8D0850086F489 pos=<1276.14, 183.06, 7710.67>)
+19:39:43.015 [Safezone] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4= pos=<943.22, 203.31, 7985.32>) left the safezone
+19:41:00.912 [VehicleEngine] Player "NULL" (id=NULL) stopped vehicle Suzuki GSX-R750 - Red (id=AF6079490B460EBDD2F8D0850086F489 pos=<-23.31, 234.92, 8944.21>)
+19:41:00.949 [VehicleLeave] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) left vehicle Suzuki GSX-R750 - Red (id=AF6079490B460EBDD2F8D0850086F489 pos=<-23.31, 234.92, 8944.21>)
+19:42:03.408 [VehicleEnter] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) entered vehicle Suzuki GSX-R750 - Red (id=AF6079490B460EBDD2F8D0850086F489 pos=<-23.36, 234.93, 8944.22>) as driver
+19:42:04.108 [VehicleEngine] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) started vehicle Suzuki GSX-R750 - Red (id=AF6079490B460EBDD2F8D0850086F489 pos=<-23.36, 234.93, 8944.22>)
+19:42:10.979 [VehicleEngine] Player "NULL" (id=NULL) stopped vehicle Suzuki GSX-R750 - Red (id=AF6079490B460EBDD2F8D0850086F489 pos=<-23.36, 234.93, 8944.22>)
+19:42:11.008 [VehicleLeave] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) left vehicle Suzuki GSX-R750 - Red (id=AF6079490B460EBDD2F8D0850086F489 pos=<-23.36, 234.93, 8944.22>)
+19:42:24.543 [VehicleEnter] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) entered vehicle Suzuki GSX-R750 - Red (id=AF6079490B460EBDD2F8D0850086F489 pos=<-23.37, 234.92, 8944.25>) as driver
+19:42:25.383 [VehicleEngine] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) started vehicle Suzuki GSX-R750 - Red (id=AF6079490B460EBDD2F8D0850086F489 pos=<-23.37, 234.92, 8944.25>)
+19:42:32.376 [VehicleEngine] Player "NULL" (id=NULL) stopped vehicle Suzuki GSX-R750 - Red (id=AF6079490B460EBDD2F8D0850086F489 pos=<-23.36, 234.92, 8944.24>)
+19:42:32.414 [VehicleLeave] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) left vehicle Suzuki GSX-R750 - Red (id=AF6079490B460EBDD2F8D0850086F489 pos=<-23.36, 234.92, 8944.24>)

@@ -1,0 +1,84 @@
+19:52:30.869 [AI Patrol 00015] Loaded 1 persistent Grabin (Mercenaries) bots at <8349.490234, 294.343262, 7663.414551>
+19:52:30.869 [AI Patrol 00015] Global patrol count: 1
+19:52:30.870 [AI Patrol 00015] Global Expansion AI count: 1 alive, 0 deceased
+19:52:30.870 [AI Patrol 00015] Survivor category patrol count: 1
+19:52:30.894 [AI Patrol 00016] Loaded 1 persistent Kolembrody East (East) bots at <9400.500000, 191.155014, 11015.901367>
+19:52:30.894 [AI Patrol 00016] Global patrol count: 2
+19:52:30.895 [AI Patrol 00016] Global Expansion AI count: 2 alive, 0 deceased
+19:52:30.895 [AI Patrol 00016] Survivor category patrol count: 2
+19:52:30.927 [AI Patrol 00011] Loaded 1 persistent Sobotka (Mercenaries) bots at <6367.654785, 195.935333, 10274.033203>
+19:52:30.927 [AI Patrol 00011] Global patrol count: 3
+19:52:30.927 [AI Patrol 00011] Global Expansion AI count: 3 alive, 0 deceased
+19:52:30.928 [AI Patrol 00011] Survivor category patrol count: 3
+19:52:30.928 [AI Patrol 00017] Spawning 1 Gliniska North-East (Infected) bots at <5269.916992, 190.235855, 10449.580078>
+19:52:30.939 [AI Patrol 00017] Global patrol count: 4
+19:52:30.940 [AI Patrol 00017] Global Expansion AI count: 4 alive, 0 deceased
+19:52:30.940 [AI Patrol 00017] Survivor category patrol count: 4
+19:52:30.988 [AI Patrol 00014] Loaded 1 persistent Sitnik North-West (West) bots at <11363.244141, 182.265015, 9466.160156>
+19:52:30.988 [AI Patrol 00014] Global patrol count: 5
+19:52:30.989 [AI Patrol 00014] Global Expansion AI count: 5 alive, 0 deceased
+19:52:30.989 [AI Patrol 00014] Survivor category patrol count: 5
+19:52:30.989 [AI Patrol 00013] Spawning 1 Sitnik South-East (Infected) bots at <11745.474609, 200.531631, 9440.917969>
+19:52:31.001 [AI Patrol 00013] Global patrol count: 6
+19:52:31.002 [AI Patrol 00013] Global Expansion AI count: 6 alive, 0 deceased
+19:52:31.002 [AI Patrol 00013] Survivor category patrol count: 6
+19:52:31.002 [AI Patrol 00018] Spawning 1 Gliniska North (Shamans) bots at <4984.470703, 198.961304, 10386.576172>
+19:52:31.008 [AI Patrol 00018] Global patrol count: 7
+19:52:31.008 [AI Patrol 00018] Global Expansion AI count: 7 alive, 0 deceased
+19:52:31.008 [AI Patrol 00018] Survivor category patrol count: 7
+19:52:31.028 [AI Patrol 00012] Loaded 1 persistent Sitnik South-West (Civilian) bots at <11388.560547, 195.178772, 9575.937500>
+19:52:31.028 [AI Patrol 00012] Global patrol count: 8
+19:52:31.028 [AI Patrol 00012] Global Expansion AI count: 8 alive, 0 deceased
+19:52:31.029 [AI Patrol 00012] Survivor category patrol count: 8
+19:54:19.340 [VehicleEnter] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) entered vehicle Suzuki GSX-R750 - MBM (id=2FD55F831C4920CCF94C1BB495D908E8 pos=<125.47, 236.29, 8787.82>) as driver
+19:54:20.500 [VehicleEngine] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) started vehicle Suzuki GSX-R750 - MBM (id=2FD55F831C4920CCF94C1BB495D908E8 pos=<125.47, 236.29, 8787.82>)
+20:03:17.699 [VehicleEngine] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) stopped vehicle Suzuki GSX-R750 - MBM (id=2FD55F831C4920CCF94C1BB495D908E8 pos=<2225.93, 283.09, 10706.8>)
+20:03:20.141 [VehicleLeave] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) left vehicle Suzuki GSX-R750 - MBM (id=2FD55F831C4920CCF94C1BB495D908E8 pos=<2225.93, 283.09, 10706.8>)
+20:03:56.705 [VehicleEnter] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) entered vehicle Suzuki GSX-R750 - MBM (id=2FD55F831C4920CCF94C1BB495D908E8 pos=<2225.93, 283.09, 10706.8>) as driver
+20:03:57.799 [VehicleEngine] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) started vehicle Suzuki GSX-R750 - MBM (id=2FD55F831C4920CCF94C1BB495D908E8 pos=<2225.93, 283.09, 10706.8>)
+20:04:24.807 [VehicleEngine] Player "NULL" (id=NULL) stopped vehicle Suzuki GSX-R750 - MBM (id=2FD55F831C4920CCF94C1BB495D908E8 pos=<2215.83, 296.81, 10891>)
+20:04:24.839 [VehicleLeave] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) left vehicle Suzuki GSX-R750 - MBM (id=2FD55F831C4920CCF94C1BB495D908E8 pos=<2215.83, 296.81, 10891>)
+20:05:50.034 [VehicleEnter] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) entered vehicle Suzuki GSX-R750 - MBM (id=2FD55F831C4920CCF94C1BB495D908E8 pos=<2215.83, 296.81, 10891>) as driver
+20:05:50.699 [VehicleEngine] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) started vehicle Suzuki GSX-R750 - MBM (id=2FD55F831C4920CCF94C1BB495D908E8 pos=<2215.83, 296.81, 10891>)
+20:08:07.750 [VehicleEngine] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) stopped vehicle Suzuki GSX-R750 - MBM (id=2FD55F831C4920CCF94C1BB495D908E8 pos=<2056.42, 300.31, 11284.5>)
+20:08:11.100 [VehicleLeave] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) left vehicle Suzuki GSX-R750 - MBM (id=2FD55F831C4920CCF94C1BB495D908E8 pos=<2056.42, 300.31, 11284.5>)
+20:09:03.873 [VehicleEnter] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) entered vehicle Suzuki GSX-R750 - MBM (id=2FD55F831C4920CCF94C1BB495D908E8 pos=<2056.42, 300.31, 11284.5>) as driver
+20:09:04.449 [VehicleEngine] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) started vehicle Suzuki GSX-R750 - MBM (id=2FD55F831C4920CCF94C1BB495D908E8 pos=<2056.42, 300.31, 11284.5>)
+20:09:41.624 [VehicleEngine] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) stopped vehicle Suzuki GSX-R750 - MBM (id=2FD55F831C4920CCF94C1BB495D908E8 pos=<2061.82, 287.6, 11147.9>)
+20:09:45.176 [VehicleLeave] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) left vehicle Suzuki GSX-R750 - MBM (id=2FD55F831C4920CCF94C1BB495D908E8 pos=<2061.81, 287.6, 11147.9>)
+20:12:48.516 [Killfeed] AI Helga (Sobotka) got killed by AI Gabi (Gliniska North) with P1 from a distance of 2 m.
+20:12:49.423 [AI Patrol 00011] Sobotka (Mercenaries) bots were wiped out (spawn position <6367.654785, 195.935333, 10274.033203>, 1/1 deceased)
+20:12:49.423 [AI Patrol 00011] Global patrol count: 7
+20:12:49.423 [AI Patrol 00011] Global Expansion AI count: 7 alive, 1 deceased
+20:12:49.424 [AI Patrol 00011] Survivor category patrol count: 7
+20:14:19.969 [VehicleEnter] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) entered vehicle Suzuki GSX-R750 - MBM (id=2FD55F831C4920CCF94C1BB495D908E8 pos=<2061.81, 287.6, 11147.9>) as driver
+20:14:21.200 [VehicleEngine] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) started vehicle Suzuki GSX-R750 - MBM (id=2FD55F831C4920CCF94C1BB495D908E8 pos=<2061.81, 287.6, 11147.9>)
+20:14:49.142 [VehicleEngine] Player "NULL" (id=NULL) stopped vehicle Suzuki GSX-R750 - MBM (id=2FD55F831C4920CCF94C1BB495D908E8 pos=<2095.89, 280.95, 11030.4>)
+20:14:49.171 [VehicleLeave] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) left vehicle Suzuki GSX-R750 - MBM (id=2FD55F831C4920CCF94C1BB495D908E8 pos=<2095.89, 280.95, 11030.4>)
+20:15:00.202 [VehicleEnter] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) entered vehicle Suzuki GSX-R750 - MBM (id=2FD55F831C4920CCF94C1BB495D908E8 pos=<2095.88, 280.95, 11030.4>) as driver
+20:15:02.924 [VehicleEngine] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) started vehicle Suzuki GSX-R750 - MBM (id=2FD55F831C4920CCF94C1BB495D908E8 pos=<2095.88, 280.95, 11030.4>)
+20:15:17.124 [VehicleEngine] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) stopped vehicle Suzuki GSX-R750 - MBM (id=2FD55F831C4920CCF94C1BB495D908E8 pos=<2125.42, 280.4, 10918>)
+20:15:19.573 [VehicleLeave] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) left vehicle Suzuki GSX-R750 - MBM (id=2FD55F831C4920CCF94C1BB495D908E8 pos=<2125.41, 280.4, 10918>)
+20:16:19.005 [Killfeed] AI Gabi (Kolembrody East) got killed by AI Guo (Sitnik South-East) with BK-18 from a distance of 3 m.
+20:16:19.263 [AI Patrol 00016] Kolembrody East (East) bots were wiped out (spawn position <9400.500000, 191.155014, 11015.901367>, 1/1 deceased)
+20:16:19.263 [AI Patrol 00016] Global patrol count: 6
+20:16:19.264 [AI Patrol 00016] Global Expansion AI count: 6 alive, 2 deceased
+20:16:19.264 [AI Patrol 00016] Survivor category patrol count: 6
+20:18:35.477 [VehicleEnter] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) entered vehicle Suzuki GSX-R750 - MBM (id=2FD55F831C4920CCF94C1BB495D908E8 pos=<2125.41, 280.4, 10918>) as driver
+20:18:36.625 [VehicleEngine] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) started vehicle Suzuki GSX-R750 - MBM (id=2FD55F831C4920CCF94C1BB495D908E8 pos=<2125.41, 280.4, 10918>)
+20:18:53.942 [VehicleEngine] Player "NULL" (id=NULL) stopped vehicle Suzuki GSX-R750 - MBM (id=2FD55F831C4920CCF94C1BB495D908E8 pos=<2149.63, 280.92, 10824.2>)
+20:18:53.975 [VehicleLeave] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) left vehicle Suzuki GSX-R750 - MBM (id=2FD55F831C4920CCF94C1BB495D908E8 pos=<2149.63, 280.92, 10824.2>)
+20:18:57.471 [VehicleEnter] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) entered vehicle Suzuki GSX-R750 - MBM (id=2FD55F831C4920CCF94C1BB495D908E8 pos=<2149.63, 280.92, 10824.2>) as driver
+20:18:58.699 [VehicleEngine] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) started vehicle Suzuki GSX-R750 - MBM (id=2FD55F831C4920CCF94C1BB495D908E8 pos=<2149.63, 280.92, 10824.2>)
+20:19:10.269 [VehicleEngine] Player "NULL" (id=NULL) stopped vehicle Suzuki GSX-R750 - MBM (id=2FD55F831C4920CCF94C1BB495D908E8 pos=<2172.87, 281, 10820.1>)
+20:19:10.305 [VehicleLeave] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) left vehicle Suzuki GSX-R750 - MBM (id=2FD55F831C4920CCF94C1BB495D908E8 pos=<2172.87, 281, 10820.1>)
+20:19:42.365 [VehicleEnter] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) entered vehicle Suzuki GSX-R750 - MBM (id=2FD55F831C4920CCF94C1BB495D908E8 pos=<2172.86, 281, 10820.1>) as driver
+20:19:43.184 [VehicleEngine] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) started vehicle Suzuki GSX-R750 - MBM (id=2FD55F831C4920CCF94C1BB495D908E8 pos=<2172.86, 281, 10820.1>)
+20:23:40.359 [AI Object Patrol 00008] Spawning 2 West bots at <4320.877441, 238.160004, 10528.054688>
+20:23:40.388 [AI Object Patrol 00008] Global patrol count: 7
+20:23:40.389 [AI Object Patrol 00008] Global Expansion AI count: 7 alive, 2 deceased
+20:23:40.389 [AI Object Patrol 00008] ContaminatedArea category patrol count: 1
+20:23:52.756 [AI Object Patrol 00009] Spawning 2 West bots at <4093.979248, 238.160004, 10242.027344>
+20:23:52.772 [AI Object Patrol 00009] Global patrol count: 8
+20:23:52.773 [AI Object Patrol 00009] Global Expansion AI count: 9 alive, 2 deceased
+20:23:52.773 [AI Object Patrol 00009] ContaminatedArea category patrol count: 2

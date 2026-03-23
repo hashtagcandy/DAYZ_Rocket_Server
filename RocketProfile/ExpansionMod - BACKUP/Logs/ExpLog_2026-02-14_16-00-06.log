@@ -1,0 +1,59 @@
+16:00:06.245 [AI Object Patrol] Generating default object patrols for "enoch"
+16:00:06.246 [AI Patrol] Generating default patrols for "enoch"
+16:03:03.541 [AI Patrol 00015] Spawning 1 Sitnik South-West (East) bots at <11276.212891, 180.427689, 9213.671875>
+16:03:03.642 [AI Patrol 00015] Global patrol count: 1
+16:03:03.642 [AI Patrol 00015] Global Expansion AI count: 1 alive, 0 deceased
+16:03:03.642 [AI Patrol 00015] Survivor category patrol count: 1
+16:03:03.642 [AI Patrol 00021] Spawning 1 Gliniska (Mercenaries) bots at <5109.297363, 180.333481, 9528.849609>
+16:03:03.656 [AI Patrol 00021] Global patrol count: 2
+16:03:03.656 [AI Patrol 00021] Global Expansion AI count: 2 alive, 0 deceased
+16:03:03.657 [AI Patrol 00021] Survivor category patrol count: 2
+16:03:03.657 [AI Patrol 00025] Spawning 1 Topolin (Guards) bots at <2167.464844, 235.155991, 7251.004395>
+16:03:03.671 [AI Patrol 00025] Global patrol count: 3
+16:03:03.671 [AI Patrol 00025] Global Expansion AI count: 3 alive, 0 deceased
+16:03:03.671 [AI Patrol 00025] Survivor category patrol count: 3
+16:03:03.672 [AI Patrol 00023] Spawning 1 Radacz North (Civilian) bots at <4033.966064, 205.017136, 8265.712891>
+16:03:03.685 [AI Patrol 00023] Global patrol count: 4
+16:03:03.685 [AI Patrol 00023] Global Expansion AI count: 4 alive, 0 deceased
+16:03:03.686 [AI Patrol 00023] Survivor category patrol count: 4
+16:03:03.686 [AI Patrol 00016] Spawning 1 Sitnik South-East (West) bots at <11745.474609, 200.531631, 9440.917969>
+16:03:03.700 [AI Patrol 00016] Global patrol count: 5
+16:03:03.700 [AI Patrol 00016] Global Expansion AI count: 5 alive, 0 deceased
+16:03:03.700 [AI Patrol 00016] Survivor category patrol count: 5
+16:03:03.701 [AI Patrol 00024] Spawning 1 Topolin North-West (East) bots at <1478.708008, 209.297318, 8025.588867>
+16:03:03.714 [AI Patrol 00024] Global patrol count: 6
+16:03:03.715 [AI Patrol 00024] Global Expansion AI count: 6 alive, 0 deceased
+16:03:03.715 [AI Patrol 00024] Survivor category patrol count: 6
+16:03:03.715 [AI Patrol 00019] Spawning 1 Grabin (Raiders) bots at <10484.527344, 184.542847, 11028.996094>
+16:03:03.733 [AI Patrol 00019] Global patrol count: 7
+16:03:03.733 [AI Patrol 00019] Global Expansion AI count: 7 alive, 0 deceased
+16:03:03.733 [AI Patrol 00019] Survivor category patrol count: 7
+16:03:03.733 [AI Patrol 00026] Spawning 1 Topolin West (Guards) bots at <1170.582764, 215.568741, 7077.439453>
+16:03:03.747 [AI Patrol 00026] Global patrol count: 8
+16:03:03.747 [AI Patrol 00026] Global Expansion AI count: 8 alive, 0 deceased
+16:03:03.747 [AI Patrol 00026] Survivor category patrol count: 8
+16:03:03.748 [AI Patrol 00014] Spawning 1 Sobotka (Mercenaries) bots at <6194.955078, 186.818054, 10201.043945>
+16:03:03.761 [AI Patrol 00014] Global patrol count: 9
+16:03:03.761 [AI Patrol 00014] Global Expansion AI count: 9 alive, 0 deceased
+16:03:03.762 [AI Patrol 00014] Survivor category patrol count: 9
+16:03:03.762 [AI Patrol 00018] Spawning 1 Grabin South-East (Raiders) bots at <10950.235352, 177.039108, 10993.746094>
+16:03:03.775 [AI Patrol 00018] Global patrol count: 10
+16:03:03.775 [AI Patrol 00018] Global Expansion AI count: 10 alive, 0 deceased
+16:03:03.775 [AI Patrol 00018] Survivor category patrol count: 10
+16:03:03.776 [AI Patrol 00020] Spawning 1 Gliniska North-East (Raiders) bots at <5144.492188, 194.774918, 10620.958008>
+16:03:03.789 [AI Patrol 00020] Global patrol count: 11
+16:03:03.790 [AI Patrol 00020] Global Expansion AI count: 11 alive, 0 deceased
+16:03:03.790 [AI Patrol 00020] Survivor category patrol count: 11
+16:03:03.790 [AI Patrol 00017] Spawning 1 Sitnik North-West (West) bots at <11149.783203, 183.600174, 9630.872070>
+16:03:03.803 [AI Patrol 00017] Global patrol count: 12
+16:03:03.804 [AI Patrol 00017] Global Expansion AI count: 12 alive, 0 deceased
+16:03:03.804 [AI Patrol 00017] Survivor category patrol count: 12
+16:03:03.804 [AI Patrol 00022] Spawning 1 Radacz (Civilian) bots at <4107.457031, 210.350052, 8051.109863>
+16:03:03.820 [AI Patrol 00022] Global patrol count: 13
+16:03:03.820 [AI Patrol 00022] Global Expansion AI count: 13 alive, 0 deceased
+16:03:03.821 [AI Patrol 00022] Survivor category patrol count: 13
+16:16:23.664 [Killfeed] AI Lewis (Radacz North) got killed by AI Linda (Gliniska) with Pickaxe.
+16:16:24.607 [AI Patrol 00023] Radacz North (Civilian) bots were wiped out (spawn position <4033.966064, 205.017136, 8265.712891>, 1/1 deceased)
+16:16:24.607 [AI Patrol 00023] Global patrol count: 12
+16:16:24.607 [AI Patrol 00023] Global Expansion AI count: 12 alive, 1 deceased
+16:16:24.608 [AI Patrol 00023] Survivor category patrol count: 12

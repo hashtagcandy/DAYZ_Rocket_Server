@@ -1,0 +1,83 @@
+{
+  "m_Version": 11,
+  "Enabled": 1,
+  "FrameRateCheckSafeZoneInMs": 0,
+  "CircleZones": [
+    {
+      "Center": [
+        6153,
+        310,
+        6127
+      ],
+      "Radius": 100
+    },
+    {
+      "Center": [
+        1288,
+        183,
+        7684
+      ],
+      "Radius": 200
+    },
+    {
+      "Center": [
+        4396,
+        383,
+        3083
+      ],
+      "Radius": 25
+    },
+    {
+      "Center": [
+        11619,
+        193,
+        9840
+      ],
+      "Radius": 40
+    },
+    {
+      "Center": [
+        11441,
+        183,
+        9066
+      ],
+      "Radius": 80
+    },
+    {
+      "Center": [
+        3166,
+        430,
+        2995
+      ],
+      "Radius": 105
+    },
+    {
+      "Center": [
+        11030,
+        359,
+        2468
+      ],
+      "Radius": 80
+    },
+    {
+      "Center": [
+        878,
+        243,
+        5482
+      ],
+      "Radius": 10
+    }
+  ],
+  "PolygonZones": [],
+  "CylinderZones": [],
+  "ActorsPerTick": 5,
+  "DisablePlayerCollision": 0,
+  "DisableVehicleDamageInSafeZone": 1,
+  "EnableForceSZCleanup": 1,
+  "ItemLifetimeInSafeZone": 900.0,
+  "EnableForceSZCleanupVehicles": 0,
+  "VehicleLifetimeInSafeZone": 3600.0,
+  "ForceSZCleanup_ExcludedItems": [
+    "ExpansionVehicleCover"
+  ]
+}

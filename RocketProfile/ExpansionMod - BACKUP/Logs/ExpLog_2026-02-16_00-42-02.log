@@ -1,0 +1,27 @@
+00:42:44.770 [Safezone] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4= pos=<1286.63, 183.21, 7692.42>) entered the safezone
+00:42:44.911 [AI Patrol 00014] Loaded 1 persistent Gliniska (West) bots at <1605.529175, 261.792053, 6849.852539>
+00:42:44.912 [AI Patrol 00014] Global patrol count: 1
+00:42:44.912 [AI Patrol 00014] Global Expansion AI count: 1 alive, 0 deceased
+00:42:44.912 [AI Patrol 00014] Survivor category patrol count: 1
+00:42:44.958 [AI Patrol 00011] Loaded 1 persistent Sobotka (West) bots at <6427.365723, 197.456024, 10286.208008>
+00:42:44.959 [AI Patrol 00011] Global patrol count: 2
+00:42:44.959 [AI Patrol 00011] Global Expansion AI count: 2 alive, 0 deceased
+00:42:44.959 [AI Patrol 00011] Survivor category patrol count: 2
+00:42:44.997 [AI Patrol 00012] Loaded 1 persistent Kolembrody East (Guards) bots at <8561.532227, 179.669266, 12074.621094>
+00:42:44.997 [AI Patrol 00012] Global patrol count: 3
+00:42:44.997 [AI Patrol 00012] Global Expansion AI count: 3 alive, 0 deceased
+00:42:44.997 [AI Patrol 00012] Survivor category patrol count: 3
+00:42:45.039 [AI Patrol 00015] Loaded 1 persistent Radacz North (Civilian) bots at <5929.115723, 374.140045, 4958.571289>
+00:42:45.039 [AI Patrol 00015] Global patrol count: 4
+00:42:45.039 [AI Patrol 00015] Global Expansion AI count: 4 alive, 0 deceased
+00:42:45.039 [AI Patrol 00015] Survivor category patrol count: 4
+00:42:45.093 [AI Patrol 00013] Loaded 1 persistent Brena (Raiders) bots at <6288.423828, 192.364990, 10188.982422>
+00:42:45.093 [AI Patrol 00013] Global patrol count: 5
+00:42:45.093 [AI Patrol 00013] Global Expansion AI count: 5 alive, 0 deceased
+00:42:45.094 [AI Patrol 00013] Survivor category patrol count: 5
+00:45:21.576 [VehicleDeleted] Expansion_Landrover (id=B449F5D27F4B9DA754379BB7744DCF42 pos=<0, 1, 0.34>)
+00:45:21.595 [Market] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) has bought expansion_landrover x1 (78cd8d80, Expansion_Landrover_Wheel<96eb2d50>, Expansion_Landrover_Wheel<96eb2d50>, Expansion_Landrover_Wheel<96eb2d50>, Expansion_Landrover_Wheel<96eb2d50>, Expansion_Landrover_Wheel<96eb2d50>, WoodenCrate<96eadc60>, WoodenCrate<96eadc60>, WoodenCrate<96eadc60>, SeaChest<96eaf380>, CanisterGasoline<8f219260>, HeadlightH7<9757d870>, HeadlightH7<9757d870>, SparkPlug<9757c150>, CarRadiator<97578780>, CarBattery<9757b5c0>, Expansion_Landrover_Trunk<974d0400>, Expansion_Landrover_Right<974ce150>, Expansion_Landrover_Left<974c9bf0>, Expansion_Landrover_Codriverdoor<974c9060>, Expansion_Landrover_Driverdoor<974cb310>, Expansion_Landrover_Hood<959f25c0>) from the trader "Vehicle (Frida [#STR_EXPANSION_MARKET_TRADER_VEHICLES])" in market zone "ServerMarker_Trader_Topolin" (pos=<1288.000000, 183.000000, 7684.000000>) for a price of 92098.
+00:45:27.518 [VehicleEnter] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) entered vehicle Land Rover Defender (id=522A2D0B144A5A35044CE0AD290DA65D pos=<1257.14, 183.09, 7708.33>) as driver
+00:45:32.839 [VehicleEngine] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) started vehicle Land Rover Defender (id=522A2D0B144A5A35044CE0AD290DA65D pos=<1257.14, 183.09, 7708.33>)
+00:46:05.589 [VehicleEngine] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) stopped vehicle Land Rover Defender (id=522A2D0B144A5A35044CE0AD290DA65D pos=<1272.35, 183.23, 7714.9>)
+00:46:09.093 [VehicleLeave] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) left vehicle Land Rover Defender (id=522A2D0B144A5A35044CE0AD290DA65D pos=<1272.35, 183.23, 7714.9>)

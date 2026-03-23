@@ -1,0 +1,24 @@
+16:51:54.665 [Safezone] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4= pos=<1260, 183.05, 7703.27>) entered the safezone
+16:51:54.800 [AI Patrol 00013] Loaded 1 persistent Gliniska (West) bots at <5359.337891, 290.057281, 7894.726074>
+16:51:54.800 [AI Patrol 00013] Global patrol count: 1
+16:51:54.801 [AI Patrol 00013] Global Expansion AI count: 1 alive, 0 deceased
+16:51:54.801 [AI Patrol 00013] Survivor category patrol count: 1
+16:51:54.858 [AI Patrol 00012] Loaded 1 persistent Grabin South-East (Mercenaries) bots at <10698.953125, 181.911102, 10932.916992>
+16:51:54.858 [AI Patrol 00012] Global patrol count: 2
+16:51:54.858 [AI Patrol 00012] Global Expansion AI count: 2 alive, 0 deceased
+16:51:54.859 [AI Patrol 00012] Survivor category patrol count: 2
+16:54:55.893 [AI Patrol 00014] Loaded 1 persistent Topolin West (Civilian) bots at <1574.650391, 197.003281, 7315.289551>
+16:54:55.893 [AI Patrol 00014] Global patrol count: 3
+16:54:55.894 [AI Patrol 00014] Global Expansion AI count: 3 alive, 0 deceased
+16:54:55.894 [AI Patrol 00014] Survivor category patrol count: 3
+16:55:07.190 [Safezone] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4= pos=<3020.74, 236.42, 6805.85>) left the safezone
+16:58:43.998 [VehicleDeleted] ExpansionUAZ (id=C6A7B926D646F54A10CA77B043335B70 pos=<1251.2, 184.49, 7723.18>)
+16:59:36.589 [VehicleAttachments] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) detached SCORPION WIND SLAMMER (type=vg7_scorpion_windjammer) from vehicle BLACKOUTS SCORPION SCORCHER (id=4791FCB1FE43C3F4E957218E1EB9A7EC pos=<3034.01, 234.24, 6811.68>)
+17:04:12.431 [VehicleEnter] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) entered vehicle BLACKOUTS SCORPION EASY RIDER (id=736C7A4E9047F10F72614380FDB147AE pos=<3029.56, 234.2, 6811.87>) as driver
+17:04:16.391 [VehicleEngine] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) started vehicle BLACKOUTS SCORPION EASY RIDER (id=736C7A4E9047F10F72614380FDB147AE pos=<3029.56, 234.2, 6811.87>)
+17:06:34.855 [AI Object Patrol 00009] Spawning 3 East bots at <4427.133301, 316.389984, 6675.660645>
+17:06:34.876 [AI Object Patrol 00009] Global patrol count: 4
+17:06:34.877 [AI Object Patrol 00009] Global Expansion AI count: 4 alive, 0 deceased
+17:06:34.877 [AI Object Patrol 00009] MilitaryStatic category patrol count: 1
+17:07:13.081 [VehicleEngine] Player "NULL" (id=NULL) stopped vehicle BLACKOUTS SCORPION EASY RIDER (id=736C7A4E9047F10F72614380FDB147AE pos=<3535.59, 240.67, 6425.14>)
+17:07:13.222 [VehicleLeave] Player "Survivor" (id=QoAVbA0acOP0kPRD7S9mYS8UT_gUAljP3Dw0dae5Py4=) left vehicle BLACKOUTS SCORPION EASY RIDER (id=736C7A4E9047F10F72614380FDB147AE pos=<3535.59, 240.67, 6425.14>)

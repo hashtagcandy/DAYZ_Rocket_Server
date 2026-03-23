@@ -1,0 +1,45 @@
+{
+  "m_Version": 12,
+  "DisplayName": "PARAGON COLLECTABLE ITEMS",
+  "Icon": "Deliver",
+  "Color": "FBFCFEFF",
+  "InitStockPercent": 75,
+  "IsExchange": 1,
+  "IsBuy": 0,
+  "IsSell": 1,
+  "Items": [
+
+    
+    { "ClassName": "Paragon_Diamond_White", "MaxPriceThreshold": 400000, "MinPriceThreshold": 400000, "SellPricePercent": 1.0, "MaxStockThreshold": 1000, "MinStockThreshold": 1, "QuantityPercent": -1, "SpawnAttachments": [], "Variants": [] },
+    { "ClassName": "Paragon_Diamond_Red", "MaxPriceThreshold": 350000, "MinPriceThreshold": 350000, "SellPricePercent": 1.0, "MaxStockThreshold": 1000, "MinStockThreshold": 1, "QuantityPercent": -1, "SpawnAttachments": [], "Variants": [] },
+    { "ClassName": "Paragon_Diamond_Green", "MaxPriceThreshold": 320000, "MinPriceThreshold": 320000, "SellPricePercent": 1.0, "MaxStockThreshold": 1000, "MinStockThreshold": 1, "QuantityPercent": -1, "SpawnAttachments": [], "Variants": [] },
+    { "ClassName": "Paragon_Diamond_Purple", "MaxPriceThreshold": 300000, "MinPriceThreshold": 300000, "SellPricePercent": 1.0, "MaxStockThreshold": 1000, "MinStockThreshold": 1, "QuantityPercent": -1, "SpawnAttachments": [], "Variants": [] },
+    { "ClassName": "Paragon_Diamond_Pink", "MaxPriceThreshold": 280000, "MinPriceThreshold": 280000, "SellPricePercent": 1.0, "MaxStockThreshold": 1000, "MinStockThreshold": 1, "QuantityPercent": -1, "SpawnAttachments": [], "Variants": [] },
+    { "ClassName": "Paragon_Diamond_Blue", "MaxPriceThreshold": 260000, "MinPriceThreshold": 260000, "SellPricePercent": 1.0, "MaxStockThreshold": 1000, "MinStockThreshold": 1, "QuantityPercent": -1, "SpawnAttachments": [], "Variants": [] },
+
+   
+    { "ClassName": "Paragon_Trophy_Silver", "MaxPriceThreshold": 220000, "MinPriceThreshold": 220000, "SellPricePercent": 1.0, "MaxStockThreshold": 1000, "MinStockThreshold": 1, "QuantityPercent": -1, "SpawnAttachments": [], "Variants": [] },
+    { "ClassName": "Paragon_Trophy_Bronze", "MaxPriceThreshold": 180000, "MinPriceThreshold": 180000, "SellPricePercent": 1.0, "MaxStockThreshold": 1000, "MinStockThreshold": 1, "QuantityPercent": -1, "SpawnAttachments": [], "Variants": [] },
+
+    { "ClassName": "Paragon_Crown", "MaxPriceThreshold": 200000, "MinPriceThreshold": 200000, "SellPricePercent": 1.0, "MaxStockThreshold": 1000, "MinStockThreshold": 1, "QuantityPercent": -1, "SpawnAttachments": [], "Variants": [] },
+    { "ClassName": "Paragon_Bitcoin", "MaxPriceThreshold": 150000, "MinPriceThreshold": 150000, "SellPricePercent": 1.0, "MaxStockThreshold": 1000, "MinStockThreshold": 1, "QuantityPercent": -1, "SpawnAttachments": [], "Variants": [] },
+
+  
+    { "ClassName": "Paragon_GoldBar", "MaxPriceThreshold": 120000, "MinPriceThreshold": 120000, "SellPricePercent": 1.0, "MaxStockThreshold": 1000, "MinStockThreshold": 1, "QuantityPercent": -1, "SpawnAttachments": [], "Variants": [] },
+    { "ClassName": "Paragon_GoldBar_Stack", "MaxPriceThreshold": 180000, "MinPriceThreshold": 180000, "SellPricePercent": 1.0, "MaxStockThreshold": 1000, "MinStockThreshold": 1, "QuantityPercent": -1, "SpawnAttachments": [], "Variants": [] },
+    { "ClassName": "Paragon_Axe_Gold", "MaxPriceThreshold": 110000, "MinPriceThreshold": 110000, "SellPricePercent": 1.0, "MaxStockThreshold": 1000, "MinStockThreshold": 1, "QuantityPercent": -1, "SpawnAttachments": [], "Variants": [] },
+    { "ClassName": "Paragon_Sword_Gold", "MaxPriceThreshold": 115000, "MinPriceThreshold": 115000, "SellPricePercent": 1.0, "MaxStockThreshold": 1000, "MinStockThreshold": 1, "QuantityPercent": -1, "SpawnAttachments": [], "Variants": [] },
+
+   
+    { "ClassName": "Paragon_SilverBar", "MaxPriceThreshold": 60000, "MinPriceThreshold": 60000, "SellPricePercent": 1.0, "MaxStockThreshold": 1000, "MinStockThreshold": 1, "QuantityPercent": -1, "SpawnAttachments": [], "Variants": [] },
+    { "ClassName": "Paragon_Silver_Stack", "MaxPriceThreshold": 80000, "MinPriceThreshold": 80000, "SellPricePercent": 1.0, "MaxStockThreshold": 1000, "MinStockThreshold": 1, "QuantityPercent": -1, "SpawnAttachments": [], "Variants": [] },
+    { "ClassName": "Paragon_Axe_Silver", "MaxPriceThreshold": 55000, "MinPriceThreshold": 55000, "SellPricePercent": 1.0, "MaxStockThreshold": 1000, "MinStockThreshold": 1, "QuantityPercent": -1, "SpawnAttachments": [], "Variants": [] },
+
+    
+    { "ClassName": "Paragon_Crystal_Rainbow", "MaxPriceThreshold": 90000, "MinPriceThreshold": 90000, "SellPricePercent": 1.0, "MaxStockThreshold": 1000, "MinStockThreshold": 1, "QuantityPercent": -1, "SpawnAttachments": [], "Variants": [] },
+    { "ClassName": "Paragon_Crystal_Red", "MaxPriceThreshold": 45000, "MinPriceThreshold": 45000, "SellPricePercent": 1.0, "MaxStockThreshold": 1000, "MinStockThreshold": 1, "QuantityPercent": -1, "SpawnAttachments": [], "Variants": [] },
+    { "ClassName": "Paragon_Crystal_Blue", "MaxPriceThreshold": 45000, "MinPriceThreshold": 45000, "SellPricePercent": 1.0, "MaxStockThreshold": 1000, "MinStockThreshold": 1, "QuantityPercent": -1, "SpawnAttachments": [], "Variants": [] },
+    { "ClassName": "Paragon_Crystal_Green", "MaxPriceThreshold": 45000, "MinPriceThreshold": 45000, "SellPricePercent": 1.0, "MaxStockThreshold": 1000, "MinStockThreshold": 1, "QuantityPercent": -1, "SpawnAttachments": [], "Variants": [] }
+
+  ]
+}
